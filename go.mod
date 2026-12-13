@@ -1,3 +1,3 @@
 module github.com/Ikeh-Akinyemi/ci-doctor-lab
 
-go 1.27
+go 1.26
