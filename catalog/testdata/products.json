@@ -1,0 +1,10 @@
+[
+  {"sku": "AP-100", "name": "Espresso cups", "category": "kitchen", "stock": 40},
+  {"sku": "AP-101", "name": "Pour-over kettle", "category": "kitchen", "stock": 3},
+  {"sku": "GD-200", "name": "Pruning shears", "category": "garden", "stock": 12},
+  {"sku": "GD-201", "name": "Seed tray", "category": "garden", "stock": 0},
+  {"sku": "OF-300", "name": "Desk lamp", "category": "office", "stock": 7},
+  {"sku": "OF-301", "name": "Notebook set", "category": "office", "stock": 55},
+  {"sku": "TL-400", "name": "Cordless drill", "category": "tools", "stock": 2},
+  {"sku": "BK-500", "name": "Field guide", "category": "books", "stock": 18}
+]
