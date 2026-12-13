@@ -3,3 +3,6 @@
 *.test
 *.out
 coverage.*
+
+# Local exports from the admin tool
+*.json
