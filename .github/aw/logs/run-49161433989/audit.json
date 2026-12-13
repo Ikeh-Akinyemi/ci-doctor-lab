@@ -1,0 +1,3392 @@
+{
+  "schema_version": 17,
+  "cache_source": "full",
+  "overview": {
+    "run_id": 49161433989,
+    "workflow_name": "CI Failure Doctor",
+    "status": "completed",
+    "conclusion": "success",
+    "created_at": "2026-12-13T20:43:43Z",
+    "started_at": "2026-12-13T20:43:43Z",
+    "updated_at": "2026-12-13T20:48:12Z",
+    "duration": "4.5m",
+    "event": "workflow_run",
+    "branch": "main",
+    "url": "https://github.com/Ikeh-Akinyemi/ci-doctor-lab/actions/runs/49161433989",
+    "logs_path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989"
+  },
+  "comparison": {
+    "baseline_found": true,
+    "baseline": {
+      "run_id": 49160261017,
+      "workflow_name": "CI Failure Doctor",
+      "conclusion": "success",
+      "created_at": "2026-12-13T20:32:40Z",
+      "selection": "cohort_match",
+      "matched_on": [
+        "event",
+        "task_domain",
+        "execution_style",
+        "resource_profile",
+        "dispatch_mode",
+        "tool_breadth"
+      ]
+    },
+    "delta": {
+      "turns": {
+        "before": 9,
+        "after": 8,
+        "changed": true
+      },
+      "posture": {
+        "before": "write_capable",
+        "after": "write_capable",
+        "changed": false
+      },
+      "blocked_requests": {
+        "before": 0,
+        "after": 0,
+        "changed": false
+      }
+    },
+    "classification": {
+      "label": "changed",
+      "reason_codes": [
+        "turns_decrease"
+      ]
+    },
+    "recommendation": {
+      "action": "Review the behavior change against the selected successful baseline before treating it as the new normal."
+    }
+  },
+  "task_domain": {
+    "name": "general_automation",
+    "label": "General Automation",
+    "reason": "The run does not strongly match a narrower workflow domain yet."
+  },
+  "behavior_fingerprint": {
+    "execution_style": "exploratory",
+    "tool_breadth": "broad",
+    "actuation_style": "selective_write",
+    "resource_profile": "heavy",
+    "dispatch_mode": "standalone",
+    "agentic_fraction": 0.25
+  },
+  "agentic_assessments": [
+    {
+      "kind": "resource_heavy_for_domain",
+      "severity": "high",
+      "summary": "This General Automation run consumed a heavy execution profile for its task shape.",
+      "evidence": "turns=8 tool_types=13 duration=4m29s write_actions=2",
+      "recommendation": "Compare this run to similar successful runs and trim unnecessary turns, tools, or write actions."
+    },
+    {
+      "kind": "partially_reducible",
+      "severity": "medium",
+      "summary": "About 75% of this run's turns appear to be data-gathering that could move to deterministic steps.",
+      "evidence": "agentic_fraction=0.25 turns=8",
+      "recommendation": "Move data-fetching work to frontmatter steps: (pre-agent) writing to /tmp/gh-aw/agent/ or post-steps: (post-agent) to reduce inference cost. See the DeterministicOps guide."
+    }
+  ],
+  "metrics": {
+    "token_usage": 195305,
+    "aic": 12.91474,
+    "ambient_context": {
+      "input_tokens": 2,
+      "cached_tokens": 0
+    },
+    "working_set": {
+      "measurement_state": "measured",
+      "rebuild_factor": 3.5,
+      "cumulative_input_tokens": 14,
+      "peak_input_tokens": 4,
+      "rebuild_excess_tokens": 10,
+      "invocations": 6
+    },
+    "action_minutes": 5,
+    "turns": 8,
+    "error_count": 0,
+    "warning_count": 0
+  },
+  "key_findings": [
+    {
+      "code": "high_token_usage",
+      "category": "performance",
+      "severity": "medium",
+      "title": "High Token Usage",
+      "description": "Used 195k tokens",
+      "impact": "High token usage may indicate verbose outputs or inefficient prompts",
+      "playbook_url": "https://github.com/github/gh-aw/blob/main/.github/aw/debug-playbook.md#audit-findings"
+    },
+    {
+      "code": "workflow_succeeded",
+      "category": "success",
+      "severity": "info",
+      "title": "Workflow Completed Successfully",
+      "description": "Completed in 8 turns with no reported workflow errors",
+      "impact": "No action needed",
+      "playbook_url": "https://github.com/github/gh-aw/blob/main/.github/aw/debug-playbook.md#audit-findings"
+    },
+    {
+      "code": "agentic_resource_heavy_for_domain",
+      "category": "performance",
+      "severity": "high",
+      "title": "Resource Heavy For Domain",
+      "description": "This General Automation run consumed a heavy execution profile for its task shape.",
+      "impact": "Higher cost and latency than a comparable well-behaved run"
+    },
+    {
+      "code": "agentic_partially_reducible",
+      "category": "optimization",
+      "severity": "medium",
+      "title": "Partially Reducible To Deterministic",
+      "description": "About 75% of this run's turns appear to be data-gathering that could move to deterministic steps.",
+      "impact": "Moving data-gathering turns to deterministic steps reduces inference cost"
+    }
+  ],
+  "recommendations": [
+    {
+      "priority": "low",
+      "action": "Monitor workflow performance over time",
+      "reason": "Tracking metrics helps identify trends and optimization opportunities",
+      "example": "Run 'gh aw logs' periodically to review cost and performance trends"
+    },
+    {
+      "priority": "high",
+      "action": "Compare this run to similar successful runs and trim unnecessary turns, tools, or write actions.",
+      "reason": "This General Automation run consumed a heavy execution profile for its task shape."
+    },
+    {
+      "priority": "medium",
+      "action": "Move data-fetching work to frontmatter steps: (pre-agent) writing to /tmp/gh-aw/agent/ or post-steps: (post-agent) to reduce inference cost. See the DeterministicOps guide.",
+      "reason": "About 75% of this run's turns appear to be data-gathering that could move to deterministic steps."
+    }
+  ],
+  "observability_insights": [
+    {
+      "category": "execution",
+      "severity": "medium",
+      "title": "Exploratory execution path",
+      "summary": "The agent used 8 turns across 13 tool types, which indicates adaptive planning instead of a strictly linear path.",
+      "evidence": "turns=8 tool_types=13"
+    },
+    {
+      "category": "actuation",
+      "severity": "info",
+      "title": "Write path executed",
+      "summary": "The workflow crossed from analysis into action, producing 1 created item(s) and 1 safe output action(s).",
+      "evidence": "created_items=1 safe_items=1"
+    },
+    {
+      "category": "network",
+      "severity": "info",
+      "title": "Network policy aligned",
+      "summary": "The firewall observed 9 request(s) with 0 blocked, for a 0% block rate.",
+      "evidence": "blocked=0 total=9"
+    },
+    {
+      "category": "execution",
+      "severity": "info",
+      "title": "Log template patterns mined",
+      "summary": "Analysis identified 5 distinct event templates across 6 pipeline stages from 16 events.",
+      "evidence": "plan=1 tool_call=2 tool_result=1 finish=1"
+    },
+    {
+      "category": "reliability",
+      "severity": "high",
+      "title": "3 anomalous event pattern(s) detected",
+      "summary": "Anomaly detection flagged 3 event(s) as unusual based on template similarity and cluster rarity.",
+      "evidence": "stage=tool_call score=0.65: new log template discovered; rare cluster (few observations); stage=tool_result score=0.65: new log template discovered; rare cluster (few observations)"
+    },
+    {
+      "category": "execution",
+      "severity": "info",
+      "title": "Agent stage sequence",
+      "summary": "The observed pipeline stage sequence for this run.",
+      "evidence": "plan tool_call tool_call tool_call tool_call tool_call tool_call tool_call tool_call tool_call tool_call tool_call tool_call tool_call tool_result finish"
+    }
+  ],
+  "performance_metrics": {
+    "tokens_per_minute": 43562.45353159851,
+    "most_used_tool": "ToolSearch (1 calls)",
+    "network_requests": 9
+  },
+  "engine_config": {
+    "engine_id": "claude",
+    "engine_name": "Claude Code",
+    "model": "claude-sonnet-5-5",
+    "requested_model": "claude-sonnet-5-5",
+    "version": "2.1.332",
+    "cli_version": "v1.4.8",
+    "firewall_version": "v0.29.23",
+    "trigger_event": "workflow_run",
+    "repository": "Ikeh-Akinyemi/ci-doctor-lab",
+    "dry_run": false
+  },
+  "prompt_analysis": {
+    "prompt_size": 19313,
+    "prompt_file": "aw-prompts/prompt.txt"
+  },
+  "session_analysis": {
+    "wall_time": "4.5m",
+    "turn_count": 8,
+    "avg_turn_duration": "33.6s",
+    "avg_time_between_turns": "38.4s (estimated)",
+    "tokens_per_minute": 43562.45353159851,
+    "timeout_detected": false,
+    "continuation_request_count": 0
+  },
+  "safe_output_summary": {
+    "total_items": 1,
+    "items_by_type": {
+      "create_issue": 1
+    },
+    "summary": "1 issue(s)",
+    "temporary_id_map_status": "loaded",
+    "temporary_id_mappings": 1,
+    "type_details": [
+      {
+        "type": "create_issue",
+        "count": 1
+      }
+    ]
+  },
+  "mcp_server_health": {
+    "total_servers": 2,
+    "healthy_servers": 2,
+    "degraded_servers": 0,
+    "failed_servers": 0,
+    "summary": "2 server(s), 2 healthy, 0 degraded, 0 failed",
+    "total_requests": 6,
+    "total_errors": 0,
+    "error_rate": 0,
+    "servers": [
+      {
+        "server_name": "github",
+        "request_count": 4,
+        "tool_calls": 4,
+        "error_count": 0,
+        "error_rate": 0,
+        "error_rate_str": "0.0%",
+        "avg_latency": "0ns",
+        "status": "✅ healthy"
+      },
+      {
+        "server_name": "safeoutputs",
+        "request_count": 2,
+        "tool_calls": 2,
+        "error_count": 0,
+        "error_rate": 0,
+        "error_rate_str": "0.0%",
+        "avg_latency": "0ns",
+        "status": "✅ healthy"
+      }
+    ]
+  },
+  "jobs": [
+    {
+      "name": "pre_activation",
+      "status": "completed",
+      "conclusion": "success",
+      "duration": "8.0s",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-13T20:43:48Z",
+          "completed_at": "2026-12-13T20:43:49Z"
+        },
+        {
+          "name": "Setup Scripts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-13T20:43:49Z",
+          "completed_at": "2026-12-13T20:43:53Z"
+        },
+        {
+          "name": "Check team membership for workflow",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-13T20:43:53Z",
+          "completed_at": "2026-12-13T20:43:53Z"
+        },
+        {
+          "name": "Post Setup Scripts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-13T20:43:53Z",
+          "completed_at": "2026-12-13T20:43:53Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-13T20:43:53Z",
+          "completed_at": "2026-12-13T20:43:53Z"
+        }
+      ]
+    },
+    {
+      "name": "activation",
+      "status": "completed",
+      "conclusion": "success",
+      "duration": "25.0s",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-13T20:43:59Z",
+          "completed_at": "2026-12-13T20:44:01Z"
+        },
+        {
+          "name": "Setup Scripts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-13T20:44:01Z",
+          "completed_at": "2026-12-13T20:44:05Z"
+        },
+        {
+          "name": "Mask OTLP telemetry headers",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-13T20:44:06Z",
+          "completed_at": "2026-12-13T20:44:06Z"
+        },
+        {
+          "name": "Generate agentic run info",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-13T20:44:06Z",
+          "completed_at": "2026-12-13T20:44:06Z"
+        },
+        {
+          "name": "Restore daily AIC scan observations",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-13T20:44:06Z",
+          "completed_at": "2026-12-13T20:44:07Z"
+        },
+        {
+          "name": "Check daily workflow token guardrail",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-13T20:44:07Z",
+          "completed_at": "2026-12-13T20:44:11Z"
+        },
+        {
+          "name": "Publish daily AIC scan observations",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-13T20:44:11Z",
+          "completed_at": "2026-12-13T20:44:13Z"
+        },
+        {
+          "name": "Validate ANTHROPIC_API_KEY secret",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-13T20:44:13Z",
+          "completed_at": "2026-12-13T20:44:13Z"
+        },
+        {
+          "name": "Check for OAuth tokens",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-13T20:44:13Z",
+          "completed_at": "2026-12-13T20:44:13Z"
+        },
+        {
+          "name": "Checkout base repository snapshot",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-13T20:44:13Z",
+          "completed_at": "2026-12-13T20:44:14Z"
+        },
+        {
+          "name": "Save agent config folders for base branch restoration",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-13T20:44:14Z",
+          "completed_at": "2026-12-13T20:44:14Z"
+        },
+        {
+          "name": "Check workflow lock file",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-13T20:44:14Z",
+          "completed_at": "2026-12-13T20:44:15Z"
+        },
+        {
+          "name": "Check compile-agentic version",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-13T20:44:15Z",
+          "completed_at": "2026-12-13T20:44:15Z"
+        },
+        {
+          "name": "Log runtime features",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 14,
+          "started_at": "2026-12-13T20:44:15Z",
+          "completed_at": "2026-12-13T20:44:15Z"
+        },
+        {
+          "name": "Create prompt with built-in context",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-13T20:44:15Z",
+          "completed_at": "2026-12-13T20:44:15Z"
+        },
+        {
+          "name": "Interpolate variables and render templates",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-13T20:44:15Z",
+          "completed_at": "2026-12-13T20:44:16Z"
+        },
+        {
+          "name": "Substitute placeholders",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-13T20:44:16Z",
+          "completed_at": "2026-12-13T20:44:16Z"
+        },
+        {
+          "name": "Validate prompt placeholders",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 18,
+          "started_at": "2026-12-13T20:44:16Z",
+          "completed_at": "2026-12-13T20:44:16Z"
+        },
+        {
+          "name": "Print prompt",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 19,
+          "started_at": "2026-12-13T20:44:16Z",
+          "completed_at": "2026-12-13T20:44:16Z"
+        },
+        {
+          "name": "Inventory installed skills",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 20,
+          "started_at": "2026-12-13T20:44:16Z",
+          "completed_at": "2026-12-13T20:44:17Z"
+        },
+        {
+          "name": "Upload info artifact",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 21,
+          "started_at": "2026-12-13T20:44:17Z",
+          "completed_at": "2026-12-13T20:44:18Z"
+        },
+        {
+          "name": "Stage prompt files for artifact upload",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 22,
+          "started_at": "2026-12-13T20:44:18Z",
+          "completed_at": "2026-12-13T20:44:18Z"
+        },
+        {
+          "name": "Upload activation artifact",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 23,
+          "started_at": "2026-12-13T20:44:18Z",
+          "completed_at": "2026-12-13T20:44:19Z"
+        },
+        {
+          "name": "Post Checkout base repository snapshot",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 45,
+          "started_at": "2026-12-13T20:44:19Z",
+          "completed_at": "2026-12-13T20:44:20Z"
+        },
+        {
+          "name": "Post Setup Scripts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 46,
+          "started_at": "2026-12-13T20:44:20Z",
+          "completed_at": "2026-12-13T20:44:20Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 47,
+          "started_at": "2026-12-13T20:44:20Z",
+          "completed_at": "2026-12-13T20:44:20Z"
+        }
+      ]
+    },
+    {
+      "name": "agent",
+      "status": "completed",
+      "conclusion": "success",
+      "duration": "1.8m",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-13T20:44:25Z",
+          "completed_at": "2026-12-13T20:44:28Z"
+        },
+        {
+          "name": "Setup Scripts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-13T20:44:28Z",
+          "completed_at": "2026-12-13T20:44:39Z"
+        },
+        {
+          "name": "Set runtime paths",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-13T20:44:39Z",
+          "completed_at": "2026-12-13T20:44:39Z"
+        },
+        {
+          "name": "Mask OTLP telemetry headers",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-13T20:44:39Z",
+          "completed_at": "2026-12-13T20:44:39Z"
+        },
+        {
+          "name": "Check OTLP telemetry configuration",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-13T20:44:39Z",
+          "completed_at": "2026-12-13T20:44:39Z"
+        },
+        {
+          "name": "Checkout repository (gh-aw default)",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-13T20:44:39Z",
+          "completed_at": "2026-12-13T20:44:40Z"
+        },
+        {
+          "name": "Initialize agent execution evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-13T20:44:40Z",
+          "completed_at": "2026-12-13T20:44:40Z"
+        },
+        {
+          "name": "Create gh-aw temp directory",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-13T20:44:40Z",
+          "completed_at": "2026-12-13T20:44:40Z"
+        },
+        {
+          "name": "Configure gh CLI for GitHub Enterprise",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-13T20:44:40Z",
+          "completed_at": "2026-12-13T20:44:40Z"
+        },
+        {
+          "name": "Download activation artifact",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-13T20:44:40Z",
+          "completed_at": "2026-12-13T20:44:41Z"
+        },
+        {
+          "name": "Configure Git credentials",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-13T20:44:41Z",
+          "completed_at": "2026-12-13T20:44:41Z"
+        },
+        {
+          "name": "Checkout PR branch",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 12,
+          "started_at": "2026-12-13T20:44:41Z",
+          "completed_at": "2026-12-13T20:44:41Z"
+        },
+        {
+          "name": "Setup Node.js",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-13T20:44:41Z",
+          "completed_at": "2026-12-13T20:44:46Z"
+        },
+        {
+          "name": "Install AWF binary",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-12-13T20:44:46Z",
+          "completed_at": "2026-12-13T20:44:46Z"
+        },
+        {
+          "name": "Install Claude Code CLI",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-13T20:44:46Z",
+          "completed_at": "2026-12-13T20:44:51Z"
+        },
+        {
+          "name": "Determine automatic lockdown mode for GitHub MCP Server",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-13T20:44:51Z",
+          "completed_at": "2026-12-13T20:44:51Z"
+        },
+        {
+          "name": "Restore agent config folders from base branch",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 17,
+          "started_at": "2026-12-13T20:44:51Z",
+          "completed_at": "2026-12-13T20:44:51Z"
+        },
+        {
+          "name": "Restore inline sub-agents from activation artifact",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 18,
+          "started_at": "2026-12-13T20:44:51Z",
+          "completed_at": "2026-12-13T20:44:51Z"
+        },
+        {
+          "name": "Restore inline skills from activation artifact",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 19,
+          "started_at": "2026-12-13T20:44:51Z",
+          "completed_at": "2026-12-13T20:44:51Z"
+        },
+        {
+          "name": "Download container images",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 20,
+          "started_at": "2026-12-13T20:44:51Z",
+          "completed_at": "2026-12-13T20:45:00Z"
+        },
+        {
+          "name": "Prepare Safe Outputs Directories",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 21,
+          "started_at": "2026-12-13T20:45:00Z",
+          "completed_at": "2026-12-13T20:45:00Z"
+        },
+        {
+          "name": "Generate Safe Outputs Config",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 22,
+          "started_at": "2026-12-13T20:45:00Z",
+          "completed_at": "2026-12-13T20:45:00Z"
+        },
+        {
+          "name": "Generate Safe Outputs Tools",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 23,
+          "started_at": "2026-12-13T20:45:00Z",
+          "completed_at": "2026-12-13T20:45:00Z"
+        },
+        {
+          "name": "Start MCP Gateway",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 24,
+          "started_at": "2026-12-13T20:45:00Z",
+          "completed_at": "2026-12-13T20:45:12Z"
+        },
+        {
+          "name": "Mount MCP servers as CLIs",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 25,
+          "started_at": "2026-12-13T20:45:12Z",
+          "completed_at": "2026-12-13T20:45:12Z"
+        },
+        {
+          "name": "Clean credentials",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 26,
+          "started_at": "2026-12-13T20:45:12Z",
+          "completed_at": "2026-12-13T20:45:12Z"
+        },
+        {
+          "name": "Audit pre-agent workspace",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 27,
+          "started_at": "2026-12-13T20:45:12Z",
+          "completed_at": "2026-12-13T20:45:12Z"
+        },
+        {
+          "name": "Log GitHub rate limits at agent start",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 28,
+          "started_at": "2026-12-13T20:45:12Z",
+          "completed_at": "2026-12-13T20:45:13Z"
+        },
+        {
+          "name": "Execute Claude Code CLI",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 29,
+          "started_at": "2026-12-13T20:45:13Z",
+          "completed_at": "2026-12-13T20:46:02Z"
+        },
+        {
+          "name": "Log GitHub rate limits at agent end",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 30,
+          "started_at": "2026-12-13T20:46:02Z",
+          "completed_at": "2026-12-13T20:46:02Z"
+        },
+        {
+          "name": "Detect agent errors",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 31,
+          "started_at": "2026-12-13T20:46:02Z",
+          "completed_at": "2026-12-13T20:46:02Z"
+        },
+        {
+          "name": "Configure Git credentials",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 32,
+          "started_at": "2026-12-13T20:46:02Z",
+          "completed_at": "2026-12-13T20:46:02Z"
+        },
+        {
+          "name": "Stop MCP Gateway",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 33,
+          "started_at": "2026-12-13T20:46:02Z",
+          "completed_at": "2026-12-13T20:46:03Z"
+        },
+        {
+          "name": "Redact secrets in logs",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 34,
+          "started_at": "2026-12-13T20:46:03Z",
+          "completed_at": "2026-12-13T20:46:04Z"
+        },
+        {
+          "name": "Validate recovery envelopes before upload",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 35,
+          "started_at": "2026-12-13T20:46:04Z",
+          "completed_at": "2026-12-13T20:46:04Z"
+        },
+        {
+          "name": "Append agent step summary",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 36,
+          "started_at": "2026-12-13T20:46:04Z",
+          "completed_at": "2026-12-13T20:46:04Z"
+        },
+        {
+          "name": "Copy Safe Outputs",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 37,
+          "started_at": "2026-12-13T20:46:04Z",
+          "completed_at": "2026-12-13T20:46:04Z"
+        },
+        {
+          "name": "Ingest agent output",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 38,
+          "started_at": "2026-12-13T20:46:04Z",
+          "completed_at": "2026-12-13T20:46:05Z"
+        },
+        {
+          "name": "Parse agent logs for step summary",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 39,
+          "started_at": "2026-12-13T20:46:05Z",
+          "completed_at": "2026-12-13T20:46:05Z"
+        },
+        {
+          "name": "Parse MCP Gateway logs for step summary",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 40,
+          "started_at": "2026-12-13T20:46:05Z",
+          "completed_at": "2026-12-13T20:46:05Z"
+        },
+        {
+          "name": "Print firewall logs",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 41,
+          "started_at": "2026-12-13T20:46:05Z",
+          "completed_at": "2026-12-13T20:46:06Z"
+        },
+        {
+          "name": "Parse token usage for step summary",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 42,
+          "started_at": "2026-12-13T20:46:06Z",
+          "completed_at": "2026-12-13T20:46:06Z"
+        },
+        {
+          "name": "Print AWF reflect summary",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 43,
+          "started_at": "2026-12-13T20:46:06Z",
+          "completed_at": "2026-12-13T20:46:06Z"
+        },
+        {
+          "name": "Generate observability summary",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 44,
+          "started_at": "2026-12-13T20:46:06Z",
+          "completed_at": "2026-12-13T20:46:06Z"
+        },
+        {
+          "name": "Write agent output placeholder if missing",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 45,
+          "started_at": "2026-12-13T20:46:06Z",
+          "completed_at": "2026-12-13T20:46:06Z"
+        },
+        {
+          "name": "Emit OTLP job conclusion before artifacts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 46,
+          "started_at": "2026-12-13T20:46:06Z",
+          "completed_at": "2026-12-13T20:46:06Z"
+        },
+        {
+          "name": "Validate recovery envelopes before upload",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 47,
+          "started_at": "2026-12-13T20:46:06Z",
+          "completed_at": "2026-12-13T20:46:06Z"
+        },
+        {
+          "name": "Upload agent output fallback artifact",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 48,
+          "started_at": "2026-12-13T20:46:06Z",
+          "completed_at": "2026-12-13T20:46:07Z"
+        },
+        {
+          "name": "Upload agent artifacts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 49,
+          "started_at": "2026-12-13T20:46:07Z",
+          "completed_at": "2026-12-13T20:46:08Z"
+        },
+        {
+          "name": "Post Setup Node.js",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 96,
+          "started_at": "2026-12-13T20:46:08Z",
+          "completed_at": "2026-12-13T20:46:08Z"
+        },
+        {
+          "name": "Post Checkout repository (gh-aw default)",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 97,
+          "started_at": "2026-12-13T20:46:08Z",
+          "completed_at": "2026-12-13T20:46:08Z"
+        },
+        {
+          "name": "Post Setup Scripts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 98,
+          "started_at": "2026-12-13T20:46:08Z",
+          "completed_at": "2026-12-13T20:46:08Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 99,
+          "started_at": "2026-12-13T20:46:08Z",
+          "completed_at": "2026-12-13T20:46:08Z"
+        }
+      ]
+    },
+    {
+      "name": "detection",
+      "status": "completed",
+      "conclusion": "success",
+      "duration": "1.1m",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-13T20:46:14Z",
+          "completed_at": "2026-12-13T20:46:16Z"
+        },
+        {
+          "name": "Setup Scripts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-13T20:46:16Z",
+          "completed_at": "2026-12-13T20:46:22Z"
+        },
+        {
+          "name": "Download activation artifact",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-13T20:46:22Z",
+          "completed_at": "2026-12-13T20:46:23Z"
+        },
+        {
+          "name": "Download agent output artifact",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-13T20:46:23Z",
+          "completed_at": "2026-12-13T20:46:24Z"
+        },
+        {
+          "name": "Setup agent output environment variable",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-13T20:46:24Z",
+          "completed_at": "2026-12-13T20:46:24Z"
+        },
+        {
+          "name": "Clear agent token usage",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-13T20:46:24Z",
+          "completed_at": "2026-12-13T20:46:24Z"
+        },
+        {
+          "name": "Restore activation metadata",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-13T20:46:24Z",
+          "completed_at": "2026-12-13T20:46:24Z"
+        },
+        {
+          "name": "Checkout repository for patch context",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 8,
+          "started_at": "2026-12-13T20:46:24Z",
+          "completed_at": "2026-12-13T20:46:24Z"
+        },
+        {
+          "name": "Reset threat detection staging",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-13T20:46:24Z",
+          "completed_at": "2026-12-13T20:46:24Z"
+        },
+        {
+          "name": "Initialize detection execution evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-13T20:46:24Z",
+          "completed_at": "2026-12-13T20:46:24Z"
+        },
+        {
+          "name": "Clear inherited Copilot session state",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-13T20:46:24Z",
+          "completed_at": "2026-12-13T20:46:24Z"
+        },
+        {
+          "name": "Clean stale firewall files from agent artifact",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-13T20:46:24Z",
+          "completed_at": "2026-12-13T20:46:24Z"
+        },
+        {
+          "name": "Download container images",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-13T20:46:24Z",
+          "completed_at": "2026-12-13T20:46:34Z"
+        },
+        {
+          "name": "Check if detection needed",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-12-13T20:46:34Z",
+          "completed_at": "2026-12-13T20:46:34Z"
+        },
+        {
+          "name": "Clear MCP Config for detection",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-13T20:46:34Z",
+          "completed_at": "2026-12-13T20:46:34Z"
+        },
+        {
+          "name": "Prepare threat detection files",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-13T20:46:34Z",
+          "completed_at": "2026-12-13T20:46:34Z"
+        },
+        {
+          "name": "Install AWF binary",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-13T20:46:34Z",
+          "completed_at": "2026-12-13T20:46:35Z"
+        },
+        {
+          "name": "Setup Node.js",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 18,
+          "started_at": "2026-12-13T20:46:35Z",
+          "completed_at": "2026-12-13T20:46:36Z"
+        },
+        {
+          "name": "Install Claude Code CLI",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 19,
+          "started_at": "2026-12-13T20:46:36Z",
+          "completed_at": "2026-12-13T20:46:41Z"
+        },
+        {
+          "name": "Execute threat detection with AWF",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 20,
+          "started_at": "2026-12-13T20:46:41Z",
+          "completed_at": "2026-12-13T20:47:13Z"
+        },
+        {
+          "name": "Copy detection firewall logs",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 21,
+          "started_at": "2026-12-13T20:47:13Z",
+          "completed_at": "2026-12-13T20:47:13Z"
+        },
+        {
+          "name": "Redact secrets in detection logs",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 22,
+          "started_at": "2026-12-13T20:47:13Z",
+          "completed_at": "2026-12-13T20:47:13Z"
+        },
+        {
+          "name": "Parse threat detection token usage for step summary",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 23,
+          "started_at": "2026-12-13T20:47:13Z",
+          "completed_at": "2026-12-13T20:47:14Z"
+        },
+        {
+          "name": "Redact secrets in detection artifacts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 24,
+          "started_at": "2026-12-13T20:47:14Z",
+          "completed_at": "2026-12-13T20:47:14Z"
+        },
+        {
+          "name": "Validate threat detection verdict files",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 25,
+          "started_at": "2026-12-13T20:47:14Z",
+          "completed_at": "2026-12-13T20:47:14Z"
+        },
+        {
+          "name": "Upload threat detection artifact",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 26,
+          "started_at": "2026-12-13T20:47:14Z",
+          "completed_at": "2026-12-13T20:47:15Z"
+        },
+        {
+          "name": "Conclude threat detection",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 27,
+          "started_at": "2026-12-13T20:47:15Z",
+          "completed_at": "2026-12-13T20:47:15Z"
+        },
+        {
+          "name": "Upload skipped detection execution evidence",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 28,
+          "started_at": "2026-12-13T20:47:15Z",
+          "completed_at": "2026-12-13T20:47:15Z"
+        },
+        {
+          "name": "Post Setup Node.js",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 55,
+          "started_at": "2026-12-13T20:47:15Z",
+          "completed_at": "2026-12-13T20:47:15Z"
+        },
+        {
+          "name": "Post Setup Scripts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 56,
+          "started_at": "2026-12-13T20:47:15Z",
+          "completed_at": "2026-12-13T20:47:15Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 57,
+          "started_at": "2026-12-13T20:47:15Z",
+          "completed_at": "2026-12-13T20:47:15Z"
+        }
+      ]
+    },
+    {
+      "name": "safe_outputs",
+      "status": "completed",
+      "conclusion": "success",
+      "duration": "21.0s",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-13T20:47:22Z",
+          "completed_at": "2026-12-13T20:47:27Z"
+        },
+        {
+          "name": "Setup Scripts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-13T20:47:27Z",
+          "completed_at": "2026-12-13T20:47:32Z"
+        },
+        {
+          "name": "Mask OTLP telemetry headers",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-13T20:47:32Z",
+          "completed_at": "2026-12-13T20:47:32Z"
+        },
+        {
+          "name": "Download agent output artifact",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-13T20:47:32Z",
+          "completed_at": "2026-12-13T20:47:34Z"
+        },
+        {
+          "name": "Setup agent output environment variable",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-13T20:47:34Z",
+          "completed_at": "2026-12-13T20:47:34Z"
+        },
+        {
+          "name": "Configure GH_HOST for enterprise compatibility",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-13T20:47:34Z",
+          "completed_at": "2026-12-13T20:47:34Z"
+        },
+        {
+          "name": "Process Safe Outputs",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-13T20:47:34Z",
+          "completed_at": "2026-12-13T20:47:37Z"
+        },
+        {
+          "name": "Upload Safe Outputs Items",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-13T20:47:37Z",
+          "completed_at": "2026-12-13T20:47:38Z"
+        },
+        {
+          "name": "Post Setup Scripts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-13T20:47:38Z",
+          "completed_at": "2026-12-13T20:47:38Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-13T20:47:38Z",
+          "completed_at": "2026-12-13T20:47:38Z"
+        }
+      ]
+    },
+    {
+      "name": "conclusion",
+      "status": "completed",
+      "conclusion": "success",
+      "duration": "26.0s",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-13T20:47:47Z",
+          "completed_at": "2026-12-13T20:47:51Z"
+        },
+        {
+          "name": "Setup Scripts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-13T20:47:51Z",
+          "completed_at": "2026-12-13T20:47:56Z"
+        },
+        {
+          "name": "Download agent output artifact",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-13T20:47:56Z",
+          "completed_at": "2026-12-13T20:47:57Z"
+        },
+        {
+          "name": "Setup agent output environment variable",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-13T20:47:57Z",
+          "completed_at": "2026-12-13T20:47:57Z"
+        },
+        {
+          "name": "Download workflow metadata",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-13T20:47:57Z",
+          "completed_at": "2026-12-13T20:47:58Z"
+        },
+        {
+          "name": "Warn if threat detection produced no verdict",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 6,
+          "started_at": "2026-12-13T20:47:58Z",
+          "completed_at": "2026-12-13T20:47:58Z"
+        },
+        {
+          "name": "Report quota-blocked threat detection",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-12-13T20:47:58Z",
+          "completed_at": "2026-12-13T20:47:58Z"
+        },
+        {
+          "name": "Download detection artifact",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-13T20:47:58Z",
+          "completed_at": "2026-12-13T20:47:59Z"
+        },
+        {
+          "name": "Download Safe Outputs Items Manifest",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-13T20:47:59Z",
+          "completed_at": "2026-12-13T20:48:00Z"
+        },
+        {
+          "name": "Clear Azure token broker evidence directory",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-13T20:48:00Z",
+          "completed_at": "2026-12-13T20:48:00Z"
+        },
+        {
+          "name": "Process no-op messages",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-13T20:48:00Z",
+          "completed_at": "2026-12-13T20:48:00Z"
+        },
+        {
+          "name": "Log detection run",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-13T20:48:00Z",
+          "completed_at": "2026-12-13T20:48:01Z"
+        },
+        {
+          "name": "Record missing tool",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-13T20:48:01Z",
+          "completed_at": "2026-12-13T20:48:01Z"
+        },
+        {
+          "name": "Record incomplete",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-12-13T20:48:01Z",
+          "completed_at": "2026-12-13T20:48:02Z"
+        },
+        {
+          "name": "Handle agent failure",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-13T20:48:02Z",
+          "completed_at": "2026-12-13T20:48:02Z"
+        },
+        {
+          "name": "Report failed jobs",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-13T20:48:02Z",
+          "completed_at": "2026-12-13T20:48:03Z"
+        },
+        {
+          "name": "Collect usage artifact files",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-13T20:48:03Z",
+          "completed_at": "2026-12-13T20:48:04Z"
+        },
+        {
+          "name": "Generate usage activity summary and unified session",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 18,
+          "started_at": "2026-12-13T20:48:04Z",
+          "completed_at": "2026-12-13T20:48:07Z"
+        },
+        {
+          "name": "Upload usage artifact",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 19,
+          "started_at": "2026-12-13T20:48:07Z",
+          "completed_at": "2026-12-13T20:48:09Z"
+        },
+        {
+          "name": "Wait before retrying usage artifact upload",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 20,
+          "started_at": "2026-12-13T20:48:09Z",
+          "completed_at": "2026-12-13T20:48:09Z"
+        },
+        {
+          "name": "Retry upload usage artifact",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 21,
+          "started_at": "2026-12-13T20:48:09Z",
+          "completed_at": "2026-12-13T20:48:09Z"
+        },
+        {
+          "name": "Post Setup Scripts",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 42,
+          "started_at": "2026-12-13T20:48:09Z",
+          "completed_at": "2026-12-13T20:48:09Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 43,
+          "started_at": "2026-12-13T20:48:09Z",
+          "completed_at": "2026-12-13T20:48:09Z"
+        }
+      ]
+    }
+  ],
+  "downloaded_files": [
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/.downloaded-artifacts/all",
+      "size": 0,
+      "description": ""
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/agent/harness_retry.json",
+      "size": 480,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/agent/model-resolution.json",
+      "size": 214,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/agent-errors.jsonl",
+      "size": 97,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/agent-session.jsonl",
+      "size": 128878,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/agent-stdio.log",
+      "size": 58501,
+      "description": "Agent standard output/error logs"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/agent_execution.json",
+      "size": 89,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/agent_execution_exit_code.txt",
+      "size": 1,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/agent_output.json",
+      "size": 2329,
+      "description": "Validated safe outputs"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/agent_usage.json",
+      "size": 208,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/agentic-workflow-usage-scan-v2.jsonl",
+      "size": 2490,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/aw-prompts/prompt-import-tree.json",
+      "size": 20718,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/aw-prompts/prompt-literal-values.json",
+      "size": 79270,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/aw-prompts/prompt-template.txt",
+      "size": 20342,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/aw-prompts/prompt.txt",
+      "size": 19313,
+      "description": "Input prompt for AI agent"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/aw-prompts/system.txt",
+      "size": 16053,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/aw-prompts/user.txt",
+      "size": 3260,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/aw_info.json",
+      "size": 2119,
+      "description": "Engine configuration and workflow metadata"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/awf-config.json",
+      "size": 5695,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/claude-debug.log",
+      "size": 33326,
+      "description": "Log file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/detection/detection_harness_retry.json",
+      "size": 228,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/detection/detection_result.json",
+      "size": 118,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/detection/detection_usage.json",
+      "size": 204,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/detection/execution.json",
+      "size": 93,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/detection/sandbox/firewall/audit/awf-resolved-config.json",
+      "size": 9430,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/detection/sandbox/firewall/audit/docker-compose.redacted.yml",
+      "size": 18177,
+      "description": ""
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/detection/sandbox/firewall/audit/image-manifest.json",
+      "size": 531,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/detection/sandbox/firewall/audit/policy-manifest.json",
+      "size": 2520,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/detection/sandbox/firewall/audit/sensitive-paths.json",
+      "size": 1441,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/detection/sandbox/firewall/audit/squid.conf",
+      "size": 7897,
+      "description": ""
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/detection/sandbox/firewall/logs/access.log",
+      "size": 2745,
+      "description": "Log file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/detection/sandbox/firewall/logs/api-proxy-logs/agent-runtime/started-at-ms",
+      "size": 14,
+      "description": ""
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/detection/sandbox/firewall/logs/api-proxy-logs/harness-observation.json",
+      "size": 118,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/detection/sandbox/firewall/logs/api-proxy-logs/models.json",
+      "size": 4889,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/detection/sandbox/firewall/logs/api-proxy-logs/otel.jsonl",
+      "size": 3560,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/detection/sandbox/firewall/logs/api-proxy-logs/token-tracker-audit.jsonl",
+      "size": 1231,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/detection/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl",
+      "size": 2334,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/detection/sandbox/firewall/logs/audit.jsonl",
+      "size": 5502,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/detection/sandbox/firewall/logs/cache.log",
+      "size": 2783,
+      "description": "Log file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/github_rate_limits.jsonl",
+      "size": 5594,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/jobs.json",
+      "size": 30567,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/mcp-logs/configuration.jsonl",
+      "size": 182,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/mcp-logs/gateway.md",
+      "size": 7248,
+      "description": "Markdown documentation"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/mcp-logs/github.log",
+      "size": 5103,
+      "description": "Log file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/mcp-logs/mcp-gateway.log",
+      "size": 116713,
+      "description": "Log file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/mcp-logs/observed-url-domains.json",
+      "size": 2,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/mcp-logs/rpc-messages.jsonl",
+      "size": 235334,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/mcp-logs/runtime-container.json",
+      "size": 299,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/mcp-logs/safeoutputs.log",
+      "size": 5147,
+      "description": "Log file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/mcp-logs/tools.json",
+      "size": 10633,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/models.json",
+      "size": 2,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/otel-metrics.jsonl",
+      "size": 13527,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/otel.jsonl",
+      "size": 16933,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/pre-agent-audit.txt",
+      "size": 86598,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/run.obom.cdx.json",
+      "size": 14310,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/safe-output-executions.jsonl",
+      "size": 344,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/safe-output-items.jsonl",
+      "size": 393,
+      "description": "Created items manifest (audit trail)"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/safeoutputs.jsonl",
+      "size": 2306,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/sandbox/firewall/audit/awf-resolved-config.json",
+      "size": 12393,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/sandbox/firewall/audit/docker-compose.redacted.yml",
+      "size": 21177,
+      "description": ""
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/sandbox/firewall/audit/image-manifest.json",
+      "size": 531,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/sandbox/firewall/audit/policy-manifest.json",
+      "size": 4002,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/sandbox/firewall/audit/sensitive-paths.json",
+      "size": 1441,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/sandbox/firewall/audit/squid.conf",
+      "size": 12110,
+      "description": ""
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/sandbox/firewall/awf-reflect.json",
+      "size": 99872,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/sandbox/firewall/logs/access.log",
+      "size": 3035,
+      "description": "Log file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/sandbox/firewall/logs/api-proxy-logs/agent-runtime/started-at-ms",
+      "size": 14,
+      "description": ""
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/sandbox/firewall/logs/api-proxy-logs/harness-observation.json",
+      "size": 118,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/sandbox/firewall/logs/api-proxy-logs/models.json",
+      "size": 4889,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/sandbox/firewall/logs/api-proxy-logs/otel.jsonl",
+      "size": 5971,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/sandbox/firewall/logs/api-proxy-logs/token-tracker-audit.jsonl",
+      "size": 2468,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl",
+      "size": 4687,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/sandbox/firewall/logs/audit.jsonl",
+      "size": 6284,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/sandbox/firewall/logs/cache.log",
+      "size": 6319,
+      "description": "Log file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/skill_inventory.json",
+      "size": 205,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/temporary-id-map.json",
+      "size": 156,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/usage/activity/summary.json",
+      "size": 12344,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/usage/agent/execution.json",
+      "size": 89,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/usage/agent/harness_retry.json",
+      "size": 480,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/usage/agent/token_usage.jsonl",
+      "size": 4687,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/usage/agent_usage.json",
+      "size": 208,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/usage/aw_info.json",
+      "size": 2119,
+      "description": "Engine configuration and workflow metadata"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/usage/aw_session.jsonl",
+      "size": 151244,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/usage/detection/detection_result.json",
+      "size": 128,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/usage/detection/execution.json",
+      "size": 93,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/usage/detection/harness_retry.json",
+      "size": 228,
+      "description": "JSON data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/usage/detection/token_usage.jsonl",
+      "size": 2334,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/usage/github_rate_limits.jsonl",
+      "size": 18091,
+      "description": "JSON Lines data file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/usage/graders/grader_manifest.json",
+      "size": 2813,
+      "description": "Grader manifest (configured graders and thresholds)"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/usage/graders/grader_results.json",
+      "size": 3716,
+      "description": "Deterministic grader results for the run"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/.complete",
+      "size": 25,
+      "description": ""
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/0_conclusion.txt",
+      "size": 154638,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/1_safe_outputs.txt",
+      "size": 43367,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/2_detection.txt",
+      "size": 112761,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/3_agent.txt",
+      "size": 498673,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/4_activation.txt",
+      "size": 123916,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/5_pre_activation.txt",
+      "size": 8629,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/activation/10_Checkout base repository snapshot.txt",
+      "size": 12451,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/activation/11_Save agent config folders for base branch restoration.txt",
+      "size": 2096,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/activation/12_Check workflow lock file.txt",
+      "size": 3922,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/activation/13_Check compile-agentic version.txt",
+      "size": 2723,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/activation/15_Create prompt with built-in context.txt",
+      "size": 6419,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/activation/16_Interpolate variables and render templates.txt",
+      "size": 9648,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/activation/17_Substitute placeholders.txt",
+      "size": 4887,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/activation/18_Validate prompt placeholders.txt",
+      "size": 1916,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/activation/19_Print prompt.txt",
+      "size": 26202,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/activation/1_Set up job.txt",
+      "size": 2148,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/activation/20_Inventory installed skills.txt",
+      "size": 2298,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/activation/21_Upload info artifact.txt",
+      "size": 2904,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/activation/22_Stage prompt files for artifact upload.txt",
+      "size": 1637,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/activation/23_Upload activation artifact.txt",
+      "size": 3557,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/activation/2_Setup Scripts.txt",
+      "size": 4152,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/activation/3_Mask OTLP telemetry headers.txt",
+      "size": 1584,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/activation/45_Post Checkout base repository snapshot.txt",
+      "size": 1753,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/activation/46_Post Setup Scripts.txt",
+      "size": 370,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/activation/47_Complete job.txt",
+      "size": 1060,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/activation/4_Generate agentic run info.txt",
+      "size": 4819,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/activation/5_Restore daily AIC scan observations.txt",
+      "size": 4976,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/activation/6_Check daily workflow token guardrail.txt",
+      "size": 15617,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/activation/7_Publish daily AIC scan observations.txt",
+      "size": 2979,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/activation/8_Validate ANTHROPIC_API_KEY secret.txt",
+      "size": 2115,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/activation/9_Check for OAuth tokens.txt",
+      "size": 1755,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/activation/system.txt",
+      "size": 1191,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/agent/10_Download activation artifact.txt",
+      "size": 4122,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/agent/11_Configure Git credentials.txt",
+      "size": 2997,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/agent/13_Setup Node.js.txt",
+      "size": 2965,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/agent/14_Install AWF binary.txt",
+      "size": 3401,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/agent/15_Install Claude Code CLI.txt",
+      "size": 3415,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/agent/16_Determine automatic lockdown mode for GitHub MCP Server.txt",
+      "size": 4245,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/agent/18_Restore inline sub-agents from activation artifact.txt",
+      "size": 3070,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/agent/19_Restore inline skills from activation artifact.txt",
+      "size": 3004,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/agent/1_Set up job.txt",
+      "size": 2901,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/agent/20_Download container images.txt",
+      "size": 8151,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/agent/21_Prepare Safe Outputs Directories.txt",
+      "size": 2861,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/agent/22_Generate Safe Outputs Config.txt",
+      "size": 3978,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/agent/23_Generate Safe Outputs Tools.txt",
+      "size": 7001,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/agent/24_Start MCP Gateway.txt",
+      "size": 21986,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/agent/25_Mount MCP servers as CLIs.txt",
+      "size": 4754,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/agent/26_Clean credentials.txt",
+      "size": 3231,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/agent/27_Audit pre-agent workspace.txt",
+      "size": 2850,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/agent/28_Log GitHub rate limits at agent start.txt",
+      "size": 3701,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/agent/29_Execute Claude Code CLI.txt",
+      "size": 84580,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/agent/2_Setup Scripts.txt",
+      "size": 5173,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/agent/30_Log GitHub rate limits at agent end.txt",
+      "size": 3811,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/agent/31_Detect agent errors.txt",
+      "size": 3583,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/agent/32_Configure Git credentials.txt",
+      "size": 3332,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/agent/33_Stop MCP Gateway.txt",
+      "size": 3506,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/agent/34_Redact secrets in logs.txt",
+      "size": 3918,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/agent/35_Validate recovery envelopes before upload.txt",
+      "size": 3543,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/agent/36_Append agent step summary.txt",
+      "size": 2868,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/agent/37_Copy Safe Outputs.txt",
+      "size": 3071,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/agent/38_Ingest agent output.txt",
+      "size": 7677,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/agent/39_Parse agent logs for step summary.txt",
+      "size": 23742,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/agent/3_Set runtime paths.txt",
+      "size": 3183,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/agent/40_Parse MCP Gateway logs for step summary.txt",
+      "size": 179544,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/agent/41_Print firewall logs.txt",
+      "size": 5523,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/agent/42_Parse token usage for step summary.txt",
+      "size": 5149,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/agent/43_Print AWF reflect summary.txt",
+      "size": 10793,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/agent/44_Generate observability summary.txt",
+      "size": 3794,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/agent/45_Write agent output placeholder if missing.txt",
+      "size": 3718,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/agent/46_Emit OTLP job conclusion before artifacts.txt",
+      "size": 3495,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/agent/47_Validate recovery envelopes before upload.txt",
+      "size": 4664,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/agent/48_Upload agent output fallback artifact.txt",
+      "size": 5774,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/agent/49_Upload agent artifacts.txt",
+      "size": 5327,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/agent/4_Mask OTLP telemetry headers.txt",
+      "size": 2517,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/agent/5_Check OTLP telemetry configuration.txt",
+      "size": 2662,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/agent/6_Checkout repository (gh-aw default).txt",
+      "size": 13384,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/agent/7_Initialize agent execution evidence.txt",
+      "size": 2824,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/agent/8_Create gh-aw temp directory.txt",
+      "size": 2624,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/agent/96_Post Setup Node.js.txt",
+      "size": 50,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/agent/97_Post Checkout repository (gh-aw default).txt",
+      "size": 1893,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/agent/98_Post Setup Scripts.txt",
+      "size": 173,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/agent/99_Complete job.txt",
+      "size": 1540,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/agent/9_Configure gh CLI for GitHub Enterprise.txt",
+      "size": 2755,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/agent/system.txt",
+      "size": 853,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/conclusion/10_Clear Azure token broker evidence directory.txt",
+      "size": 2230,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/conclusion/11_Process no-op messages.txt",
+      "size": 4366,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/conclusion/12_Log detection run.txt",
+      "size": 4054,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/conclusion/13_Record missing tool.txt",
+      "size": 3366,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/conclusion/14_Record incomplete.txt",
+      "size": 3384,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/conclusion/15_Handle agent failure.txt",
+      "size": 9575,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/conclusion/16_Report failed jobs.txt",
+      "size": 3557,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/conclusion/17_Collect usage artifact files.txt",
+      "size": 5250,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/conclusion/18_Generate usage activity summary and unified session.txt",
+      "size": 85541,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/conclusion/19_Upload usage artifact.txt",
+      "size": 4668,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/conclusion/1_Set up job.txt",
+      "size": 2199,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/conclusion/2_Setup Scripts.txt",
+      "size": 4655,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/conclusion/3_Download agent output artifact.txt",
+      "size": 4546,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/conclusion/42_Post Setup Scripts.txt",
+      "size": 370,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/conclusion/43_Complete job.txt",
+      "size": 234,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/conclusion/4_Setup agent output environment variable.txt",
+      "size": 5513,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/conclusion/5_Download workflow metadata.txt",
+      "size": 3678,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/conclusion/8_Download detection artifact.txt",
+      "size": 3724,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/conclusion/9_Download Safe Outputs Items Manifest.txt",
+      "size": 3782,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/conclusion/system.txt",
+      "size": 1785,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/detection/10_Initialize detection execution evidence.txt",
+      "size": 1862,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/detection/11_Clear inherited Copilot session state.txt",
+      "size": 1499,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/detection/12_Clean stale firewall files from agent artifact.txt",
+      "size": 1628,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/detection/13_Download container images.txt",
+      "size": 4535,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/detection/14_Check if detection needed.txt",
+      "size": 2199,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/detection/15_Clear MCP Config for detection.txt",
+      "size": 1662,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/detection/16_Prepare threat detection files.txt",
+      "size": 2297,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/detection/17_Install AWF binary.txt",
+      "size": 2379,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/detection/18_Setup Node.js.txt",
+      "size": 2159,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/detection/19_Install Claude Code CLI.txt",
+      "size": 2392,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/detection/1_Set up job.txt",
+      "size": 2775,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/detection/20_Execute threat detection with AWF.txt",
+      "size": 44020,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/detection/21_Copy detection firewall logs.txt",
+      "size": 2618,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/detection/22_Redact secrets in detection logs.txt",
+      "size": 2926,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/detection/23_Parse threat detection token usage for step summary.txt",
+      "size": 4075,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/detection/24_Redact secrets in detection artifacts.txt",
+      "size": 3105,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/detection/25_Validate threat detection verdict files.txt",
+      "size": 2208,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/detection/26_Upload threat detection artifact.txt",
+      "size": 3930,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/detection/27_Conclude threat detection.txt",
+      "size": 2847,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/detection/2_Setup Scripts.txt",
+      "size": 4155,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/detection/3_Download activation artifact.txt",
+      "size": 3180,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/detection/4_Download agent output artifact.txt",
+      "size": 3955,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/detection/55_Post Setup Node.js.txt",
+      "size": 50,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/detection/56_Post Setup Scripts.txt",
+      "size": 369,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/detection/57_Complete job.txt",
+      "size": 479,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/detection/5_Setup agent output environment variable.txt",
+      "size": 4922,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/detection/6_Clear agent token usage.txt",
+      "size": 1449,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/detection/7_Restore activation metadata.txt",
+      "size": 1649,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/detection/9_Reset threat detection staging.txt",
+      "size": 1521,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/detection/system.txt",
+      "size": 704,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/pre_activation/1_Set up job.txt",
+      "size": 1689,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/pre_activation/2_Setup Scripts.txt",
+      "size": 3728,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/pre_activation/3_Check team membership for workflow.txt",
+      "size": 2503,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/pre_activation/6_Post Setup Scripts.txt",
+      "size": 374,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/pre_activation/7_Complete job.txt",
+      "size": 347,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/pre_activation/system.txt",
+      "size": 728,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/safe_outputs/16_Post Setup Scripts.txt",
+      "size": 372,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/safe_outputs/17_Complete job.txt",
+      "size": 1073,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/safe_outputs/1_Set up job.txt",
+      "size": 2114,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/safe_outputs/2_Setup Scripts.txt",
+      "size": 5713,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/safe_outputs/3_Mask OTLP telemetry headers.txt",
+      "size": 3142,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/safe_outputs/4_Download agent output artifact.txt",
+      "size": 5602,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/safe_outputs/5_Setup agent output environment variable.txt",
+      "size": 6569,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/safe_outputs/6_Configure GH_HOST for enterprise compatibility.txt",
+      "size": 3550,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/safe_outputs/7_Process Safe Outputs.txt",
+      "size": 10337,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/safe_outputs/8_Upload Safe Outputs Items.txt",
+      "size": 4922,
+      "description": "Text file"
+    },
+    {
+      "path": "/home/ikehakinyemi/workspace/go/ci-doctor-lab/.github/aw/logs/run-49161433989/workflow-logs/safe_outputs/system.txt",
+      "size": 782,
+      "description": "Text file"
+    }
+  ],
+  "noops": [
+    {
+      "message": "Created an issue diagnosing the CI failure (git-ignored test fixture orders.json); no further action needed.",
+      "timestamp": "",
+      "workflow_name": "CI Failure Doctor",
+      "run_id": 49161433989
+    }
+  ],
+  "continuation_requests": [],
+  "firewall_token_usage": {
+    "total_input_tokens": 14,
+    "total_output_tokens": 2509,
+    "total_cache_read_tokens": 157469,
+    "total_cache_write_tokens": 35313,
+    "total_requests": 6,
+    "total_duration_ms": 19438,
+    "total_response_bytes": 12349,
+    "cache_efficiency": 0,
+    "total_aic": 12.91474,
+    "aic_found": true,
+    "ambient_context": {
+      "input_tokens": 2,
+      "cached_tokens": 0
+    },
+    "by_model": {
+      "claude-sonnet-5-5": {
+        "provider": "anthropic",
+        "input_tokens": 14,
+        "output_tokens": 2509,
+        "cache_read_tokens": 157469,
+        "cache_write_tokens": 35313,
+        "requests": 6,
+        "duration_ms": 19438,
+        "response_bytes": 12349,
+        "aic": 12.914740000000002
+      }
+    }
+  },
+  "detection_model_usage": [
+    {
+      "model": "claude-sonnet-5-5",
+      "requests": 3
+    }
+  ],
+  "github_rate_limit_usage": {
+    "total_requests_made": 24,
+    "core_consumed": 9,
+    "core_consumed_source": "response_headers_delta",
+    "core_remaining": 4966,
+    "core_limit": 5000,
+    "resources": [
+      {
+        "resource": "core",
+        "requests_made": 24,
+        "quota_consumed": 9,
+        "final_remaining": 4966,
+        "limit": 5000
+      }
+    ]
+  },
+  "firewall_analysis": {
+    "allowed_domains": [
+      "api.anthropic.com:443",
+      "api.github.com:443"
+    ],
+    "total_requests": 9,
+    "allowed_requests": 9,
+    "blocked_requests": 0,
+    "requests_by_domain": {
+      "api.anthropic.com:443": {
+        "allowed": 8,
+        "blocked": 0
+      },
+      "api.github.com:443": {
+        "allowed": 1,
+        "blocked": 0
+      }
+    }
+  },
+  "policy_analysis": {
+    "policy_summary": "9 rules, SSL Bump disabled, DLP disabled",
+    "rule_hits": [],
+    "total_requests": 0,
+    "allowed_count": 0,
+    "denied_count": 0,
+    "unique_domains": 0
+  },
+  "tool_usage": [
+    {
+      "name": "ToolSearch",
+      "call_count": 1,
+      "max_input_size": 36,
+      "max_output_size": 82
+    },
+    {
+      "name": "bash_git ls-files | head ...",
+      "call_count": 1,
+      "max_input_size": 21,
+      "max_output_size": 140
+    },
+    {
+      "name": "github.get_commit",
+      "call_count": 1,
+      "max_input_size": 89
+    },
+    {
+      "name": "github.get_job_logs",
+      "call_count": 1,
+      "max_input_size": 127
+    },
+    {
+      "name": "github.search_issues",
+      "call_count": 1,
+      "max_input_size": 116
+    },
+    {
+      "name": "github.search_repositories",
+      "call_count": 1,
+      "max_input_size": 67
+    },
+    {
+      "name": "github_get_commit",
+      "call_count": 1,
+      "max_input_size": 29,
+      "max_output_size": 694
+    },
+    {
+      "name": "github_get_job_logs",
+      "call_count": 1,
+      "max_input_size": 31,
+      "max_output_size": 57
+    },
+    {
+      "name": "github_search_issues",
+      "call_count": 1,
+      "max_input_size": 29,
+      "max_output_size": 632
+    },
+    {
+      "name": "safeoutputs.create_issue",
+      "call_count": 1,
+      "max_input_size": 2056
+    },
+    {
+      "name": "safeoutputs.noop",
+      "call_count": 1,
+      "max_input_size": 122
+    },
+    {
+      "name": "safeoutputs_create_issue",
+      "call_count": 1,
+      "max_input_size": 521,
+      "max_output_size": 21
+    },
+    {
+      "name": "safeoutputs_noop",
+      "call_count": 1,
+      "max_input_size": 30,
+      "max_output_size": 21
+    }
+  ],
+  "mcp_tool_usage": {
+    "summary": [
+      {
+        "server_name": "github",
+        "tool_name": "get_commit",
+        "call_count": 1,
+        "total_input_size": 89,
+        "total_output_size": 0,
+        "avg_input_size": 89,
+        "max_input_size": 89,
+        "max_output_size": 0
+      },
+      {
+        "server_name": "github",
+        "tool_name": "get_job_logs",
+        "call_count": 1,
+        "total_input_size": 127,
+        "total_output_size": 0,
+        "avg_input_size": 127,
+        "max_input_size": 127,
+        "max_output_size": 0
+      },
+      {
+        "server_name": "github",
+        "tool_name": "search_issues",
+        "call_count": 1,
+        "total_input_size": 116,
+        "total_output_size": 0,
+        "avg_input_size": 116,
+        "max_input_size": 116,
+        "max_output_size": 0
+      },
+      {
+        "server_name": "github",
+        "tool_name": "search_repositories",
+        "call_count": 1,
+        "total_input_size": 67,
+        "total_output_size": 0,
+        "avg_input_size": 67,
+        "max_input_size": 67,
+        "max_output_size": 0
+      },
+      {
+        "server_name": "safeoutputs",
+        "tool_name": "create_issue",
+        "call_count": 1,
+        "total_input_size": 2056,
+        "total_output_size": 0,
+        "avg_input_size": 2056,
+        "max_input_size": 2056,
+        "max_output_size": 0
+      },
+      {
+        "server_name": "safeoutputs",
+        "tool_name": "noop",
+        "call_count": 1,
+        "total_input_size": 122,
+        "total_output_size": 0,
+        "avg_input_size": 122,
+        "max_input_size": 122,
+        "max_output_size": 0
+      }
+    ],
+    "tool_calls": [
+      {
+        "timestamp": "2026-12-13T20:45:42.582Z",
+        "server_name": "github",
+        "tool_name": "search_repositories",
+        "input_size": 0,
+        "output_size": 0,
+        "status": "unknown"
+      },
+      {
+        "timestamp": "2026-12-13T20:45:42.877Z",
+        "server_name": "github",
+        "tool_name": "get_job_logs",
+        "input_size": 0,
+        "output_size": 0,
+        "status": "unknown"
+      },
+      {
+        "timestamp": "2026-12-13T20:45:43.537Z",
+        "server_name": "github",
+        "tool_name": "get_commit",
+        "input_size": 0,
+        "output_size": 0,
+        "status": "unknown"
+      },
+      {
+        "timestamp": "2026-12-13T20:45:44.175Z",
+        "server_name": "github",
+        "tool_name": "search_issues",
+        "input_size": 0,
+        "output_size": 0,
+        "status": "unknown"
+      },
+      {
+        "timestamp": "2026-12-13T20:45:53.880Z",
+        "server_name": "safeoutputs",
+        "tool_name": "create_issue",
+        "input_size": 0,
+        "output_size": 0,
+        "status": "unknown"
+      },
+      {
+        "timestamp": "2026-12-13T20:45:57.311Z",
+        "server_name": "safeoutputs",
+        "tool_name": "noop",
+        "input_size": 0,
+        "output_size": 0,
+        "status": "unknown"
+      }
+    ],
+    "servers": [
+      {
+        "server_name": "github",
+        "tool_call_count": 4,
+        "request_count": 4,
+        "total_input_size": 399,
+        "total_output_size": 0,
+        "avg_input_size": 100,
+        "max_input_size": 127,
+        "avg_duration": "0ns"
+      },
+      {
+        "server_name": "safeoutputs",
+        "tool_call_count": 2,
+        "request_count": 2,
+        "total_input_size": 2178,
+        "total_output_size": 0,
+        "avg_input_size": 1089,
+        "max_input_size": 2056,
+        "avg_duration": "0ns"
+      }
+    ],
+    "filtered_events": [
+      {
+        "timestamp": "2026-12-13T20:45:43.401Z",
+        "server_id": "github",
+        "tool_name": "get_job_logs",
+        "description": "resource:get_job_logs",
+        "reason": "Resource 'resource:get_job_logs' has lower integrity than agent requires. The agent cannot read data with integrity below \"approved\".",
+        "integrity_tags": [
+          "none:public"
+        ]
+      }
+    ]
+  },
+  "created_items": [
+    {
+      "status": "success",
+      "type": "create_issue",
+      "url": "https://github.com/Ikeh-Akinyemi/ci-doctor-lab/issues/5",
+      "number": 5,
+      "repo": "Ikeh-Akinyemi/ci-doctor-lab",
+      "provider": "github",
+      "id": 6986463716,
+      "target": {
+        "number": 5,
+        "provider": "github",
+        "repository": "Ikeh-Akinyemi/ci-doctor-lab"
+      },
+      "temporaryId": "aw_TIXRakTP",
+      "metadata": {
+        "node_id": "I_kwDOWSBIGc8AAAABoGz55A"
+      },
+      "timestamp": "2026-12-13T20:47:36.971Z"
+    }
+  ],
+  "graders": {
+    "version": 2,
+    "results": [
+      {
+        "id": "artifact-production",
+        "name": "Artifact Production",
+        "status": "pass",
+        "value": 1,
+        "unit": "count",
+        "direction": "higher_is_better"
+      },
+      {
+        "id": "context-growth",
+        "name": "Context Growth",
+        "status": "pass",
+        "value": 23.146788990825687,
+        "unit": "factor",
+        "direction": "lower_is_better"
+      },
+      {
+        "id": "execution-duration",
+        "name": "Execution Duration",
+        "status": "pass",
+        "value": 19438,
+        "unit": "ms",
+        "direction": "lower_is_better"
+      },
+      {
+        "id": "execution-step-count",
+        "name": "Execution Step Count",
+        "status": "pass",
+        "value": 6,
+        "unit": "count",
+        "direction": "lower_is_better"
+      },
+      {
+        "id": "loops",
+        "name": "Loops",
+        "status": "pass",
+        "value": 0,
+        "unit": "count",
+        "passed": true,
+        "direction": "lower_is_better",
+        "threshold": 3
+      },
+      {
+        "id": "retries",
+        "name": "Retries",
+        "status": "pass",
+        "value": 0,
+        "unit": "count",
+        "passed": true,
+        "direction": "lower_is_better",
+        "threshold": 10
+      },
+      {
+        "id": "tool-failure-count",
+        "name": "Tool Failure Count",
+        "status": "pass",
+        "value": 1,
+        "unit": "count",
+        "passed": true,
+        "direction": "lower_is_better",
+        "threshold": 5
+      },
+      {
+        "id": "tool-success-rate",
+        "name": "Tool Success Rate",
+        "status": "pass",
+        "value": 0.875,
+        "unit": "ratio",
+        "passed": true,
+        "direction": "higher_is_better",
+        "threshold": 0.8
+      },
+      {
+        "id": "trajectory-efficiency",
+        "name": "Trajectory Efficiency",
+        "status": "pass",
+        "value": 1,
+        "unit": "ratio",
+        "direction": "higher_is_better"
+      },
+      {
+        "id": "working-set-rebuild-factor",
+        "name": "Working-Set Rebuild Factor",
+        "status": "pass",
+        "value": 3.5,
+        "unit": "factor",
+        "direction": "lower_is_better"
+      }
+    ],
+    "total": 10,
+    "passed": 10,
+    "failed": 0,
+    "error_count": 0,
+    "unavailable_count": 0
+  },
+  "ledger": {
+    "transactions_added": 0
+  },
+  "friction": {
+    "measurement_state": "statistical",
+    "canonical_unit": "aic",
+    "sources": [
+      "agent_token_usage",
+      "firewall",
+      "mcp_gateway"
+    ],
+    "total_events": 1,
+    "total_occurrences": 1,
+    "counted_occurrences": 1,
+    "suppressed_occurrences": 0,
+    "cost": {
+      "aic": 2.152456666666667,
+      "tokens": {
+        "input": 2,
+        "output": 418,
+        "cache_read": 26245,
+        "cache_write": 5886,
+        "reasoning": 0,
+        "total": 32551
+      },
+      "turns": 0,
+      "tool_calls": 1,
+      "latency_ms": 0
+    },
+    "total_run_aic": 12.914740000000002,
+    "friction_ratio": 0.16666666666666669,
+    "dimension_states": {
+      "aic": "statistical",
+      "latency_ms": "unavailable",
+      "tokens": "statistical",
+      "tool_calls": "measured",
+      "turns": "unavailable"
+    },
+    "uncertainty": {
+      "aic": {
+        "state": "statistical",
+        "method": "mean_invocation_apportionment",
+        "confidence": "low",
+        "relative_error": 0.41723513195247136,
+        "lower_bound": 0.392218805642926,
+        "upper_bound": 3.9126945276904084,
+        "confidence_level": 0.95,
+        "sample_size": 6,
+        "basis": "AI credits of errored invocations (measured), of linked follow-up invocations (causal), or the mean healthy-invocation cost (statistical)"
+      },
+      "latency_ms": {
+        "state": "unavailable",
+        "method": "none",
+        "confidence": "none",
+        "sample_size": 1,
+        "basis": "wall-clock duration recorded on the failing tool call or invocation"
+      },
+      "tokens": {
+        "state": "statistical",
+        "method": "mean_invocation_apportionment",
+        "confidence": "medium",
+        "relative_error": 0.047822955128351614,
+        "lower_bound": 29499.89737572937,
+        "upper_bound": 35602.10262427063,
+        "confidence_level": 0.95,
+        "sample_size": 6,
+        "basis": "token classes of the attributed invocations"
+      },
+      "tool_calls": {
+        "state": "measured",
+        "method": "direct_record",
+        "confidence": "high",
+        "relative_error": 0,
+        "lower_bound": 1,
+        "upper_bound": 1,
+        "sample_size": 1,
+        "basis": "counted friction occurrences that consumed a tool call"
+      },
+      "turns": {
+        "state": "unavailable",
+        "method": "none",
+        "confidence": "none",
+        "basis": "one additional turn per errored or retried model invocation"
+      }
+    },
+    "drivers": [
+      {
+        "driver": "integrity_filter",
+        "class": "integrity_filter",
+        "source": "mcp_gateway",
+        "events": 1,
+        "occurrences": 1,
+        "counted_occurrences": 1,
+        "suppressed_occurrences": 0,
+        "state": "statistical",
+        "cost": {
+          "aic": 2.152456666666667,
+          "tokens": {
+            "input": 2,
+            "output": 418,
+            "cache_read": 26245,
+            "cache_write": 5886,
+            "reasoning": 0,
+            "total": 32551
+          },
+          "turns": 0,
+          "tool_calls": 1,
+          "latency_ms": 0
+        }
+      }
+    ],
+    "groups": [
+      {
+        "group_id": "integrity_filter",
+        "primary_source": "mcp_gateway",
+        "event_ids": [
+          "integrity_filter:get_job_logs"
+        ],
+        "total_occurrences": 1,
+        "counted_occurrences": 1,
+        "suppressed_occurrences": 0,
+        "rule": "highest-fidelity source owns overlapping occurrences; lower-fidelity sources contribute only their excess"
+      }
+    ],
+    "events": [
+      {
+        "id": "integrity_filter:get_job_logs",
+        "driver": "integrity_filter",
+        "source": "mcp_gateway",
+        "group_id": "integrity_filter",
+        "label": "get_job_logs",
+        "occurrences": 1,
+        "counted_occurrences": 1,
+        "suppressed_occurrences": 0,
+        "attribution_class": "statistically_estimated",
+        "state": "statistical",
+        "estimation_method": "mean_invocation_apportionment",
+        "lower_bound_aic": 0.392218805642926,
+        "upper_bound_aic": 3.9126945276904084,
+        "confidence": "low",
+        "dimension_states": {
+          "aic": "statistical",
+          "latency_ms": "unsupported",
+          "tokens": "statistical",
+          "tool_calls": "measured",
+          "turns": "unsupported"
+        },
+        "cost": {
+          "aic": 2.152456666666667,
+          "tokens": {
+            "input": 2,
+            "output": 418,
+            "cache_read": 26245,
+            "cache_write": 5886,
+            "reasoning": 0,
+            "total": 32551
+          },
+          "turns": 0,
+          "tool_calls": 1,
+          "latency_ms": 0
+        }
+      }
+    ],
+    "unmeasured_drivers": [
+      {
+        "driver": "agent_api_error",
+        "reason": "no_occurrences"
+      },
+      {
+        "driver": "firewall_block",
+        "reason": "no_occurrences"
+      },
+      {
+        "driver": "mcp_tool_error",
+        "reason": "no_occurrences"
+      },
+      {
+        "driver": "session_tool_failure",
+        "reason": "source_unavailable:agent_session"
+      }
+    ]
+  },
+  "retries": {
+    "agent_retries": 0,
+    "detection_retries": 0,
+    "attempts": [
+      {
+        "attempt": 1,
+        "attemptId": "startup:1",
+        "exitCode": 0,
+        "failureClasses": [],
+        "startedAt": 1797194713272,
+        "finishedAt": 1797194762362,
+        "strategy": "restart",
+        "backoffMs": 0,
+        "outcome": "success",
+        "layer": "startup",
+        "phase": "agent",
+        "path": "agent/harness_retry.json"
+      },
+      {
+        "attempt": 1,
+        "attemptId": "harness:1",
+        "startupAttemptId": "startup:1",
+        "exitCode": 0,
+        "failureClasses": [],
+        "startedAt": 1797194739815,
+        "finishedAt": 1797194760238,
+        "strategy": "restart",
+        "backoffMs": 0,
+        "outcome": "success",
+        "layer": "harness",
+        "phase": "agent",
+        "path": "agent/harness_retry.json"
+      },
+      {
+        "attempt": 1,
+        "attemptId": "harness:1",
+        "exitCode": null,
+        "failureClasses": [],
+        "startedAt": 1797194827650,
+        "strategy": "restart",
+        "backoffMs": 0,
+        "outcome": "running",
+        "layer": "harness",
+        "phase": "detection",
+        "path": "threat-detection/detection_harness_retry.json"
+      }
+    ],
+    "engine_retries": 0,
+    "detection_engine_retries": 0
+  }
+}

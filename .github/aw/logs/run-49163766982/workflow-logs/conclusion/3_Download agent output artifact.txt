@@ -1,0 +1,46 @@
+﻿2026-12-13T21:09:31.9452966Z ##[group]Run actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+2026-12-13T21:09:31.9453789Z with:
+2026-12-13T21:09:31.9454227Z   pattern: {agent,agent-output-fallback}
+2026-12-13T21:09:31.9454785Z   merge-multiple: true
+2026-12-13T21:09:31.9455232Z   path: /tmp/gh-aw/
+2026-12-13T21:09:31.9455695Z   repository: Ikeh-Akinyemi/ci-doctor-lab
+2026-12-13T21:09:31.9456269Z   run-id: 49163766982
+2026-12-13T21:09:31.9456714Z   skip-decompress: false
+2026-12-13T21:09:31.9459110Z   digest-mismatch: error
+2026-12-13T21:09:31.9459601Z env:
+2026-12-13T21:09:31.9460007Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T21:09:31.9460783Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T21:09:31.9461308Z   GH_AW_OTEL_METRICS: true
+2026-12-13T21:09:31.9461797Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T21:09:31.9463158Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49163766982,github.run_id=49163766982,gh-aw.engine.id=claude
+2026-12-13T21:09:31.9464569Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T21:09:31.9465110Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T21:09:31.9465615Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T21:09:31.9466147Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T21:09:31.9466736Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T21:09:31.9468190Z   GH_AW_JOB_DISPLAY_NAMES: {"activation":"activation","agent":"agent","conclusion":"conclusion","detection":"detection","pre_activation":"pre_activation","safe_outputs":"safe_outputs"}
+2026-12-13T21:09:31.9470019Z   GH_AW_JOB_RESULTS: {"activation":{"result":"success"},"agent":{"result":"success"},"detection":{"result":"success"},"safe_outputs":{"result":"success"}}
+2026-12-13T21:09:31.9471856Z   GH_AW_JOB_TIMING_ELIGIBLE: {"activation":true,"agent":true,"conclusion":true,"detection":true,"pre_activation":true,"safe_outputs":true}
+2026-12-13T21:09:31.9472908Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T21:09:31.9473608Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-13T21:09:31.9474473Z   GITHUB_AW_OTEL_TRACE_ID: cec7bcd7698ae2acd5aceb116f23a0ab
+2026-12-13T21:09:31.9475169Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 25593f8493162590
+2026-12-13T21:09:31.9475784Z   GITHUB_AW_OTEL_JOB_START_MS: 1797196171904
+2026-12-13T21:09:31.9476327Z ##[endgroup]
+2026-12-13T21:09:32.4037303Z Found 7 artifact(s)
+2026-12-13T21:09:32.4044376Z Filtering artifacts by pattern '{agent,agent-output-fallback}'
+2026-12-13T21:09:32.4077646Z Preparing to download the following artifacts:
+2026-12-13T21:09:32.4081923Z - agent-output-fallback (ID: 16697575927, Size: 4574, Expected Digest: sha256:c44ae80ef706d254ea709560ed6a26d84b62c32da6d8305bc89bea1779b18214)
+2026-12-13T21:09:32.4085936Z - agent (ID: 16696807619, Size: 170572, Expected Digest: sha256:e0a5aa4f1e053df0878fc5e17d9ab1cb591bae5e5cb4f9b97ac4dceb817c0b8f)
+2026-12-13T21:09:32.8823629Z Redirecting to blob download url: https://productionresultssa32.blob.core.windows.net/actions-results/e72b8431-9f05-8ed3-8dc2-a5634aa10d6a/workflow-job-run-0d3c5f9b-c924-5805-8a7e-04228a17a17b/artifacts/daa0da78a4f899948f184de1c2267d4cff63de5d280692a88333f56508605a86.zip
+2026-12-13T21:09:32.8827772Z Starting download of artifact to: /tmp/gh-aw
+2026-12-13T21:09:32.8869555Z Redirecting to blob download url: https://productionresultssa32.blob.core.windows.net/actions-results/e72b8431-9f05-8ed3-8dc2-a5634aa10d6a/workflow-job-run-0d3c5f9b-c924-5805-8a7e-04228a17a17b/artifacts/d4f0bc5a29de06b510f9aa428f1eedba926012b591fef7a518e776a7c9bd1824.zip
+2026-12-13T21:09:32.8875260Z Starting download of artifact to: /tmp/gh-aw
+2026-12-13T21:09:33.0893571Z (node:2537) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+2026-12-13T21:09:33.0895791Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-13T21:09:33.1079321Z SHA256 digest of downloaded artifact is c44ae80ef706d254ea709560ed6a26d84b62c32da6d8305bc89bea1779b18214
+2026-12-13T21:09:33.1084162Z Artifact download completed successfully.
+2026-12-13T21:09:33.2986667Z SHA256 digest of downloaded artifact is e0a5aa4f1e053df0878fc5e17d9ab1cb591bae5e5cb4f9b97ac4dceb817c0b8f
+2026-12-13T21:09:33.2992899Z Artifact download completed successfully.
+2026-12-13T21:09:33.2995979Z Total of 2 artifact(s) downloaded
+2026-12-13T21:09:33.3004204Z Download artifact has finished successfully

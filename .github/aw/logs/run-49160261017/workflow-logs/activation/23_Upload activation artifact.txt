@@ -1,0 +1,55 @@
+﻿2026-12-13T20:33:31.7849320Z ##[group]Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+2026-12-13T20:33:31.7849792Z with:
+2026-12-13T20:33:31.7850002Z   name: activation
+2026-12-13T20:33:31.7850240Z   include-hidden-files: true
+2026-12-13T20:33:31.7889769Z   path: /tmp/gh-aw/aw_info.json
+/tmp/gh-aw/models.json
+/tmp/gh-aw/aw-prompts/prompt.txt
+/tmp/gh-aw/aw-prompts/system.txt
+/tmp/gh-aw/aw-prompts/user.txt
+/tmp/gh-aw/aw-prompts/prompt-template.txt
+/tmp/gh-aw/aw-prompts/prompt-import-tree.json
+/tmp/gh-aw/aw-prompts/prompt-literal-values.json
+/tmp/gh-aw/github_rate_limits.jsonl
+/tmp/gh-aw/base
+/tmp/gh-aw/.claude/agents
+/tmp/gh-aw/.claude/skills
+/tmp/gh-aw/skill_inventory.json
+
+2026-12-13T20:33:31.7891466Z   if-no-files-found: ignore
+2026-12-13T20:33:31.7891729Z   retention-days: 1
+2026-12-13T20:33:31.7891949Z   compression-level: 6
+2026-12-13T20:33:31.7892171Z   overwrite: false
+2026-12-13T20:33:31.7892369Z   archive: true
+2026-12-13T20:33:31.7892567Z env:
+2026-12-13T20:33:31.7892763Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T20:33:31.7893067Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T20:33:31.7893329Z   GH_AW_OTEL_METRICS: true
+2026-12-13T20:33:31.7893575Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T20:33:31.7894375Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49160261017,github.run_id=49160261017,gh-aw.engine.id=claude
+2026-12-13T20:33:31.7895172Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T20:33:31.7895431Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T20:33:31.7895669Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T20:33:31.7895941Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T20:33:31.7896245Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T20:33:31.7896498Z   GH_AW_MAX_DAILY_AI_CREDITS: 5000
+2026-12-13T20:33:31.7896763Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T20:33:31.7897123Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-13T20:33:31.7897699Z   GITHUB_AW_OTEL_TRACE_ID: daea65878f8d6863b3c10e6d5c141a1c
+2026-12-13T20:33:31.7898283Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 73b3ddd5b19264f7
+2026-12-13T20:33:31.7898817Z   GITHUB_AW_OTEL_JOB_START_MS: 1797193995321
+2026-12-13T20:33:31.7899097Z ##[endgroup]
+2026-12-13T20:33:32.6030130Z Multiple search paths detected. Calculating the least common ancestor of all paths
+2026-12-13T20:33:32.6032630Z The least common ancestor is /tmp/gh-aw. This will be the root directory of the artifact
+2026-12-13T20:33:32.6033143Z With the provided path, there will be 11 files uploaded
+2026-12-13T20:33:32.6033645Z Artifact name is valid!
+2026-12-13T20:33:32.6033891Z Root directory input is valid!
+2026-12-13T20:33:32.6036805Z Uploading artifact: activation.zip
+2026-12-13T20:33:32.6037290Z Beginning upload of artifact content to blob storage
+2026-12-13T20:33:32.8050572Z Uploaded bytes 80138
+2026-12-13T20:33:32.8702188Z Finished uploading artifact content to blob storage!
+2026-12-13T20:33:32.8705780Z SHA256 digest of uploaded artifact is ff38204b34b7f97e44e13b1a1b650bf8570d816f10c52f2fe151a087c5d599d9
+2026-12-13T20:33:32.8710608Z Finalizing artifact upload
+2026-12-13T20:33:33.3559731Z Artifact activation successfully finalized. Artifact ID 16695024713
+2026-12-13T20:33:33.3560436Z Artifact activation has been successfully uploaded! Final size is 80138 bytes. Artifact ID is 16695024713
+2026-12-13T20:33:33.3564458Z Artifact download URL: https://github.com/Ikeh-Akinyemi/ci-doctor-lab/actions/runs/49160261017/artifacts/16695024713

@@ -1,0 +1,69 @@
+﻿2026-12-13T21:08:08.2330279Z ##[group]Run mkdir -p /tmp/gh-aw/
+2026-12-13T21:08:08.2330555Z [36;1mmkdir -p /tmp/gh-aw/[0m
+2026-12-13T21:08:08.2330742Z [36;1mfind "/tmp/gh-aw/" -type f -print[0m
+2026-12-13T21:08:08.2330976Z [36;1mif [ -f "/tmp/gh-aw/agent_output.json" ]; then[0m
+2026-12-13T21:08:08.2331267Z [36;1m  echo "GH_AW_AGENT_OUTPUT=/tmp/gh-aw/agent_output.json" >> "$GITHUB_OUTPUT"[0m
+2026-12-13T21:08:08.2331523Z [36;1mfi[0m
+2026-12-13T21:08:08.2361470Z shell: /usr/bin/bash -e {0}
+2026-12-13T21:08:08.2361638Z env:
+2026-12-13T21:08:08.2361768Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T21:08:08.2361932Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T21:08:08.2362090Z   GH_AW_OTEL_METRICS: true
+2026-12-13T21:08:08.2362247Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T21:08:08.2362706Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49163766982,github.run_id=49163766982,gh-aw.engine.id=claude
+2026-12-13T21:08:08.2363153Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T21:08:08.2363344Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T21:08:08.2363502Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T21:08:08.2363675Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T21:08:08.2363863Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T21:08:08.2364031Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T21:08:08.2364211Z   GH_AW_NODE: /opt/runner-cache/externals/node24/bin/node
+2026-12-13T21:08:08.2364725Z   GITHUB_AW_OTEL_TRACE_ID: cec7bcd7698ae2acd5aceb116f23a0ab
+2026-12-13T21:08:08.2364943Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: c60323309da62dec
+2026-12-13T21:08:08.2365137Z   GITHUB_AW_OTEL_JOB_START_MS: 1797196086396
+2026-12-13T21:08:08.2365308Z ##[endgroup]
+2026-12-13T21:08:08.2456393Z /tmp/gh-aw/agent-session.jsonl
+2026-12-13T21:08:08.2456708Z /tmp/gh-aw/agent_execution_exit_code.txt
+2026-12-13T21:08:08.2456996Z /tmp/gh-aw/aw-prompts/system.txt
+2026-12-13T21:08:08.2457256Z /tmp/gh-aw/aw-prompts/prompt.txt
+2026-12-13T21:08:08.2457520Z /tmp/gh-aw/aw-prompts/user.txt
+2026-12-13T21:08:08.2457711Z /tmp/gh-aw/claude-debug.log
+2026-12-13T21:08:08.2457871Z /tmp/gh-aw/github_rate_limits.jsonl
+2026-12-13T21:08:08.2458038Z /tmp/gh-aw/awf-config.json
+2026-12-13T21:08:08.2458197Z /tmp/gh-aw/mcp-logs/runtime-container.json
+2026-12-13T21:08:08.2458392Z /tmp/gh-aw/mcp-logs/observed-url-domains.json
+2026-12-13T21:08:08.2458760Z /tmp/gh-aw/mcp-logs/github.log
+2026-12-13T21:08:08.2458928Z /tmp/gh-aw/mcp-logs/safeoutputs.log
+2026-12-13T21:08:08.2459101Z /tmp/gh-aw/mcp-logs/rpc-messages.jsonl
+2026-12-13T21:08:08.2459277Z /tmp/gh-aw/mcp-logs/configuration.jsonl
+2026-12-13T21:08:08.2459450Z /tmp/gh-aw/mcp-logs/gateway.md
+2026-12-13T21:08:08.2459607Z /tmp/gh-aw/mcp-logs/mcp-gateway.log
+2026-12-13T21:08:08.2459771Z /tmp/gh-aw/mcp-logs/tools.json
+2026-12-13T21:08:08.2460023Z /tmp/gh-aw/skill_inventory.json
+2026-12-13T21:08:08.2460397Z /tmp/gh-aw/pre-agent-audit.txt
+2026-12-13T21:08:08.2460644Z /tmp/gh-aw/safeoutputs.jsonl
+2026-12-13T21:08:08.2460878Z /tmp/gh-aw/agent_output.json
+2026-12-13T21:08:08.2461078Z /tmp/gh-aw/otel.jsonl
+2026-12-13T21:08:08.2461229Z /tmp/gh-aw/agent_execution.json
+2026-12-13T21:08:08.2461392Z /tmp/gh-aw/otel-metrics.jsonl
+2026-12-13T21:08:08.2461555Z /tmp/gh-aw/agent/harness_retry.json
+2026-12-13T21:08:08.2461726Z /tmp/gh-aw/agent/model-resolution.json
+2026-12-13T21:08:08.2461898Z /tmp/gh-aw/agent-errors.jsonl
+2026-12-13T21:08:08.2462053Z /tmp/gh-aw/agent-stdio.log
+2026-12-13T21:08:08.2462259Z /tmp/gh-aw/agent_usage.json
+2026-12-13T21:08:08.2462528Z /tmp/gh-aw/sandbox/firewall/awf-reflect.json
+2026-12-13T21:08:08.2462852Z /tmp/gh-aw/sandbox/firewall/audit/sensitive-paths.json
+2026-12-13T21:08:08.2463193Z /tmp/gh-aw/sandbox/firewall/audit/policy-manifest.json
+2026-12-13T21:08:08.2463459Z /tmp/gh-aw/sandbox/firewall/audit/image-manifest.json
+2026-12-13T21:08:08.2463680Z /tmp/gh-aw/sandbox/firewall/audit/squid.conf
+2026-12-13T21:08:08.2463904Z /tmp/gh-aw/sandbox/firewall/audit/docker-compose.redacted.yml
+2026-12-13T21:08:08.2464147Z /tmp/gh-aw/sandbox/firewall/audit/awf-resolved-config.json
+2026-12-13T21:08:08.2464637Z /tmp/gh-aw/sandbox/firewall/logs/cache.log
+2026-12-13T21:08:08.2464868Z /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/harness-observation.json
+2026-12-13T21:08:08.2465135Z /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/models.json
+2026-12-13T21:08:08.2465402Z /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/agent-runtime/started-at-ms
+2026-12-13T21:08:08.2465663Z /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/otel.jsonl
+2026-12-13T21:08:08.2465918Z /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-tracker-audit.jsonl
+2026-12-13T21:08:08.2466193Z /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+2026-12-13T21:08:08.2466423Z /tmp/gh-aw/sandbox/firewall/logs/audit.jsonl
+2026-12-13T21:08:08.2466620Z /tmp/gh-aw/sandbox/firewall/logs/access.log

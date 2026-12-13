@@ -1,0 +1,49 @@
+﻿2026-12-13T20:54:19.6202493Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-13T20:54:19.6203185Z with:
+2026-12-13T20:54:19.6208546Z   github-token: ***
+2026-12-13T20:54:19.6209890Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'restore_aic_scan_cache.cjs'));
+await main();
+
+2026-12-13T20:54:19.6211234Z   debug: false
+2026-12-13T20:54:19.6211590Z   user-agent: actions/github-script
+2026-12-13T20:54:19.6212218Z   result-encoding: json
+2026-12-13T20:54:19.6212502Z   retries: 0
+2026-12-13T20:54:19.6212786Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-13T20:54:19.6213117Z env:
+2026-12-13T20:54:19.6213372Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T20:54:19.6214554Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T20:54:19.6214899Z   GH_AW_OTEL_METRICS: true
+2026-12-13T20:54:19.6215248Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T20:54:19.6216082Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49162473743,github.run_id=49162473743,gh-aw.engine.id=claude
+2026-12-13T20:54:19.6216914Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T20:54:19.6217214Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T20:54:19.6217498Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T20:54:19.6217821Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T20:54:19.6218172Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T20:54:19.6218467Z   GH_AW_MAX_DAILY_AI_CREDITS: 5000
+2026-12-13T20:54:19.6218773Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T20:54:19.6219187Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-13T20:54:19.6219747Z   GITHUB_AW_OTEL_TRACE_ID: 48df2b489e939c95d78f285225804202
+2026-12-13T20:54:19.6220148Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 6312f3eaac0fd544
+2026-12-13T20:54:19.6220510Z   GITHUB_AW_OTEL_JOB_START_MS: 1797195258860
+2026-12-13T20:54:19.6220840Z   GH_AW_HAS_SLASH_COMMAND: false
+2026-12-13T20:54:19.6221142Z   GH_AW_HAS_LABEL_COMMAND: false
+2026-12-13T20:54:19.6221425Z ##[endgroup]
+2026-12-13T20:54:20.7259171Z [daily-aic-cache] Querying workflow-specific run history: {"workflowId":452511833}
+2026-12-13T20:54:21.0858306Z [daily-aic-cache] Workflow-specific run history returned candidates: {"workflowId":452511833,"runs":10}
+2026-12-13T20:54:21.0864561Z [daily-aic-cache] Evaluated snapshot producer: {"producerRunId":49162382917,"isCurrentRun":false,"trusted":false,"workflowMatches":true,"pathMatches":true,"repositoryMatches":true,"defaultBranchMatches":true,"headRepositoryMatches":true}
+2026-12-13T20:54:21.0869070Z [daily-aic-cache] Evaluated snapshot producer: {"producerRunId":49161433989,"isCurrentRun":false,"trusted":false,"workflowMatches":true,"pathMatches":true,"repositoryMatches":true,"defaultBranchMatches":true,"headRepositoryMatches":true}
+2026-12-13T20:54:21.0873633Z [daily-aic-cache] Evaluated snapshot producer: {"producerRunId":49161196209,"isCurrentRun":false,"trusted":false,"workflowMatches":true,"pathMatches":true,"repositoryMatches":true,"defaultBranchMatches":true,"headRepositoryMatches":true}
+2026-12-13T20:54:21.0878582Z [daily-aic-cache] Evaluated snapshot producer: {"producerRunId":49160261017,"isCurrentRun":false,"trusted":false,"workflowMatches":true,"pathMatches":true,"repositoryMatches":true,"defaultBranchMatches":true,"headRepositoryMatches":true}
+2026-12-13T20:54:21.0884716Z [daily-aic-cache] Evaluated snapshot producer: {"producerRunId":49160080874,"isCurrentRun":false,"trusted":false,"workflowMatches":true,"pathMatches":true,"repositoryMatches":true,"defaultBranchMatches":true,"headRepositoryMatches":true}
+2026-12-13T20:54:21.0889990Z [daily-aic-cache] Evaluated snapshot producer: {"producerRunId":49159447971,"isCurrentRun":false,"trusted":false,"workflowMatches":true,"pathMatches":true,"repositoryMatches":true,"defaultBranchMatches":true,"headRepositoryMatches":true}
+2026-12-13T20:54:21.0894070Z [daily-aic-cache] Evaluated snapshot producer: {"producerRunId":49159355754,"isCurrentRun":false,"trusted":false,"workflowMatches":true,"pathMatches":true,"repositoryMatches":true,"defaultBranchMatches":true,"headRepositoryMatches":true}
+2026-12-13T20:54:21.0897061Z [daily-aic-cache] Evaluated snapshot producer: {"producerRunId":49153658412,"isCurrentRun":false,"trusted":false,"workflowMatches":true,"pathMatches":true,"repositoryMatches":true,"defaultBranchMatches":true,"headRepositoryMatches":true}
+2026-12-13T20:54:21.0900288Z [daily-aic-cache] Evaluated snapshot producer: {"producerRunId":49140775099,"isCurrentRun":false,"trusted":false,"workflowMatches":true,"pathMatches":true,"repositoryMatches":true,"defaultBranchMatches":true,"headRepositoryMatches":true}
+2026-12-13T20:54:21.0903588Z [daily-aic-cache] Evaluated snapshot producer: {"producerRunId":49139848672,"isCurrentRun":false,"trusted":false,"workflowMatches":true,"pathMatches":true,"repositoryMatches":true,"defaultBranchMatches":true,"headRepositoryMatches":true}
+2026-12-13T20:54:21.0905832Z [daily-aic-cache] No trusted scan snapshot found; resolve the complete window from usage artifacts.
+2026-12-13T20:54:21.0909849Z [daily-aic-cache] GitHub API rate limit level: {"requests":2,"remaining":4951,"limit":5000,"used":49,"reset":"2026-12-13T21:32:52.000Z"}

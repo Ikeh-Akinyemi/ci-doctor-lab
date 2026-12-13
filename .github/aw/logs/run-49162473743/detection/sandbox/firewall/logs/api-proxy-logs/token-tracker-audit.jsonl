@@ -1,0 +1,6 @@
+{"ts":1797195459522,"event":"TRACK_START","rid":"4b2c937b-3c4d-466f-bf84-567ac2280c5a","provider":"anthropic","path":"/v1/messages?beta=true","streaming":true,"ct":"text/event-stream; charset=utf-8","ce":"gzip","status":200}
+{"ts":1797195459794,"event":"TRACK_END","rid":"4b2c937b-3c4d-466f-bf84-567ac2280c5a","result":"ok","streaming":true,"model":"claude-sonnet-5-5","input":2,"output":74,"cache_read":0}
+{"ts":1797195460397,"event":"TRACK_START","rid":"b55adcc7-568b-470c-bd88-8ce7e061ea80","provider":"anthropic","path":"/v1/messages?beta=true","streaming":true,"ct":"text/event-stream; charset=utf-8","ce":"gzip","status":200}
+{"ts":1797195460541,"event":"TRACK_END","rid":"b55adcc7-568b-470c-bd88-8ce7e061ea80","result":"ok","streaming":true,"model":"claude-sonnet-5-5","input":2,"output":55,"cache_read":33901}
+{"ts":1797195461090,"event":"TRACK_START","rid":"2613ddda-57ef-4ec2-9e8b-d56ae2039e62","provider":"anthropic","path":"/v1/messages?beta=true","streaming":true,"ct":"text/event-stream; charset=utf-8","ce":"gzip","status":200}
+{"ts":1797195461347,"event":"TRACK_END","rid":"2613ddda-57ef-4ec2-9e8b-d56ae2039e62","result":"ok","streaming":true,"model":"claude-sonnet-5-5","input":2,"output":76,"cache_read":35121}

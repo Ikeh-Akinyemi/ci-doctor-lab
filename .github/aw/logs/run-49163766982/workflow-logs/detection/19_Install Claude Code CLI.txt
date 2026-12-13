@@ -1,0 +1,30 @@
+﻿2026-12-13T21:08:17.9810105Z ##[group]Run npm install -g @anthropic-ai/claude-code@2.1.332
+2026-12-13T21:08:17.9810421Z [36;1mnpm install -g @anthropic-ai/claude-code@2.1.332[0m
+2026-12-13T21:08:17.9843604Z shell: /usr/bin/bash -e {0}
+2026-12-13T21:08:17.9843777Z env:
+2026-12-13T21:08:17.9843916Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T21:08:17.9844096Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T21:08:17.9844255Z   GH_AW_OTEL_METRICS: true
+2026-12-13T21:08:17.9844569Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T21:08:17.9845034Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49163766982,github.run_id=49163766982,gh-aw.engine.id=claude
+2026-12-13T21:08:17.9845492Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T21:08:17.9845651Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T21:08:17.9845814Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T21:08:17.9845988Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T21:08:17.9846182Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T21:08:17.9846362Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T21:08:17.9846548Z   GH_AW_NODE: /opt/runner-cache/externals/node24/bin/node
+2026-12-13T21:08:17.9846789Z   GITHUB_AW_OTEL_TRACE_ID: cec7bcd7698ae2acd5aceb116f23a0ab
+2026-12-13T21:08:17.9847013Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: c60323309da62dec
+2026-12-13T21:08:17.9847346Z   GITHUB_AW_OTEL_JOB_START_MS: 1797196086396
+2026-12-13T21:08:17.9847540Z   GH_AW_RUNTIME_TMP_DIR: /tmp/gh-aw-runtime-PG91IB
+2026-12-13T21:08:17.9847736Z   GH_AW_RUNTIME_TMP_ID: 66305:8557978:1001
+2026-12-13T21:08:17.9847916Z   TMPDIR: /tmp/gh-aw-runtime-PG91IB
+2026-12-13T21:08:17.9848086Z   NPM_CONFIG_MIN_RELEASE_AGE: 3
+2026-12-13T21:08:17.9848241Z ##[endgroup]
+2026-12-13T21:08:21.2735635Z 
+2026-12-13T21:08:21.2740701Z added 2 packages in 3s
+2026-12-13T21:08:21.2741439Z npm warn install-scripts 1 package has install scripts not yet covered by allowScripts:
+2026-12-13T21:08:21.2742164Z npm warn install-scripts   @anthropic-ai/claude-code@2.1.332 (postinstall: node install.cjs)
+2026-12-13T21:08:21.2742672Z npm warn install-scripts
+2026-12-13T21:08:21.2743729Z npm warn install-scripts Run `npm install -g --allow-scripts=@anthropic-ai/claude-code` to allow these scripts once, or `npm config set allow-scripts=@anthropic-ai/claude-code --location=user` to allow them for all global installs.

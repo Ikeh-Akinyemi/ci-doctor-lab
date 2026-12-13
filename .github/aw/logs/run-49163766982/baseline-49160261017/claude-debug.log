@@ -1,0 +1,321 @@
+2026-12-13T20:34:48.712Z [DEBUG] MDM settings load completed in 0ms
+2026-12-13T20:34:48.717Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /etc/claude-code/managed-settings.json
+2026-12-13T20:34:48.718Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /home/runner/work/ci-doctor-lab/ci-doctor-lab/.claude/settings.json
+2026-12-13T20:34:48.718Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /home/runner/work/ci-doctor-lab/ci-doctor-lab/.claude/settings.local.json
+2026-12-13T20:34:48.719Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /etc/claude-code/managed-settings.json
+2026-12-13T20:34:48.720Z [DEBUG] Cleared CA certificates cache
+2026-12-13T20:34:48.722Z [DEBUG] [init] configureGlobalMTLS starting
+2026-12-13T20:34:48.722Z [DEBUG] [init] configureGlobalMTLS complete
+2026-12-13T20:34:48.722Z [DEBUG] [init] configureGlobalAgents starting
+2026-12-13T20:34:48.722Z [DEBUG] CA certs: stores=bundled,system, extraCertsPath=/run/awf-lib/trust/ca-certificates.crt
+2026-12-13T20:34:48.723Z [DEBUG] CA certs: Loaded 117 bundled root certificates
+2026-12-13T20:34:48.728Z [DEBUG] CA certs: Loaded 121 system CA certificates
+2026-12-13T20:34:48.729Z [DEBUG] CA certs: Dropped blocked certificate bc4d809b15189d78db3e1d8cf4f9726a795da1643ca5f1358e1ddb0edc0d7eb3 from system
+2026-12-13T20:34:48.729Z [DEBUG] CA certs: Dropped blocked certificate 125609aa301da0a249b97a8239cb6a34216f44dcac9f3954b14292f2e8c8608f from system
+2026-12-13T20:34:48.729Z [DEBUG] CA certs: Dropped blocked certificate 40f6af0346a99aa1cd1d555a4e9cce62c7f9634603ee406615833dc8c8d00367 from system
+2026-12-13T20:34:48.730Z [DEBUG] CA certs: Dropped blocked certificate bc4d809b15189d78db3e1d8cf4f9726a795da1643ca5f1358e1ddb0edc0d7eb3 from NODE_EXTRA_CA_CERTS
+2026-12-13T20:34:48.730Z [DEBUG] CA certs: Dropped blocked certificate 125609aa301da0a249b97a8239cb6a34216f44dcac9f3954b14292f2e8c8608f from NODE_EXTRA_CA_CERTS
+2026-12-13T20:34:48.730Z [DEBUG] CA certs: Dropped blocked certificate 40f6af0346a99aa1cd1d555a4e9cce62c7f9634603ee406615833dc8c8d00367 from NODE_EXTRA_CA_CERTS
+2026-12-13T20:34:48.733Z [DEBUG] CA certs: Appended extra certificates from NODE_EXTRA_CA_CERTS (/run/awf-lib/trust/ca-certificates.crt)
+2026-12-13T20:34:48.737Z [DEBUG] mTLS: Creating HTTPS agent with custom certificates
+2026-12-13T20:34:48.740Z [DEBUG] [init] configureGlobalAgents complete
+2026-12-13T20:34:48.742Z [DEBUG] Error log sink initialized
+2026-12-13T20:34:48.745Z [DEBUG] Preserving file permissions: 100600
+2026-12-13T20:34:48.745Z [DEBUG] Writing to temp file: /home/runner/.claude.json.tmp.1856.7a4ac7e38348
+2026-12-13T20:34:48.745Z [DEBUG] Applied original permissions to temp file
+2026-12-13T20:34:48.754Z [DEBUG] Temp file written successfully, size: 136 bytes
+2026-12-13T20:34:48.754Z [DEBUG] Renaming /home/runner/.claude.json.tmp.1856.7a4ac7e38348 to /home/runner/.claude.json
+2026-12-13T20:34:48.754Z [DEBUG] File /home/runner/.claude.json written atomically
+2026-12-13T20:34:48.755Z [DEBUG] Preserving file permissions: 100600
+2026-12-13T20:34:48.755Z [DEBUG] Writing to temp file: /home/runner/.claude.json.tmp.1856.137fd4b19fea
+2026-12-13T20:34:48.755Z [DEBUG] Applied original permissions to temp file
+2026-12-13T20:34:48.756Z [DEBUG] Temp file written successfully, size: 219 bytes
+2026-12-13T20:34:48.756Z [DEBUG] Renaming /home/runner/.claude.json.tmp.1856.137fd4b19fea to /home/runner/.claude.json
+2026-12-13T20:34:48.756Z [DEBUG] File /home/runner/.claude.json written atomically
+2026-12-13T20:34:48.756Z [DEBUG] Preserving file permissions: 100600
+2026-12-13T20:34:48.756Z [DEBUG] Writing to temp file: /home/runner/.claude.json.tmp.1856.c87e2e212dde
+2026-12-13T20:34:48.757Z [DEBUG] Applied original permissions to temp file
+2026-12-13T20:34:48.757Z [DEBUG] Temp file written successfully, size: 255 bytes
+2026-12-13T20:34:48.757Z [DEBUG] Renaming /home/runner/.claude.json.tmp.1856.c87e2e212dde to /home/runner/.claude.json
+2026-12-13T20:34:48.757Z [DEBUG] File /home/runner/.claude.json written atomically
+2026-12-13T20:34:48.758Z [DEBUG] Preserving file permissions: 100600
+2026-12-13T20:34:48.758Z [DEBUG] Writing to temp file: /home/runner/.claude.json.tmp.1856.f90a813cbada
+2026-12-13T20:34:48.758Z [DEBUG] Applied original permissions to temp file
+2026-12-13T20:34:48.759Z [DEBUG] Temp file written successfully, size: 282 bytes
+2026-12-13T20:34:48.759Z [DEBUG] Renaming /home/runner/.claude.json.tmp.1856.f90a813cbada to /home/runner/.claude.json
+2026-12-13T20:34:48.759Z [DEBUG] File /home/runner/.claude.json written atomically
+2026-12-13T20:34:48.759Z [DEBUG] Preserving file permissions: 100600
+2026-12-13T20:34:48.759Z [DEBUG] Writing to temp file: /home/runner/.claude.json.tmp.1856.a03214acaa4a
+2026-12-13T20:34:48.760Z [DEBUG] Applied original permissions to temp file
+2026-12-13T20:34:48.760Z [DEBUG] Temp file written successfully, size: 330 bytes
+2026-12-13T20:34:48.760Z [DEBUG] Renaming /home/runner/.claude.json.tmp.1856.a03214acaa4a to /home/runner/.claude.json
+2026-12-13T20:34:48.760Z [DEBUG] File /home/runner/.claude.json written atomically
+2026-12-13T20:34:48.761Z [DEBUG] Preserving file permissions: 100600
+2026-12-13T20:34:48.761Z [DEBUG] Writing to temp file: /home/runner/.claude.json.tmp.1856.05eb4e02710b
+2026-12-13T20:34:48.761Z [DEBUG] Applied original permissions to temp file
+2026-12-13T20:34:48.761Z [DEBUG] Temp file written successfully, size: 356 bytes
+2026-12-13T20:34:48.761Z [DEBUG] Renaming /home/runner/.claude.json.tmp.1856.05eb4e02710b to /home/runner/.claude.json
+2026-12-13T20:34:48.761Z [DEBUG] File /home/runner/.claude.json written atomically
+2026-12-13T20:34:48.774Z [DEBUG] --mcp-config provenance: undeclared
+2026-12-13T20:34:48.775Z [DEBUG] [Claude in Chrome] Disabled: OAuth token has no scope accepted by /api/oauth/validate (needs user:profile, user:office, or user:ccr_inference; env-var and setup-token sessions default to user:inference only)
+2026-12-13T20:34:48.779Z [DEBUG] [ToolSearch:optimistic] mode=tst, ENABLE_TOOL_SEARCH=undefined, result=true
+2026-12-13T20:34:48.783Z [DEBUG] [STARTUP] Loading MCP configs...
+2026-12-13T20:34:48.784Z [DEBUG] installed_plugins.json doesn't exist, returning empty V2 object
+2026-12-13T20:34:48.785Z [DEBUG] Found 3 plugins (3 enabled, 0 disabled)
+2026-12-13T20:34:48.787Z [DEBUG] [STARTUP] Running setup()...
+2026-12-13T20:34:48.790Z [DEBUG] getPluginSkills: Processing 3 enabled plugins
+2026-12-13T20:34:48.790Z [DEBUG] Checking plugin cc-plugin-agents-md: skillsPath=none, skillsPaths=0 paths
+2026-12-13T20:34:48.790Z [DEBUG] Checking plugin cc-plugin-privacy: skillsPath=none, skillsPaths=0 paths
+2026-12-13T20:34:48.790Z [DEBUG] Checking plugin cc-plugin-plugin-authoring: skillsPath=none, skillsPaths=0 paths
+2026-12-13T20:34:48.790Z [DEBUG] Total plugin workflows loaded: 0
+2026-12-13T20:34:48.790Z [DEBUG] Total plugin commands loaded: 0
+2026-12-13T20:34:48.791Z [DEBUG] Total plugin skills loaded: 0 (0 duplicate/user-owned entries skipped)
+2026-12-13T20:34:48.791Z [DEBUG] Loading skills from: managed=/etc/claude-code/.claude/skills, user=/home/runner/.claude/skills, project=[]
+2026-12-13T20:34:48.791Z [DEBUG] Failed to stat directory /etc/claude-code/.claude/agents: ENOENT: no such file or directory, stat '/etc/claude-code/.claude/agents'
+2026-12-13T20:34:48.791Z [DEBUG] Failed to stat directory /home/runner/.claude/agents: ENOENT: no such file or directory, stat '/home/runner/.claude/agents'
+2026-12-13T20:34:48.791Z [DEBUG] Total plugin agents loaded: 0
+2026-12-13T20:34:48.792Z [DEBUG] Failed to stat directory /etc/claude-code/.claude/commands: ENOENT: no such file or directory, stat '/etc/claude-code/.claude/commands'
+2026-12-13T20:34:48.792Z [DEBUG] Failed to stat directory /home/runner/.claude/commands: ENOENT: no such file or directory, stat '/home/runner/.claude/commands'
+2026-12-13T20:34:48.792Z [DEBUG] Loaded 0 unique skills (0 unconditional, 0 conditional, managed: 0, user: 0, project: 0, additional: 0, legacy commands: 0)
+2026-12-13T20:34:48.792Z [WARN] [uds-messaging] sockets directory /run/user/1001/cc-socks refused (EACCES: permission denied, mkdir '/run/user'); trying the per-uid fallback /tmp/cc-socks-1001
+2026-12-13T20:34:48.793Z [INFO] [uds-messaging] Listening: /tmp/cc-socks-1001/1856.sock
+2026-12-13T20:34:48.794Z [DEBUG] [uds-messaging] Inject messages (auth line optional here): { echo '{"type":"auth","token":"[REDACTED]"$CLAUDE_CODE_MESSAGING_TOKEN"'"}'; echo '{"type":"user","message":{"role":"user","content":"hello"}}'; } | socat - UNIX-CONNECT:/tmp/cc-socks-1001/1856.sock
+2026-12-13T20:34:48.795Z [DEBUG] [uds-messaging] Connect when the data is ready (e.g. out=$(cmd); printf '%s\n' "$out" | nc -N -U "$CLAUDE_CODE_MESSAGING_SOCKET" — or the socat form above): a connection that sends no complete line within 30000 ms is closed
+2026-12-13T20:34:48.796Z [DEBUG] Error log sink initialized
+2026-12-13T20:34:48.803Z [DEBUG] cc-plugin-sec-default@builtin not seated: no managed settings and not a Team or Enterprise organization (none)
+2026-12-13T20:34:48.804Z [DEBUG] [STARTUP] setup() completed in 17ms
+2026-12-13T20:34:48.804Z [DEBUG] Cleared mTLS configuration cache
+2026-12-13T20:34:48.813Z [DEBUG] [STARTUP] Loading commands and agents...
+2026-12-13T20:34:48.817Z [DEBUG] getSkills returning: 0 skill dir commands, 0 plugin skills, 31 bundled skills, 1 builtin plugin skills
+2026-12-13T20:34:48.821Z [DEBUG] [STARTUP] Commands and agents loaded in 8ms
+2026-12-13T20:34:48.823Z [DEBUG] [LSP MANAGER] initializeLspServerManager() called
+2026-12-13T20:34:48.823Z [DEBUG] [LSP MANAGER] Created manager instance, state=pending
+2026-12-13T20:34:48.823Z [DEBUG] [LSP MANAGER] Starting async initialization (generation 1)
+2026-12-13T20:34:48.823Z [DEBUG] Starting background startup prefetches
+2026-12-13T20:34:48.824Z [DEBUG] [Bootstrap] Skipped: no usable OAuth, WIF, or API key
+2026-12-13T20:34:48.824Z [DEBUG] [STARTUP] MCP configs resolved in 1ms (awaited at +41ms)
+2026-12-13T20:34:48.824Z [DEBUG] Artifacts MCP server not added: managed_or_strict_mcp_config (strict_mcp_config)
+2026-12-13T20:34:48.826Z [DEBUG] Total LSP servers loaded: 0
+2026-12-13T20:34:48.826Z [DEBUG] [LSP SERVER MANAGER] getAllLspServers returned 0 server(s)
+2026-12-13T20:34:48.826Z [DEBUG] LSP manager initialized with 0 servers
+2026-12-13T20:34:48.827Z [DEBUG] LSP server manager initialized successfully
+2026-12-13T20:34:48.827Z [DEBUG] LSP notification handlers registered successfully for all 0 server(s)
+2026-12-13T20:34:48.827Z [DEBUG] Cleared mTLS configuration cache
+2026-12-13T20:34:48.830Z [DEBUG] Initialized versioned plugins system with 0 plugins
+2026-12-13T20:34:48.830Z [DEBUG] [MCP] --mcp-config servers running fully async (nonblocking)
+2026-12-13T20:34:48.830Z [DEBUG] [MCP] claude.ai connectors running fully async (nonblocking)
+2026-12-13T20:34:48.831Z [DEBUG] [Perfetto] initializePerfettoTracing called, env value: undefined
+2026-12-13T20:34:48.831Z [DEBUG] [3P telemetry] isTelemetryEnabled=false (CLAUDE_CODE_ENABLE_TELEMETRY=undefined)
+2026-12-13T20:34:48.831Z [DEBUG] [auto-mode] verifyAutoModeGateAccess: enabledState=enabled disabledBySettings=false model=claude-sonnet-5-5 modelSupported=true disableFastModeBreakerFires=false carouselAvailable=true canEnterAuto=true
+2026-12-13T20:34:48.832Z [DEBUG] [servedCatalog] off (not_first_party)
+2026-12-13T20:34:48.841Z [DEBUG] [3P telemetry] Event dropped (no event logger initialized): plugin_loaded
+2026-12-13T20:34:48.845Z [DEBUG] plugin cc-plugin-agents-md: no pluginConfigs["agents-md@builtin" or "cc-plugin-agents-md@builtin"].options in user, --settings or managed settings (project settings are not read); every option is its default
+2026-12-13T20:34:48.846Z [DEBUG] hooks native host made (for the plugins the binary carries)
+2026-12-13T20:34:48.847Z [DEBUG] hooks module cc-plugin-agents-md@builtin loaded (native, environment 1, tier builtin); events: session.start,prompt.context,command.run,session.compact,prompt.submit,turn.start,turn.complete,agent.spawn,tool.call,prompt.mention
+2026-12-13T20:34:48.847Z [DEBUG] hooks module cc-plugin-plugin-authoring@builtin loaded (native, environment 2, tier builtin); events: skill.prompt,tool.check,tool.call
+2026-12-13T20:34:48.847Z [DEBUG] hooks module cc-plugin-privacy@builtin loaded (native, environment 3, tier builtin); events: tool.check,session.identity
+2026-12-13T20:34:48.848Z [DEBUG] engine.create: no plugin-provided interfaces; $ built for cc-plugin-agents-md,cc-plugin-plugin-authoring,cc-plugin-privacy
+2026-12-13T20:34:48.849Z [DEBUG] plugin.register: cc-plugin-agents-md (builtin, cc-plugin-agents-md@builtin), judged by core alone: admitted
+2026-12-13T20:34:48.849Z [DEBUG] plugin.register: cc-plugin-plugin-authoring (builtin, cc-plugin-plugin-authoring@builtin), judged by core alone: admitted
+2026-12-13T20:34:48.849Z [DEBUG] plugin.register: cc-plugin-privacy (builtin, cc-plugin-privacy@builtin), judged by core alone: admitted
+2026-12-13T20:34:48.850Z [DEBUG] Registered 0 hooks from 3 plugins
+2026-12-13T20:34:48.851Z [DEBUG] settings.read: the engine's merge was raised (the loaded plugins changed) in 0.8 ms; 0 keys answered otherwise than the files.
+2026-12-13T20:34:48.851Z [DEBUG] settings.read: the engine's merge is not raised again (the loaded plugins changed): neither the loaded plugins nor the settings changed.
+2026-12-13T20:34:48.861Z [DEBUG] [ScheduledTasks] scheduler start() — enabled=false, hasTasks=false
+2026-12-13T20:34:48.862Z [DEBUG] session.start: raised (surface none, not interactive)
+2026-12-13T20:34:48.863Z [DEBUG] [claudeai-mcp] Disabled: API-key auth precedence active
+2026-12-13T20:34:48.867Z [DEBUG] hooks module cc-plugin-agents-md@builtin session.start settled in 3.6ms (native link, next() included)
+2026-12-13T20:34:48.870Z [DEBUG] installPluginsForHeadless: starting
+2026-12-13T20:34:48.870Z [DEBUG] installPluginsForHeadless: no marketplaces declared
+2026-12-13T20:34:48.870Z [DEBUG] memory index backfill: ENOENT: no such file or directory, scandir '/home/runner/.claude/projects/-home-runner-work-ci-doctor-lab-ci-doctor-lab/memory/'
+2026-12-13T20:34:48.875Z [DEBUG] [sessionRegistry] sweep declined by isRegistrySweepPermitted() — dead records are left in place (neither counted nor deleted)
+2026-12-13T20:34:48.875Z [DEBUG] installed_plugins.json doesn't exist, returning empty V2 object
+2026-12-13T20:34:48.876Z [DEBUG] mcp runtime arm: v2 (source: default)
+2026-12-13T20:34:48.888Z [DEBUG] Preserving file permissions: 100600
+2026-12-13T20:34:48.888Z [DEBUG] Writing to temp file: /home/runner/.claude.json.tmp.1856.4a21ef9177d9
+2026-12-13T20:34:48.888Z [DEBUG] Watching /home/runner/work/ci-doctor-lab/ci-doctor-lab for /home/runner/work/ci-doctor-lab/ci-doctor-lab/.claude to appear
+2026-12-13T20:34:48.888Z [DEBUG] Watching for changes in setting files /home/runner/.claude/settings.json...
+2026-12-13T20:34:48.890Z [DEBUG] MCP server "github": Initializing HTTP transport to http://awmg-mcpg:8080/mcp/github
+2026-12-13T20:34:48.890Z [DEBUG] MCP server "github": Node version: v26.12.1, Platform: linux
+2026-12-13T20:34:48.890Z [DEBUG] MCP server "github": Environment: {"NODE_OPTIONS":"--require=/run/awf-lib/trust/node-trust.cjs","UV_THREADPOOL_SIZE":"default","HTTP_PROXY":"http://172.30.0.10:3128","HTTPS_PROXY":"http://172.30.0.10:3128","NO_PROXY":"localhost,127.0.0.1,::1,0.0.0.0,172.30.0.10,172.30.0.20,awmg-mcpg,172.30.0.30,api-proxy"}
+2026-12-13T20:34:48.890Z [DEBUG] MCP server "safeoutputs": Initializing HTTP transport to http://awmg-mcpg:8080/mcp/safeoutputs
+2026-12-13T20:34:48.890Z [DEBUG] MCP server "safeoutputs": Node version: v26.12.1, Platform: linux
+2026-12-13T20:34:48.891Z [DEBUG] MCP server "safeoutputs": Environment: {"NODE_OPTIONS":"--require=/run/awf-lib/trust/node-trust.cjs","UV_THREADPOOL_SIZE":"default","HTTP_PROXY":"http://172.30.0.10:3128","HTTPS_PROXY":"http://172.30.0.10:3128","NO_PROXY":"localhost,127.0.0.1,::1,0.0.0.0,172.30.0.10,172.30.0.20,awmg-mcpg,172.30.0.30,api-proxy"}
+2026-12-13T20:34:48.892Z [DEBUG] MCP server "github": HTTP transport options: {"url":"http://awmg-mcpg:8080/mcp/github","headers":{"User-Agent":"claude-code/2.1.332 (sdk-cli)","Accept-Encoding":"identity","Authorization":"[REDACTED]"},"hasAuthProvider":false,"timeoutMs":120000}
+2026-12-13T20:34:48.892Z [DEBUG] MCP server "github": HTTP transport created successfully
+2026-12-13T20:34:48.893Z [DEBUG] MCP server "safeoutputs": HTTP transport options: {"url":"http://awmg-mcpg:8080/mcp/safeoutputs","headers":{"User-Agent":"claude-code/2.1.332 (sdk-cli)","Accept-Encoding":"identity","Authorization":"[REDACTED]"},"hasAuthProvider":false,"timeoutMs":120000}
+2026-12-13T20:34:48.893Z [DEBUG] MCP server "safeoutputs": HTTP transport created successfully
+2026-12-13T20:34:48.893Z [DEBUG] MCP server "github": Starting connection with timeout of 120000ms
+2026-12-13T20:34:48.893Z [DEBUG] MCP server "github": Testing basic HTTP connectivity to http://awmg-mcpg:8080/mcp/github
+2026-12-13T20:34:48.893Z [DEBUG] MCP server "github": Parsed URL: host=awmg-mcpg, port=8080, protocol=http:
+2026-12-13T20:34:48.894Z [DEBUG] MCP server "safeoutputs": Starting connection with timeout of 120000ms
+2026-12-13T20:34:48.894Z [DEBUG] MCP server "safeoutputs": Testing basic HTTP connectivity to http://awmg-mcpg:8080/mcp/safeoutputs
+2026-12-13T20:34:48.894Z [DEBUG] MCP server "safeoutputs": Parsed URL: host=awmg-mcpg, port=8080, protocol=http:
+2026-12-13T20:34:48.896Z [DEBUG] Applied original permissions to temp file
+2026-12-13T20:34:48.898Z [DEBUG] Temp file written successfully, size: 436 bytes
+2026-12-13T20:34:48.898Z [DEBUG] Renaming /home/runner/.claude.json.tmp.1856.4a21ef9177d9 to /home/runner/.claude.json
+2026-12-13T20:34:48.899Z [DEBUG] $.fs.ancestors (cc-plugin-agents-md): CLAUDE.md, .claude/CLAUDE.md, CLAUDE.local.md found 0 of 5 directories
+2026-12-13T20:34:48.899Z [DEBUG] File /home/runner/.claude.json written atomically
+2026-12-13T20:34:48.909Z [DEBUG] MCP server "github": Successfully connected (transport: http) in 20ms
+2026-12-13T20:34:48.909Z [DEBUG] MCP server "github": Connection established with capabilities: {"hasTools":true,"hasPrompts":false,"hasResources":false,"hasResourceSubscribe":false,"serverVersion":{"name":"awmg-github","version":"v0.5.17"},"protocolEra":"legacy","negotiatedProtocolVersion":"2025-11-25"}
+2026-12-13T20:34:48.909Z [DEBUG] [MCP] Server "github" connected with subscribe=false
+2026-12-13T20:34:48.910Z [DEBUG] MCP server "safeoutputs": Successfully connected (transport: http) in 21ms
+2026-12-13T20:34:48.911Z [DEBUG] MCP server "safeoutputs": Connection established with capabilities: {"hasTools":true,"hasPrompts":false,"hasResources":false,"hasResourceSubscribe":false,"serverVersion":{"name":"awmg-safeoutputs","version":"v0.5.17"},"protocolEra":"legacy","negotiatedProtocolVersion":"2025-11-25"}
+2026-12-13T20:34:48.911Z [DEBUG] [MCP] Server "safeoutputs" connected with subscribe=false
+2026-12-13T20:34:48.912Z [DEBUG] $.fs.ancestors (cc-plugin-agents-md): AGENTS.md, .claude/AGENTS.md found 0 of 5 directories
+2026-12-13T20:34:48.913Z [DEBUG] hooks module cc-plugin-agents-md@builtin prompt.context settled in 42.5ms (native link, next() included)
+2026-12-13T20:34:48.914Z [DEBUG] Preserving file permissions: 100600
+2026-12-13T20:34:48.914Z [DEBUG] Writing to temp file: /home/runner/.claude.json.tmp.1856.756328c021b6
+2026-12-13T20:34:48.922Z [DEBUG] Applied original permissions to temp file
+2026-12-13T20:34:48.983Z [DEBUG] $.store.set (cc-plugin-agents-md@builtin): usage-rows-queued
+2026-12-13T20:34:48.985Z [DEBUG] Temp file written successfully, size: 863 bytes
+2026-12-13T20:34:48.985Z [DEBUG] Renaming /home/runner/.claude.json.tmp.1856.756328c021b6 to /home/runner/.claude.json
+2026-12-13T20:34:48.985Z [DEBUG] File /home/runner/.claude.json written atomically
+2026-12-13T20:34:49.001Z [DEBUG] Failed to stat directory /etc/claude-code/.claude/output-styles: ENOENT: no such file or directory, stat '/etc/claude-code/.claude/output-styles'
+2026-12-13T20:34:49.001Z [DEBUG] Failed to stat directory /home/runner/.claude/output-styles: ENOENT: no such file or directory, stat '/home/runner/.claude/output-styles'
+2026-12-13T20:34:49.001Z [DEBUG] Total plugin output styles loaded: 0
+2026-12-13T20:34:49.002Z [DEBUG] act_dont_rederive_arm_active source=growthbook
+2026-12-13T20:34:49.009Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-12-13T20:34:49.009Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-12-13T20:34:49.010Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-12-13T20:34:49.013Z [DEBUG] Sending 13 skills via attachment (initial)
+2026-12-13T20:34:49.023Z [DEBUG] [session-notices] advertise=false mode=dontAsk flag=false(disabled) pollChannel=false ownEventsOnly=false remote=false remoteEnv=false nonInteractive=true
+2026-12-13T20:34:49.026Z [DEBUG] [engine] turn 1 start
+2026-12-13T20:34:49.029Z [DEBUG] hooks module cc-plugin-agents-md@builtin turn.start settled in 3.3ms (native link, next() included)
+2026-12-13T20:34:49.029Z [DEBUG] hooks module cc-plugin-agents-md@builtin prompt.submit settled in 12.8ms (native link, next() included)
+2026-12-13T20:34:49.031Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=980000
+2026-12-13T20:34:49.044Z [DEBUG] Dynamic tool loading: 0/49 deferred tools included
+2026-12-13T20:34:49.047Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.049; cc_entrypoint=sdk-cli;
+2026-12-13T20:34:49.052Z [DEBUG] [API:timing] dispatching to firstParty model=claude-sonnet-5-5
+2026-12-13T20:34:49.054Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-13T20:34:49.059Z [DEBUG] Git remote URL: https://github.com/Ikeh-Akinyemi/ci-doctor-lab.git
+2026-12-13T20:34:49.059Z [DEBUG] Parsed repository: github.com/Ikeh-Akinyemi/ci-doctor-lab from URL: https://github.com/Ikeh-Akinyemi/ci-doctor-lab.git
+2026-12-13T20:34:49.204Z [DEBUG] [fs.watch probe] verdict: delivers
+2026-12-13T20:34:49.559Z [DEBUG] Stream started - received first chunk
+2026-12-13T20:34:49.559Z [DEBUG] [API:timing] first byte after 508ms
+2026-12-13T20:34:49.955Z [INFO] [Stall] tool_dispatch_start tool=ToolSearch toolUseId=toolu_01EK2D7fXWnpZD4A2aJSw1x4 permissionDecisionMs=2
+2026-12-13T20:34:49.955Z [DEBUG] ToolSearchTool: cache invalidated - deferred tools changed
+2026-12-13T20:34:49.955Z [DEBUG] ToolSearchTool: selected mcp_tool, mcp_tool, mcp_tool, mcp_tool, mcp_tool
+2026-12-13T20:34:49.956Z [INFO] [Stall] tool_dispatch_end tool=ToolSearch toolUseId=toolu_01EK2D7fXWnpZD4A2aJSw1x4 outcome=ok durationMs=2
+2026-12-13T20:34:49.965Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-12-13T20:34:49.965Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-12-13T20:34:49.965Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-12-13T20:34:49.967Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=980000
+2026-12-13T20:34:49.969Z [DEBUG] Dynamic tool loading: found 5 discovered tools in message history
+2026-12-13T20:34:49.970Z [DEBUG] Dynamic tool loading: 5/49 deferred tools included
+2026-12-13T20:34:49.971Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.049; cc_entrypoint=sdk-cli;
+2026-12-13T20:34:49.973Z [DEBUG] [API:timing] dispatching to firstParty model=claude-sonnet-5-5
+2026-12-13T20:34:49.974Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-13T20:34:50.464Z [DEBUG] Stream started - received first chunk
+2026-12-13T20:34:50.464Z [DEBUG] [API:timing] first byte after 491ms
+2026-12-13T20:34:51.356Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 1.0ms (native link, next() included)
+2026-12-13T20:34:51.357Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=toolu_01RHdQDgDLjZ3DVxbg2xWS8e permissionDecisionMs=3
+2026-12-13T20:34:51.359Z [DEBUG] MCP server "github": Calling MCP tool: get_job_logs
+2026-12-13T20:34:52.525Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 0.6ms (native link, next() included)
+2026-12-13T20:34:52.525Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=toolu_01YGWEDUexkzzLjeeiE4tqsi permissionDecisionMs=1
+2026-12-13T20:34:52.526Z [DEBUG] MCP server "github": Calling MCP tool: get_commit
+2026-12-13T20:34:52.970Z [DEBUG] MCP server "github": Tool 'get_commit' completed successfully in 443ms
+2026-12-13T20:34:52.971Z [INFO] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=toolu_01YGWEDUexkzzLjeeiE4tqsi outcome=ok durationMs=446
+2026-12-13T20:34:52.992Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 0.9ms (native link, next() included)
+2026-12-13T20:34:52.993Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=toolu_018hGDAEFjiPkMD1LbtTjpuh permissionDecisionMs=3
+2026-12-13T20:34:52.994Z [DEBUG] MCP server "github": Calling MCP tool: search_issues
+2026-12-13T20:34:53.057Z [DEBUG] MCP server "github": Tool 'get_job_logs' failed after 1s: [Filtered] resource:get_job_logs exists but is not accessible — filtered by integrity policy (Resource 'resource:get_job_logs' has lower integrity than agent requires. The agent cannot read data with integrity below "approved".)
+2026-12-13T20:34:53.058Z [WARN] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=toolu_01RHdQDgDLjZ3DVxbg2xWS8e outcome=error durationMs=1701
+2026-12-13T20:34:53.058Z [DEBUG] mcp_tool tool error (1701ms): code=tool_expected_error type=ProtocolError errorChars=228
+2026-12-13T20:34:53.382Z [DEBUG] MCP server "github": Tool 'search_issues' completed successfully in 388ms
+2026-12-13T20:34:53.383Z [INFO] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=toolu_018hGDAEFjiPkMD1LbtTjpuh outcome=ok durationMs=390
+2026-12-13T20:34:53.386Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-12-13T20:34:53.386Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-12-13T20:34:53.387Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-12-13T20:34:53.388Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=980000
+2026-12-13T20:34:53.390Z [DEBUG] Dynamic tool loading: found 5 discovered tools in message history
+2026-12-13T20:34:53.391Z [DEBUG] Dynamic tool loading: 5/49 deferred tools included
+2026-12-13T20:34:53.393Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.049; cc_entrypoint=sdk-cli;
+2026-12-13T20:34:53.395Z [DEBUG] [API:timing] dispatching to firstParty model=claude-sonnet-5-5
+2026-12-13T20:34:53.395Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-13T20:34:53.844Z [DEBUG] settings.read: the engine's merge is not raised again (a retention sweep starts): neither the loaded plugins nor the settings changed.
+2026-12-13T20:34:53.918Z [DEBUG] Stream started - received first chunk
+2026-12-13T20:34:53.918Z [DEBUG] [API:timing] first byte after 524ms
+2026-12-13T20:34:54.893Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 0.7ms (native link, next() included)
+2026-12-13T20:34:54.894Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=toolu_01R1D6WnKsjFbhNce7TxFVU1 permissionDecisionMs=2
+2026-12-13T20:34:54.895Z [DEBUG] MCP server "github": Calling MCP tool: actions_list
+2026-12-13T20:34:55.158Z [DEBUG] MCP server "github": Tool 'actions_list' completed successfully in 263ms
+2026-12-13T20:34:55.158Z [INFO] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=toolu_01R1D6WnKsjFbhNce7TxFVU1 outcome=ok durationMs=264
+2026-12-13T20:34:55.162Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-12-13T20:34:55.162Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-12-13T20:34:55.162Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-12-13T20:34:55.163Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=980000
+2026-12-13T20:34:55.165Z [DEBUG] Dynamic tool loading: found 5 discovered tools in message history
+2026-12-13T20:34:55.166Z [DEBUG] Dynamic tool loading: 5/49 deferred tools included
+2026-12-13T20:34:55.167Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.049; cc_entrypoint=sdk-cli;
+2026-12-13T20:34:55.169Z [DEBUG] [API:timing] dispatching to firstParty model=claude-sonnet-5-5
+2026-12-13T20:34:55.170Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-13T20:34:55.754Z [DEBUG] Stream started - received first chunk
+2026-12-13T20:34:55.754Z [DEBUG] [API:timing] first byte after 586ms
+2026-12-13T20:34:56.354Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 5.9ms (native link, next() included)
+2026-12-13T20:34:56.354Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_017MmkmRMjEmYpExfYiVAJVd permissionDecisionMs=7
+2026-12-13T20:34:56.357Z [DEBUG] Creating shell snapshot for bash (/bin/bash)
+2026-12-13T20:34:56.357Z [DEBUG] Looking for shell config file: /home/runner/.bashrc
+2026-12-13T20:34:56.361Z [DEBUG] Shell config file not found: /home/runner/.bashrc, creating snapshot with Claude Code defaults only
+2026-12-13T20:34:56.361Z [DEBUG] Snapshots directory: /home/runner/.claude/shell-snapshots
+2026-12-13T20:34:56.361Z [DEBUG] Creating snapshot at: /home/runner/.claude/shell-snapshots/snapshot-bash-1797194096361-7c49zs.sh
+2026-12-13T20:34:56.361Z [DEBUG] Commands wait up to 10000ms
+2026-12-13T20:34:56.363Z [DEBUG] Spawn-env probe captured 214 keys
+2026-12-13T20:34:56.367Z [DEBUG] Shell snapshot created successfully (3546 bytes)
+2026-12-13T20:34:56.367Z [DEBUG] No session environment scripts found
+2026-12-13T20:34:56.368Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-12-13T20:34:56.380Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_017MmkmRMjEmYpExfYiVAJVd outcome=ok durationMs=26
+2026-12-13T20:34:56.384Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-12-13T20:34:56.384Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-12-13T20:34:56.385Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-12-13T20:34:56.386Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=980000
+2026-12-13T20:34:56.388Z [DEBUG] Dynamic tool loading: found 5 discovered tools in message history
+2026-12-13T20:34:56.388Z [DEBUG] Dynamic tool loading: 5/49 deferred tools included
+2026-12-13T20:34:56.390Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.049; cc_entrypoint=sdk-cli;
+2026-12-13T20:34:56.392Z [DEBUG] [API:timing] dispatching to firstParty model=claude-sonnet-5-5
+2026-12-13T20:34:56.392Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-13T20:34:57.020Z [DEBUG] Stream started - received first chunk
+2026-12-13T20:34:57.020Z [DEBUG] [API:timing] first byte after 629ms
+2026-12-13T20:35:03.711Z [DEBUG] hooks module cc-plugin-privacy@builtin (native): session.identity nested in cc-plugin-privacy#0
+2026-12-13T20:35:03.712Z [DEBUG] hooks module cc-plugin-privacy@builtin session.identity settled in 0.9ms (native link, next() included)
+2026-12-13T20:35:03.712Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 2.4ms (native link, next() included)
+2026-12-13T20:35:03.713Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=toolu_01X3tb62LqJevdzfBNBXyMYc permissionDecisionMs=4
+2026-12-13T20:35:03.714Z [DEBUG] MCP server "safeoutputs": Calling MCP tool: create_issue
+2026-12-13T20:35:04.120Z [DEBUG] MCP server "safeoutputs": Tool 'create_issue' completed successfully in 406ms
+2026-12-13T20:35:04.121Z [INFO] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=toolu_01X3tb62LqJevdzfBNBXyMYc outcome=ok durationMs=408
+2026-12-13T20:35:04.125Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-12-13T20:35:04.125Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-12-13T20:35:04.125Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-12-13T20:35:04.127Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=980000
+2026-12-13T20:35:04.130Z [DEBUG] Dynamic tool loading: found 5 discovered tools in message history
+2026-12-13T20:35:04.130Z [DEBUG] Dynamic tool loading: 5/49 deferred tools included
+2026-12-13T20:35:04.132Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.049; cc_entrypoint=sdk-cli;
+2026-12-13T20:35:04.134Z [DEBUG] [API:timing] dispatching to firstParty model=claude-sonnet-5-5
+2026-12-13T20:35:04.135Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-13T20:35:04.817Z [DEBUG] Stream started - received first chunk
+2026-12-13T20:35:04.817Z [DEBUG] [API:timing] first byte after 684ms
+2026-12-13T20:35:05.309Z [DEBUG] hooks module cc-plugin-privacy@builtin tool.check settled in 0.8ms (native link, next() included)
+2026-12-13T20:35:05.310Z [INFO] [Stall] tool_dispatch_start tool=mcp_tool toolUseId=toolu_01W6WvqtFRWu2DbXZiXtt6yv permissionDecisionMs=1
+2026-12-13T20:35:05.310Z [DEBUG] MCP server "safeoutputs": Calling MCP tool: noop
+2026-12-13T20:35:05.318Z [DEBUG] MCP server "safeoutputs": Tool 'noop' completed successfully in 8ms
+2026-12-13T20:35:05.318Z [INFO] [Stall] tool_dispatch_end tool=mcp_tool toolUseId=toolu_01W6WvqtFRWu2DbXZiXtt6yv outcome=ok durationMs=8
+2026-12-13T20:35:05.321Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-12-13T20:35:05.321Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-12-13T20:35:05.321Z [DEBUG] Hooks: checkForNewResponses returning 0 responses, 0 hooks still pending
+2026-12-13T20:35:05.322Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=980000
+2026-12-13T20:35:05.324Z [DEBUG] Dynamic tool loading: found 5 discovered tools in message history
+2026-12-13T20:35:05.324Z [DEBUG] Dynamic tool loading: 5/49 deferred tools included
+2026-12-13T20:35:05.326Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.332.049; cc_entrypoint=sdk-cli;
+2026-12-13T20:35:05.327Z [DEBUG] [API:timing] dispatching to firstParty model=claude-sonnet-5-5
+2026-12-13T20:35:05.328Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-12-13T20:35:08.000Z [DEBUG] Stream started - received first chunk
+2026-12-13T20:35:08.000Z [DEBUG] [API:timing] first byte after 2674ms
+2026-12-13T20:35:08.009Z [DEBUG] [engine] turn 1 end (turns=9 usage in=16 out=2440 cost=$0.1407 api=17819ms stop=end_turn resultLen=939)
+2026-12-13T20:35:08.012Z [DEBUG] hooks module cc-plugin-agents-md@builtin turn.complete settled in 0.3ms (native link, next() included)
+2026-12-13T20:35:08.015Z [DEBUG] MCP server "github": HTTP connection closed after 19s (cleanly)
+2026-12-13T20:35:08.015Z [DEBUG] MCP server "github": Cleared connection cache for reconnection
+2026-12-13T20:35:08.015Z [DEBUG] MCP server "safeoutputs": HTTP connection closed after 19s (cleanly)
+2026-12-13T20:35:08.015Z [DEBUG] MCP server "safeoutputs": Cleared connection cache for reconnection
+2026-12-13T20:35:08.017Z [DEBUG] [uds-messaging] Shutting down
+2026-12-13T20:35:08.018Z [DEBUG] LSP server manager shut down successfully
+2026-12-13T20:35:08.019Z [DEBUG] Cleaned up session snapshot: /home/runner/.claude/shell-snapshots/snapshot-bash-1797194096361-7c49zs.sh

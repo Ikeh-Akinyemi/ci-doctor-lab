@@ -1,0 +1,122 @@
+﻿2026-12-13T21:09:13.2491692Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-13T21:09:13.2492594Z with:
+2026-12-13T21:09:13.2496851Z   github-token: ***
+2026-12-13T21:09:13.2499450Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit, process.env.GH_AW_GITHUB_TOKEN_SOURCE);
+const { main } = require(path.join(actionsDir, 'process_safe_outputs.cjs'));
+await main();
+
+2026-12-13T21:09:13.2502000Z   debug: false
+2026-12-13T21:09:13.2502527Z   user-agent: actions/github-script
+2026-12-13T21:09:13.2503142Z   result-encoding: json
+2026-12-13T21:09:13.2503670Z   retries: 0
+2026-12-13T21:09:13.2505829Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-13T21:09:13.2506567Z env:
+2026-12-13T21:09:13.2507061Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T21:09:13.2507699Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T21:09:13.2508311Z   GH_AW_OTEL_METRICS: true
+2026-12-13T21:09:13.2508894Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T21:09:13.2511271Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49163766982,github.run_id=49163766982,gh-aw.engine.id=claude
+2026-12-13T21:09:13.2513046Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T21:09:13.2513656Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T21:09:13.2514230Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T21:09:13.2514854Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T21:09:13.2515893Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T21:09:13.2516475Z   GH_AW_AGENT_AIC: 10.91827
+2026-12-13T21:09:13.2517019Z   GH_AW_AIC: 10.91827
+2026-12-13T21:09:13.2517559Z   GH_AW_AMBIENT_CONTEXT: 2598
+2026-12-13T21:09:13.2518266Z   GH_AW_CALLER_WORKFLOW_ID: Ikeh-Akinyemi/ci-doctor-lab/ci-doctor
+2026-12-13T21:09:13.2519056Z   GH_AW_DETECTION_CONCLUSION: success
+2026-12-13T21:09:13.2519940Z   GH_AW_DETECTION_MODELS: ["claude-sonnet-5-5"]
+2026-12-13T21:09:13.2520672Z   GH_AW_DETECTION_MODEL_NAMES_UNAVAILABLE: false
+2026-12-13T21:09:13.2521366Z   GH_AW_DETECTION_REASON: 
+2026-12-13T21:09:13.2521937Z   GH_AW_DETECTION_THREAT_KINDS: 
+2026-12-13T21:09:13.2522527Z   GH_AW_ENGINE_ID: claude
+2026-12-13T21:09:13.2523094Z   GH_AW_ENGINE_MODEL: claude-sonnet-5-5
+2026-12-13T21:09:13.2523807Z   GH_AW_HEAD_SHA: a362ce14cd011bb1b5ec562ca55b4e8ccc83326e
+2026-12-13T21:09:13.2524548Z   GH_AW_OBJECT_PACK_FETCH_DEPTHS: 
+2026-12-13T21:09:13.2525172Z   GH_AW_OBJECT_PACK_MAX_BYTES: 
+2026-12-13T21:09:13.2527133Z   GH_AW_OBJECT_PACK_MAX_OBJECTS: 
+2026-12-13T21:09:13.2527795Z   GH_AW_OBJECT_PACK_TIMEOUT_MS: 
+2026-12-13T21:09:13.2528395Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T21:09:13.2528960Z   GH_AW_RUN_DETECTION: true
+2026-12-13T21:09:13.2529549Z   GH_AW_THREAT_DETECTION_AIC: 9.21843
+2026-12-13T21:09:13.2530175Z   GH_AW_WORKFLOW_ID: ci-doctor
+2026-12-13T21:09:13.2530781Z   GH_AW_WORKFLOW_NAME: CI Failure Doctor
+2026-12-13T21:09:13.2531839Z   GH_AW_WORKFLOW_SOURCE: githubnext/agentics/workflows/ci-doctor.md@139fa09ef17cde4135e696ff8e7af09bc5ddfa6e
+2026-12-13T21:09:13.2533501Z   GH_AW_WORKFLOW_SOURCE_URL: https://github.com/githubnext/agentics/blob/139fa09ef17cde4135e696ff8e7af09bc5ddfa6e/workflows/ci-doctor.md
+2026-12-13T21:09:13.2534960Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-13T21:09:13.2536167Z   GITHUB_AW_OTEL_TRACE_ID: cec7bcd7698ae2acd5aceb116f23a0ab
+2026-12-13T21:09:13.2536965Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: f490f98a173423ed
+2026-12-13T21:09:13.2537672Z   GITHUB_AW_OTEL_JOB_START_MS: 1797196151781
+2026-12-13T21:09:13.2538325Z   GH_HOST: github.com
+2026-12-13T21:09:13.2538863Z   GH_AW_JOB_CHECK_RUN_ID: 151239601579
+2026-12-13T21:09:13.2539539Z   GH_AW_AGENT_OUTPUT: /tmp/gh-aw/agent_output.json
+2026-12-13T21:09:13.2540213Z   GH_AW_COMMENT_ID: 
+2026-12-13T21:09:13.2544269Z   GH_AW_MENTIONS_GITHUB_TOKEN: ***
+2026-12-13T21:09:13.2550166Z   GH_AW_ALLOWED_DOMAINS: archive.ubuntu.com,azure.archive.ubuntu.com,crl.geotrust.com,crl.globalsign.com,crl.identrust.com,crl.sectigo.com,crl.thawte.com,crl.usertrust.com,crl.verisign.com,crl3.digicert.com,crl4.digicert.com,crls.ssl.com,json-schema.org,json.schemastore.org,keyserver.ubuntu.com,ocsp.digicert.com,ocsp.geotrust.com,ocsp.globalsign.com,ocsp.identrust.com,ocsp.sectigo.com,ocsp.ssl.com,ocsp.thawte.com,ocsp.usertrust.com,ocsp.verisign.com,s.symcb.com,s.symcd.com,security.ubuntu.com,ts-crl.ws.symantec.com,ts-ocsp.ws.symantec.com
+2026-12-13T21:09:13.2556291Z   GITHUB_SERVER_URL: https://github.com
+2026-12-13T21:09:13.2556969Z   GITHUB_API_URL: https://api.github.com
+2026-12-13T21:09:13.2559142Z   GH_AW_SAFE_OUTPUTS_HANDLER_CONFIG: {"add_comment":{"max":1},"create_issue":{"max":1,"max_issue_artifact_size":1048576,"max_issue_artifacts":10,"title_prefix":"[CI failure] "},"create_report_incomplete_issue":{},"noop":{"max":2,"report-as-issue":"false"},"report_incomplete":{},"report_missing_data":{},"report_missing_tool":{}}
+2026-12-13T21:09:13.2561351Z   GH_AW_GITHUB_TOKEN_SOURCE: github_actions
+2026-12-13T21:09:13.2561993Z ##[endgroup]
+2026-12-13T21:09:13.4740087Z Safe Output Handler Manager starting...
+2026-12-13T21:09:13.4751375Z Loaded config from GH_AW_SAFE_OUTPUTS_HANDLER_CONFIG: {"add_comment":{"max":1},"create_issue":{"max":1,"max_issue_artifact_size":1048576,"max_issue_artifacts":10,"title_prefix":"[CI failure] "},"create_report_incomplete_issue":{},"noop":{"max":2,"report-as-issue":"false"},"report_incomplete":{},"report_missing_data":{},"report_missing_tool":{}}
+2026-12-13T21:09:13.4761930Z Agent output content length: 2223
+2026-12-13T21:09:13.4765171Z Found 1 message(s) in agent output
+2026-12-13T21:09:13.4778328Z Loading and initializing safe output handlers based on configuration...
+2026-12-13T21:09:13.4863056Z Found 0 unique mentions in text
+2026-12-13T21:09:14.0355052Z No mentions found in text
+2026-12-13T21:09:14.6327959Z [OUTPUT COLLECTOR] No allowed mentions - all mentions will be escaped
+2026-12-13T21:09:14.6370931Z Default target repo: Ikeh-Akinyemi/ci-doctor-lab
+2026-12-13T21:09:14.6371723Z Title prefix: [CI failure] 
+2026-12-13T21:09:14.6372283Z Max count: 1
+2026-12-13T21:09:14.6373082Z ✓ Loaded and initialized handler for: create_issue
+2026-12-13T21:09:14.6373806Z Found 0 unique mentions in text
+2026-12-13T21:09:14.6374394Z No mentions found in text
+2026-12-13T21:09:14.6375130Z [OUTPUT COLLECTOR] No allowed mentions - all mentions will be escaped
+2026-12-13T21:09:14.6376377Z Add comment configuration: max=1, target=triggering
+2026-12-13T21:09:14.6377144Z Default target repo: Ikeh-Akinyemi/ci-doctor-lab
+2026-12-13T21:09:14.6377939Z ✓ Loaded and initialized handler for: add_comment
+2026-12-13T21:09:14.6393076Z Max count: unlimited
+2026-12-13T21:09:14.6393794Z ✓ Loaded and initialized handler for: report_missing_tool
+2026-12-13T21:09:14.6394837Z Max count: unlimited
+2026-12-13T21:09:14.6395855Z ✓ Loaded and initialized handler for: report_missing_data
+2026-12-13T21:09:14.6397531Z Max count: 2
+2026-12-13T21:09:14.6398127Z ✓ Loaded and initialized handler for: noop
+2026-12-13T21:09:14.6398771Z Max count: unlimited
+2026-12-13T21:09:14.6399428Z ✓ Loaded and initialized handler for: report_incomplete
+2026-12-13T21:09:14.6400472Z Title prefix: [incomplete]
+2026-12-13T21:09:14.6401073Z Default labels: agentic-workflows
+2026-12-13T21:09:14.6401673Z Max count: 1
+2026-12-13T21:09:14.6402531Z ✓ Loaded and initialized handler for: create_report_incomplete_issue
+2026-12-13T21:09:14.6405171Z Loaded 7 handler(s)
+2026-12-13T21:09:14.6406308Z ℹ️ Rate-limit headroom: 4910/5000 requests remaining (98%) [safe_outputs_pre_check]
+2026-12-13T21:09:14.6408092Z Collected 0 missing tool(s), 0 missing data item(s), 0 noop message(s), and 0 incomplete signal(s)
+2026-12-13T21:09:14.6409153Z Processing 1 message(s) in order of appearance...
+2026-12-13T21:09:14.6409890Z Processing message 1/1: create_issue
+2026-12-13T21:09:14.6411412Z Processing create_issue: title=CI failure: catalog.Page returns wrong slice on last partial page (a362ce1), bodyLength=2019, temporaryId=aw_EjHXVSUW, repo=Ikeh-Akinyemi/ci-doctor-lab
+2026-12-13T21:09:14.6413745Z Creating issue in Ikeh-Akinyemi/ci-doctor-lab with title: [CI failure] CI failure: catalog.Page returns wrong slice on last partial page (a362ce1)
+2026-12-13T21:09:14.6415034Z Labels: 
+2026-12-13T21:09:14.6416805Z Body length: 3336
+2026-12-13T21:09:14.6417742Z Created issue Ikeh-Akinyemi/ci-doctor-lab#9: https://github.com/Ikeh-Akinyemi/ci-doctor-lab/issues/9
+2026-12-13T21:09:14.6418998Z Stored temporary ID mapping: aw_EjHXVSUW -> Ikeh-Akinyemi/ci-doctor-lab#9
+2026-12-13T21:09:14.6420057Z Registered temporary ID: aw_EjHXVSUW -> Ikeh-Akinyemi/ci-doctor-lab#9
+2026-12-13T21:09:14.6421292Z 📝 Manifest: logged create_issue → https://github.com/Ikeh-Akinyemi/ci-doctor-lab/issues/9
+2026-12-13T21:09:14.6422370Z ✓ Message 1 (create_issue) completed successfully
+2026-12-13T21:09:14.6423486Z Stored 0 missing tool(s), 0 missing data item(s), 0 noop message(s), and 0 incomplete signal(s) for footer generation
+2026-12-13T21:09:14.6424658Z 📝 Safe output summaries written to step summary
+2026-12-13T21:09:14.6425139Z 
+2026-12-13T21:09:14.6425614Z === Processing Summary ===
+2026-12-13T21:09:14.6426210Z Total messages: 1
+2026-12-13T21:09:14.6426724Z Status: success
+2026-12-13T21:09:14.6427220Z Successful: 1
+2026-12-13T21:09:14.6427790Z Failed: 0
+2026-12-13T21:09:14.6428279Z Temporary IDs registered: 1
+2026-12-13T21:09:14.6428867Z Synthetic updates: 0
+2026-12-13T21:09:14.6429465Z Wrote temporary ID map to file for artifact upload
+2026-12-13T21:09:14.6430185Z Exported created_issue_number: 9
+2026-12-13T21:09:14.6431058Z Exported created_issue_url: https://github.com/Ikeh-Akinyemi/ci-doctor-lab/issues/9
+2026-12-13T21:09:14.6431994Z Safe Output Handler Manager completed

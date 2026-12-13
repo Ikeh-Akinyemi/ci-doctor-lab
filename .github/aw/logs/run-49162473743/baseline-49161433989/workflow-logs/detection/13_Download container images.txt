@@ -1,0 +1,37 @@
+﻿2026-12-13T20:46:24.6445454Z ##[group]Run bash "${RUNNER_TEMP}/gh-aw/actions/download_docker_images.sh" ghcr.io/github/gh-aw-firewall/agent:0.29.23@sha256:eadd6294db82f613ec5be5a5c281c7ca9860aed389b4ce9cd61a7e635d156709 ghcr.io/github/gh-aw-firewall/api-proxy:0.29.23@sha256:d108c634a496c11cc62f579b0e05ef47295e91ae97cfeec9ae6b9798dfdc0347 ghcr.io/github/gh-aw-firewall/squid:0.29.23@sha256:b19f240211cbdeee913165252b91078a5dd1118c25292365ef5dea343adcc6f2
+2026-12-13T20:46:24.6448559Z [36;1mbash "${RUNNER_TEMP}/gh-aw/actions/download_docker_images.sh" ghcr.io/github/gh-aw-firewall/agent:0.29.23@sha256:eadd6294db82f613ec5be5a5c281c7ca9860aed389b4ce9cd61a7e635d156709 ghcr.io/github/gh-aw-firewall/api-proxy:0.29.23@sha256:d108c634a496c11cc62f579b0e05ef47295e91ae97cfeec9ae6b9798dfdc0347 ghcr.io/github/gh-aw-firewall/squid:0.29.23@sha256:b19f240211cbdeee913165252b91078a5dd1118c25292365ef5dea343adcc6f2[0m
+2026-12-13T20:46:24.6480772Z shell: /usr/bin/bash -e {0}
+2026-12-13T20:46:24.6481038Z env:
+2026-12-13T20:46:24.6481252Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T20:46:24.6481564Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T20:46:24.6481831Z   GH_AW_OTEL_METRICS: true
+2026-12-13T20:46:24.6482331Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T20:46:24.6483135Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49161433989,github.run_id=49161433989,gh-aw.engine.id=claude
+2026-12-13T20:46:24.6483915Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T20:46:24.6484176Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T20:46:24.6484426Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T20:46:24.6484705Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T20:46:24.6485020Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T20:46:24.6485276Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T20:46:24.6485563Z   GH_AW_NODE: /opt/runner-cache/externals/node24/bin/node
+2026-12-13T20:46:24.6485945Z   GITHUB_AW_OTEL_TRACE_ID: 2870f149c5350c2e17db32c555b2a58c
+2026-12-13T20:46:24.6486301Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: d785e25b89aa08d8
+2026-12-13T20:46:24.6486624Z   GITHUB_AW_OTEL_JOB_START_MS: 1797194782785
+2026-12-13T20:46:24.6486911Z ##[endgroup]
+2026-12-13T20:46:24.6551888Z Starting download of 3 image(s) with max 4 concurrent downloads...
+2026-12-13T20:46:24.6639075Z Attempt 1 of 3: Pulling ghcr.io/github/gh-aw-firewall/api-proxy:0.29.23@sha256:d108c634a496c11cc62f579b0e05ef47295e91ae97cfeec9ae6b9798dfdc0347...
+2026-12-13T20:46:24.6641202Z Attempt 1 of 3: Pulling ghcr.io/github/gh-aw-firewall/agent:0.29.23@sha256:eadd6294db82f613ec5be5a5c281c7ca9860aed389b4ce9cd61a7e635d156709...
+2026-12-13T20:46:24.6643598Z Attempt 1 of 3: Pulling ghcr.io/github/gh-aw-firewall/squid:0.29.23@sha256:b19f240211cbdeee913165252b91078a5dd1118c25292365ef5dea343adcc6f2...
+2026-12-13T20:46:27.0178041Z ghcr.io/github/gh-aw-firewall/squid:0.29.23@sha256:b19f240211cbdeee913165252b91078a5dd1118c25292365ef5dea343adcc6f2
+2026-12-13T20:46:27.0218650Z Successfully pulled ghcr.io/github/gh-aw-firewall/squid:0.29.23@sha256:b19f240211cbdeee913165252b91078a5dd1118c25292365ef5dea343adcc6f2
+2026-12-13T20:46:27.0236199Z Tagging digest-pinned image as ghcr.io/github/gh-aw-firewall/squid:0.29.23
+2026-12-13T20:46:27.1181101Z Aliasing ghcr.io/github/gh-aw-firewall/squid:0.29.23 as ghcr.io/github/gh-aw-firewall/squid:latest
+2026-12-13T20:46:29.2826095Z ghcr.io/github/gh-aw-firewall/api-proxy:0.29.23@sha256:d108c634a496c11cc62f579b0e05ef47295e91ae97cfeec9ae6b9798dfdc0347
+2026-12-13T20:46:29.2861491Z Successfully pulled ghcr.io/github/gh-aw-firewall/api-proxy:0.29.23@sha256:d108c634a496c11cc62f579b0e05ef47295e91ae97cfeec9ae6b9798dfdc0347
+2026-12-13T20:46:29.2863041Z Tagging digest-pinned image as ghcr.io/github/gh-aw-firewall/api-proxy:0.29.23
+2026-12-13T20:46:29.3527135Z Aliasing ghcr.io/github/gh-aw-firewall/api-proxy:0.29.23 as ghcr.io/github/gh-aw-firewall/api-proxy:latest
+2026-12-13T20:46:34.1266505Z ghcr.io/github/gh-aw-firewall/agent:0.29.23@sha256:eadd6294db82f613ec5be5a5c281c7ca9860aed389b4ce9cd61a7e635d156709
+2026-12-13T20:46:34.1288887Z Successfully pulled ghcr.io/github/gh-aw-firewall/agent:0.29.23@sha256:eadd6294db82f613ec5be5a5c281c7ca9860aed389b4ce9cd61a7e635d156709
+2026-12-13T20:46:34.1291336Z Tagging digest-pinned image as ghcr.io/github/gh-aw-firewall/agent:0.29.23
+2026-12-13T20:46:34.1802486Z Aliasing ghcr.io/github/gh-aw-firewall/agent:0.29.23 as ghcr.io/github/gh-aw-firewall/agent:latest
+2026-12-13T20:46:34.2321412Z All images downloaded successfully

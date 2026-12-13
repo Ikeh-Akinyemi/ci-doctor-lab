@@ -1,0 +1,35 @@
+﻿2026-12-13T20:44:16.8787346Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-13T20:44:16.8788831Z with:
+2026-12-13T20:44:16.8792926Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'skill_inventory.cjs'));
+await main();
+
+2026-12-13T20:44:16.8808528Z   github-token: ***
+2026-12-13T20:44:16.8810000Z   debug: false
+2026-12-13T20:44:16.8810889Z   user-agent: actions/github-script
+2026-12-13T20:44:16.8812190Z   result-encoding: json
+2026-12-13T20:44:16.8813092Z   retries: 0
+2026-12-13T20:44:16.8814004Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-13T20:44:16.8815594Z env:
+2026-12-13T20:44:16.8816507Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T20:44:16.8817516Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T20:44:16.8818923Z   GH_AW_OTEL_METRICS: true
+2026-12-13T20:44:16.8822713Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T20:44:16.8831284Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49161433989,github.run_id=49161433989,gh-aw.engine.id=claude
+2026-12-13T20:44:16.8835824Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T20:44:16.8836830Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T20:44:16.8837782Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T20:44:16.8838831Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T20:44:16.8839992Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T20:44:16.8840977Z   GH_AW_MAX_DAILY_AI_CREDITS: 5000
+2026-12-13T20:44:16.8842691Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T20:44:16.8847814Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-13T20:44:16.8849516Z   GITHUB_AW_OTEL_TRACE_ID: 2870f149c5350c2e17db32c555b2a58c
+2026-12-13T20:44:16.8851157Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 02a2a2612dae6fc1
+2026-12-13T20:44:16.8852572Z   GITHUB_AW_OTEL_JOB_START_MS: 1797194645957
+2026-12-13T20:44:16.8853673Z   GH_AW_SKILL_DIR: .claude/skills
+2026-12-13T20:44:16.8854637Z ##[endgroup]
+2026-12-13T20:44:17.0903187Z Inventoried 1 skills; 0 conflict(s)

@@ -1,0 +1,478 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.7",
+  "serialNumber": "urn:uuid:9a5cb8ab-7485-5a9d-b32e-bc245af82210",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "bom-ref": "gh-aw:root:a333a30213e91cf8fc51eab8caa1093af63d543a7e1116e37fc182c86604d77a",
+      "name": "workflow-run-49153658412",
+      "properties": [
+        {
+          "name": "gh-aw:kind",
+          "value": "obom"
+        }
+      ]
+    },
+    "properties": [
+      {
+        "name": "gh-aw:inventory-completeness",
+        "value": "incomplete"
+      },
+      {
+        "name": "gh-aw:missing",
+        "value": "historical SBOM unavailable: immutable execution provenance unavailable"
+      },
+      {
+        "name": "gh-aw:missing",
+        "value": "lock-sha256"
+      },
+      {
+        "name": "gh-aw:missing",
+        "value": "workflow-hash"
+      },
+      {
+        "name": "gh-aw:run-id",
+        "value": "49153658412"
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "machine-learning-model",
+      "bom-ref": "gh-aw:component:279f2d93e8bc1a2cc1f193c828130797b7e42909edbec6eed874ed3863a2f0c1",
+      "name": "claude-sonnet-5-5",
+      "properties": [
+        {
+          "name": "gh-aw:evidence-integrity",
+          "value": "unverified"
+        },
+        {
+          "name": "gh-aw:evidence-semantics",
+          "value": "recorded observation; not authenticated or cryptographically attested"
+        },
+        {
+          "name": "gh-aw:identity",
+          "value": "runtime-reported-alias; not immutable weights"
+        },
+        {
+          "name": "gh-aw:kind",
+          "value": "model"
+        },
+        {
+          "name": "gh-aw:missing",
+          "value": "version"
+        },
+        {
+          "name": "gh-aw:state",
+          "value": "observed"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "gh-aw:component:377e3f47fe930727bec24ede986b5a9375daeb43aa078dcdb7cb8236e14ad109",
+      "name": "claude",
+      "version": "2.1.332",
+      "properties": [
+        {
+          "name": "gh-aw:kind",
+          "value": "engine"
+        },
+        {
+          "name": "gh-aw:state",
+          "value": "declared"
+        }
+      ]
+    },
+    {
+      "type": "platform",
+      "bom-ref": "gh-aw:component:44bfe21c29d9ce0520b6ed6320315492a6fa4a3b663fd24746d2e8d9d9b7f4aa",
+      "name": "execution-environment",
+      "properties": [
+        {
+          "name": "gh-aw:architecture",
+          "value": "X64"
+        },
+        {
+          "name": "gh-aw:evidence-integrity",
+          "value": "unverified"
+        },
+        {
+          "name": "gh-aw:evidence-semantics",
+          "value": "recorded observation; not authenticated or cryptographically attested"
+        },
+        {
+          "name": "gh-aw:kind",
+          "value": "execution-environment"
+        },
+        {
+          "name": "gh-aw:missing",
+          "value": "version"
+        },
+        {
+          "name": "gh-aw:os",
+          "value": "Linux"
+        },
+        {
+          "name": "gh-aw:scope",
+          "value": "activation-runner; not engine-host attestation"
+        },
+        {
+          "name": "gh-aw:state",
+          "value": "observed"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "gh-aw:component:58524bb4c1a9fae8481867ff902fa8d7977df0ca383908d39d10f13e313b74c2",
+      "name": "claude",
+      "properties": [
+        {
+          "name": "gh-aw:kind",
+          "value": "engine"
+        },
+        {
+          "name": "gh-aw:missing",
+          "value": "version"
+        },
+        {
+          "name": "gh-aw:state",
+          "value": "unresolved"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "gh-aw:component:5c16bd613f46a4e596bec579e3fb0d5b333f5582eaf7c605d3446fa28418bbaa",
+      "name": "gh-aw",
+      "version": "v1.4.8",
+      "properties": [
+        {
+          "name": "gh-aw:kind",
+          "value": "runtime-tool"
+        },
+        {
+          "name": "gh-aw:state",
+          "value": "declared"
+        }
+      ]
+    },
+    {
+      "type": "machine-learning-model",
+      "bom-ref": "gh-aw:component:681e393c49ee7628c639a474150c60c2f03b93d7477167948d107196293878d9",
+      "name": "claude-sonnet-5-5",
+      "properties": [
+        {
+          "name": "gh-aw:evidence-integrity",
+          "value": "unverified"
+        },
+        {
+          "name": "gh-aw:evidence-semantics",
+          "value": "recorded observation; not authenticated or cryptographically attested"
+        },
+        {
+          "name": "gh-aw:identity",
+          "value": "request-reported-alias; not immutable weights"
+        },
+        {
+          "name": "gh-aw:kind",
+          "value": "model"
+        },
+        {
+          "name": "gh-aw:missing",
+          "value": "version"
+        },
+        {
+          "name": "gh-aw:state",
+          "value": "observed"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "gh-aw:component:73b003a19b75cf4fd266e209c46cbd20f71b8830251c7729db46c7fc9044074c",
+      "name": "engine-observation-unknown",
+      "properties": [
+        {
+          "name": "gh-aw:kind",
+          "value": "engine"
+        },
+        {
+          "name": "gh-aw:missing",
+          "value": "version"
+        },
+        {
+          "name": "gh-aw:state",
+          "value": "unresolved"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "gh-aw:component:7c920d88727f7e47eed0af91958174e960b2b413779aed0895484598cf85b719",
+      "name": "agentic-workflows-firewall",
+      "version": "v0.29.23",
+      "properties": [
+        {
+          "name": "gh-aw:kind",
+          "value": "runtime-tool"
+        },
+        {
+          "name": "gh-aw:state",
+          "value": "declared"
+        }
+      ]
+    },
+    {
+      "type": "machine-learning-model",
+      "bom-ref": "gh-aw:component:7dcba84f580054cdc986d33a5dcd5e6278f7c46f2cf561cf59b78a774dfbb115",
+      "name": "claude-sonnet-5-5",
+      "properties": [
+        {
+          "name": "gh-aw:kind",
+          "value": "model"
+        },
+        {
+          "name": "gh-aw:missing",
+          "value": "version"
+        },
+        {
+          "name": "gh-aw:state",
+          "value": "declared"
+        }
+      ]
+    },
+    {
+      "type": "container",
+      "bom-ref": "gh-aw:component:a777bd7821f591e27a8e7c1f2c215f82be413cfae2ea27b6ae109ca6ce837da3",
+      "name": "mcp-gateway-image-config",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "729e3f7660f5111f89141e4f1797b3a96020cbcd581978482fb072e78e69a343"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gh-aw:digest-kind",
+          "value": "image-config; not registry manifest"
+        },
+        {
+          "name": "gh-aw:evidence-integrity",
+          "value": "unverified"
+        },
+        {
+          "name": "gh-aw:evidence-semantics",
+          "value": "recorded observation; not authenticated or cryptographically attested"
+        },
+        {
+          "name": "gh-aw:kind",
+          "value": "container"
+        },
+        {
+          "name": "gh-aw:missing",
+          "value": "version"
+        },
+        {
+          "name": "gh-aw:source",
+          "value": "runner-reported runtime.container; not cryptographic attestation"
+        },
+        {
+          "name": "gh-aw:state",
+          "value": "observed"
+        }
+      ]
+    },
+    {
+      "type": "container",
+      "bom-ref": "gh-aw:component:eaa28ab48893d8567e493d4846a22df731f61aa2df1cae96603d53f5c96d754b",
+      "name": "ghcr.io/github/gh-aw-mcpg",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "729e3f7660f5111f89141e4f1797b3a96020cbcd581978482fb072e78e69a343"
+        }
+      ],
+      "properties": [
+        {
+          "name": "gh-aw:digest-kind",
+          "value": "registry-repodigest"
+        },
+        {
+          "name": "gh-aw:evidence-integrity",
+          "value": "unverified"
+        },
+        {
+          "name": "gh-aw:evidence-semantics",
+          "value": "recorded observation; not authenticated or cryptographically attested"
+        },
+        {
+          "name": "gh-aw:image-config-sha256",
+          "value": "729e3f7660f5111f89141e4f1797b3a96020cbcd581978482fb072e78e69a343"
+        },
+        {
+          "name": "gh-aw:kind",
+          "value": "container"
+        },
+        {
+          "name": "gh-aw:missing",
+          "value": "version"
+        },
+        {
+          "name": "gh-aw:source",
+          "value": "runner-reported runtime.container; not cryptographic attestation"
+        },
+        {
+          "name": "gh-aw:state",
+          "value": "observed"
+        }
+      ]
+    }
+  ],
+  "services": [
+    {
+      "bom-ref": "gh-aw:service:30038f2a7d8b86950ba4aaebd2f64fe92c97bad03a12cac532cbfc4da79e0b00",
+      "name": "inference",
+      "properties": [
+        {
+          "name": "gh-aw:api-path",
+          "value": "/v1/messages"
+        },
+        {
+          "name": "gh-aw:evidence-integrity",
+          "value": "unverified"
+        },
+        {
+          "name": "gh-aw:evidence-semantics",
+          "value": "recorded observation; not authenticated or cryptographically attested"
+        },
+        {
+          "name": "gh-aw:kind",
+          "value": "inference-endpoint"
+        },
+        {
+          "name": "gh-aw:missing",
+          "value": "version"
+        },
+        {
+          "name": "gh-aw:origin",
+          "value": "unknown"
+        },
+        {
+          "name": "gh-aw:state",
+          "value": "observed"
+        }
+      ]
+    },
+    {
+      "bom-ref": "gh-aw:service:5d39a9e233741565b7cb00a44e054bab90d8c651379bea66f3fa1ceed3ab20d2",
+      "name": "api.github.com:443",
+      "properties": [
+        {
+          "name": "gh-aw:evidence-integrity",
+          "value": "unverified"
+        },
+        {
+          "name": "gh-aw:evidence-semantics",
+          "value": "recorded observation; not authenticated or cryptographically attested"
+        },
+        {
+          "name": "gh-aw:kind",
+          "value": "network-endpoint"
+        },
+        {
+          "name": "gh-aw:missing",
+          "value": "version"
+        },
+        {
+          "name": "gh-aw:scope",
+          "value": "network access; inference attribution unknown"
+        },
+        {
+          "name": "gh-aw:state",
+          "value": "observed"
+        }
+      ]
+    },
+    {
+      "bom-ref": "gh-aw:service:861220fcfc656b76ff3c3434d9ecfd2ff3706b026b4c33b4b43851fbcabf0367",
+      "name": "api.anthropic.com:443",
+      "properties": [
+        {
+          "name": "gh-aw:evidence-integrity",
+          "value": "unverified"
+        },
+        {
+          "name": "gh-aw:evidence-semantics",
+          "value": "recorded observation; not authenticated or cryptographically attested"
+        },
+        {
+          "name": "gh-aw:kind",
+          "value": "network-endpoint"
+        },
+        {
+          "name": "gh-aw:missing",
+          "value": "version"
+        },
+        {
+          "name": "gh-aw:scope",
+          "value": "network access; inference attribution unknown"
+        },
+        {
+          "name": "gh-aw:state",
+          "value": "observed"
+        }
+      ]
+    }
+  ],
+  "compositions": [
+    {
+      "aggregate": "incomplete",
+      "assemblies": [
+        "gh-aw:component:279f2d93e8bc1a2cc1f193c828130797b7e42909edbec6eed874ed3863a2f0c1",
+        "gh-aw:component:377e3f47fe930727bec24ede986b5a9375daeb43aa078dcdb7cb8236e14ad109",
+        "gh-aw:component:44bfe21c29d9ce0520b6ed6320315492a6fa4a3b663fd24746d2e8d9d9b7f4aa",
+        "gh-aw:component:58524bb4c1a9fae8481867ff902fa8d7977df0ca383908d39d10f13e313b74c2",
+        "gh-aw:component:5c16bd613f46a4e596bec579e3fb0d5b333f5582eaf7c605d3446fa28418bbaa",
+        "gh-aw:component:681e393c49ee7628c639a474150c60c2f03b93d7477167948d107196293878d9",
+        "gh-aw:component:73b003a19b75cf4fd266e209c46cbd20f71b8830251c7729db46c7fc9044074c",
+        "gh-aw:component:7c920d88727f7e47eed0af91958174e960b2b413779aed0895484598cf85b719",
+        "gh-aw:component:7dcba84f580054cdc986d33a5dcd5e6278f7c46f2cf561cf59b78a774dfbb115",
+        "gh-aw:component:a777bd7821f591e27a8e7c1f2c215f82be413cfae2ea27b6ae109ca6ce837da3",
+        "gh-aw:component:eaa28ab48893d8567e493d4846a22df731f61aa2df1cae96603d53f5c96d754b",
+        "gh-aw:root:a333a30213e91cf8fc51eab8caa1093af63d543a7e1116e37fc182c86604d77a",
+        "gh-aw:service:30038f2a7d8b86950ba4aaebd2f64fe92c97bad03a12cac532cbfc4da79e0b00",
+        "gh-aw:service:5d39a9e233741565b7cb00a44e054bab90d8c651379bea66f3fa1ceed3ab20d2",
+        "gh-aw:service:861220fcfc656b76ff3c3434d9ecfd2ff3706b026b4c33b4b43851fbcabf0367"
+      ],
+      "dependencies": [
+        "gh-aw:root:a333a30213e91cf8fc51eab8caa1093af63d543a7e1116e37fc182c86604d77a"
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "gh-aw:root:a333a30213e91cf8fc51eab8caa1093af63d543a7e1116e37fc182c86604d77a",
+      "dependsOn": [
+        "gh-aw:component:279f2d93e8bc1a2cc1f193c828130797b7e42909edbec6eed874ed3863a2f0c1",
+        "gh-aw:component:377e3f47fe930727bec24ede986b5a9375daeb43aa078dcdb7cb8236e14ad109",
+        "gh-aw:component:44bfe21c29d9ce0520b6ed6320315492a6fa4a3b663fd24746d2e8d9d9b7f4aa",
+        "gh-aw:component:58524bb4c1a9fae8481867ff902fa8d7977df0ca383908d39d10f13e313b74c2",
+        "gh-aw:component:5c16bd613f46a4e596bec579e3fb0d5b333f5582eaf7c605d3446fa28418bbaa",
+        "gh-aw:component:681e393c49ee7628c639a474150c60c2f03b93d7477167948d107196293878d9",
+        "gh-aw:component:73b003a19b75cf4fd266e209c46cbd20f71b8830251c7729db46c7fc9044074c",
+        "gh-aw:component:7c920d88727f7e47eed0af91958174e960b2b413779aed0895484598cf85b719",
+        "gh-aw:component:7dcba84f580054cdc986d33a5dcd5e6278f7c46f2cf561cf59b78a774dfbb115",
+        "gh-aw:component:a777bd7821f591e27a8e7c1f2c215f82be413cfae2ea27b6ae109ca6ce837da3",
+        "gh-aw:component:eaa28ab48893d8567e493d4846a22df731f61aa2df1cae96603d53f5c96d754b",
+        "gh-aw:service:30038f2a7d8b86950ba4aaebd2f64fe92c97bad03a12cac532cbfc4da79e0b00",
+        "gh-aw:service:5d39a9e233741565b7cb00a44e054bab90d8c651379bea66f3fa1ceed3ab20d2",
+        "gh-aw:service:861220fcfc656b76ff3c3434d9ecfd2ff3706b026b4c33b4b43851fbcabf0367"
+      ]
+    }
+  ]
+}

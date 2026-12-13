@@ -1,0 +1,128 @@
+﻿2026-12-13T20:48:02.0936345Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-13T20:48:02.0938955Z with:
+2026-12-13T20:48:02.0947833Z   github-token: ***
+2026-12-13T20:48:02.0955357Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'handle_agent_failure.cjs'));
+await main();
+
+2026-12-13T20:48:02.0964339Z   debug: false
+2026-12-13T20:48:02.1004856Z   user-agent: actions/github-script
+2026-12-13T20:48:02.1006268Z   result-encoding: json
+2026-12-13T20:48:02.1007297Z   retries: 0
+2026-12-13T20:48:02.1008715Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-13T20:48:02.1010370Z env:
+2026-12-13T20:48:02.1011505Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T20:48:02.1013650Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T20:48:02.1015208Z   GH_AW_OTEL_METRICS: true
+2026-12-13T20:48:02.1016604Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T20:48:02.1020495Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49161433989,github.run_id=49161433989,gh-aw.engine.id=claude
+2026-12-13T20:48:02.1023156Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T20:48:02.1025254Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T20:48:02.1026395Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T20:48:02.1027606Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T20:48:02.1028864Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T20:48:02.1032123Z   GH_AW_JOB_DISPLAY_NAMES: {"activation":"activation","agent":"agent","conclusion":"conclusion","detection":"detection","pre_activation":"pre_activation","safe_outputs":"safe_outputs"}
+2026-12-13T20:48:02.1036474Z   GH_AW_JOB_RESULTS: {"activation":{"result":"success"},"agent":{"result":"success"},"detection":{"result":"success"},"safe_outputs":{"result":"success"}}
+2026-12-13T20:48:02.1039585Z   GH_AW_JOB_TIMING_ELIGIBLE: {"activation":true,"agent":true,"conclusion":true,"detection":true,"pre_activation":true,"safe_outputs":true}
+2026-12-13T20:48:02.1042356Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T20:48:02.1043812Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-13T20:48:02.1045675Z   GITHUB_AW_OTEL_TRACE_ID: 2870f149c5350c2e17db32c555b2a58c
+2026-12-13T20:48:02.1047810Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 20089794b01bc30f
+2026-12-13T20:48:02.1049173Z   GITHUB_AW_OTEL_JOB_START_MS: 1797194876019
+2026-12-13T20:48:02.1050511Z   GH_AW_AGENT_OUTPUT: /tmp/gh-aw/agent_output.json
+2026-12-13T20:48:02.1051843Z   GH_AW_WORKFLOW_NAME: CI Failure Doctor
+2026-12-13T20:48:02.1053671Z   GH_AW_WORKFLOW_SOURCE: githubnext/agentics/workflows/ci-doctor.md@139fa09ef17cde4135e696ff8e7af09bc5ddfa6e
+2026-12-13T20:48:02.1056657Z   GH_AW_WORKFLOW_SOURCE_URL: https://github.com/githubnext/agentics/blob/139fa09ef17cde4135e696ff8e7af09bc5ddfa6e/workflows/ci-doctor.md
+2026-12-13T20:48:02.1059991Z   GH_AW_RUN_URL: https://github.com/Ikeh-Akinyemi/ci-doctor-lab/actions/runs/49161433989
+2026-12-13T20:48:02.1061645Z   GH_AW_AGENT_CONCLUSION: success
+2026-12-13T20:48:02.1062824Z   GH_AW_ACTIVATION_RESULT: success
+2026-12-13T20:48:02.1063999Z   GH_AW_WORKFLOW_ID: ci-doctor
+2026-12-13T20:48:02.1065441Z   GH_AW_ACTION_FAILURE_ISSUE_EXPIRES_HOURS: 0
+2026-12-13T20:48:02.1066668Z   GH_AW_ENGINE_ID: claude
+2026-12-13T20:48:02.1067795Z   GH_AW_SECRET_VERIFICATION_RESULT: success
+2026-12-13T20:48:02.1069016Z   GH_AW_CHECKOUT_PR_SUCCESS: true
+2026-12-13T20:48:02.1070194Z   GH_AW_CHECKOUT_PR_INVALIDATED: false
+2026-12-13T20:48:02.1071751Z   GH_AW_AI_CREDITS_RATE_LIMIT_ERROR: false
+2026-12-13T20:48:02.1072967Z   GH_AW_UNKNOWN_MODEL_AI_CREDITS: false
+2026-12-13T20:48:02.1075964Z   GH_AW_AIC: 12.91474
+2026-12-13T20:48:02.1077072Z   GH_AW_THREAT_DETECTION_AIC: 9.74903
+2026-12-13T20:48:02.1078275Z   GH_AW_DETECTION_JOB_RESULT: success
+2026-12-13T20:48:02.1079458Z   GH_AW_DETECTION_ACCEPTED: true
+2026-12-13T20:48:02.1080925Z   GH_AW_DETECTION_CONCLUSION: success
+2026-12-13T20:48:02.1082113Z   GH_AW_DETECTION_REASON: 
+2026-12-13T20:48:02.1083284Z   GH_AW_DETECTION_MODELS: ["claude-sonnet-5-5"]
+2026-12-13T20:48:02.1084836Z   GH_AW_DETECTION_MODEL_NAMES_UNAVAILABLE: false
+2026-12-13T20:48:02.1086095Z   GH_AW_RUN_DETECTION: true
+2026-12-13T20:48:02.1087164Z   GH_AW_MAX_AI_CREDITS: 1000
+2026-12-13T20:48:02.1088343Z   GH_AW_DEFAULT_CHECKOUT_USES_TRIGGER_REF: true
+2026-12-13T20:48:02.1089706Z   GH_AW_INFERENCE_ACCESS_ERROR: false
+2026-12-13T20:48:02.1090906Z   GH_AW_MCP_POLICY_ERROR: false
+2026-12-13T20:48:02.1092044Z   GH_AW_AGENTIC_ENGINE_TIMEOUT: false
+2026-12-13T20:48:02.1093259Z   GH_AW_MODEL_NOT_SUPPORTED_ERROR: false
+2026-12-13T20:48:02.1094651Z   GH_AW_MODEL_ENDPOINT_MISMATCH_ERROR: false
+2026-12-13T20:48:02.1095896Z   GH_AW_HTTP_400_RESPONSE_ERROR: false
+2026-12-13T20:48:02.1097095Z   GH_AW_MAX_CACHE_MISSES_EXCEEDED: false
+2026-12-13T20:48:02.1098312Z   GH_AW_MISSING_MODEL_PRICING_ERROR: false
+2026-12-13T20:48:02.1100912Z   GH_AW_MISSING_MODEL_PRICING_MODEL_NAME: 
+2026-12-13T20:48:02.1102298Z   GH_AW_SHELL_EXPANSION_GUARD_REJECTED: false
+2026-12-13T20:48:02.1103586Z   GH_AW_ENGINE_API_HOSTS: api.anthropic.com
+2026-12-13T20:48:02.1112543Z   GH_AW_LOCKDOWN_CHECK_FAILED: false
+2026-12-13T20:48:02.1118799Z   GH_AW_OAUTH_TOKEN_CHECK_FAILED: false
+2026-12-13T20:48:02.1125274Z   GH_AW_STALE_LOCK_FILE_FAILED: false
+2026-12-13T20:48:02.1126561Z   GH_AW_DAILY_AI_CREDITS_EXCEEDED: false
+2026-12-13T20:48:02.1182593Z   GH_AW_DAILY_AI_CREDITS_GUARDRAIL_STATUS: under_budget
+2026-12-13T20:48:02.1184237Z   GH_AW_DAILY_AI_CREDITS_GUARDRAIL_ERROR: 
+2026-12-13T20:48:02.1185538Z   GH_AW_DAILY_AI_CREDITS_TOTAL: 44.87128
+2026-12-13T20:48:02.1186761Z   GH_AW_DAILY_AI_CREDITS_ESTIMATED: 0
+2026-12-13T20:48:02.1187956Z   GH_AW_DAILY_AI_CREDITS_THRESHOLD: 5000
+2026-12-13T20:48:02.1189236Z   GH_AW_DAILY_AI_CREDITS_CONTINUE_ON_ERROR: false
+2026-12-13T20:48:02.1190498Z   GH_AW_GROUP_REPORTS: false
+2026-12-13T20:48:02.1191633Z   GH_AW_FAILURE_REPORT_AS_ISSUE: true
+2026-12-13T20:48:02.1192879Z   GH_AW_MISSING_TOOL_REPORT_AS_FAILURE: true
+2026-12-13T20:48:02.1194348Z   GH_AW_MISSING_DATA_REPORT_AS_FAILURE: true
+2026-12-13T20:48:02.1195580Z   GH_AW_TIMEOUT_MINUTES: 10
+2026-12-13T20:48:02.1196646Z ##[endgroup]
+2026-12-13T20:48:02.6127824Z [ai-credits] aiCredits source=token_usage value=12.91474
+2026-12-13T20:48:02.6251155Z [ai-credits] maxAICredits source=awf_config value=1000
+2026-12-13T20:48:02.6252727Z [ai-credits] rateLimitSignal source=none
+2026-12-13T20:48:02.6253957Z Agent conclusion: success
+2026-12-13T20:48:02.6262502Z Workflow name: CI Failure Doctor
+2026-12-13T20:48:02.6263758Z Workflow ID: ci-doctor
+2026-12-13T20:48:02.6265135Z Secret verification result: success
+2026-12-13T20:48:02.6266364Z Engine secret failure message: (none)
+2026-12-13T20:48:02.6267909Z Assignment error count: 0
+2026-12-13T20:48:02.6269029Z Assign copilot failure count: 0
+2026-12-13T20:48:02.6270177Z Skill install failure count: 0
+2026-12-13T20:48:02.6271337Z Create discussion error count: 0
+2026-12-13T20:48:02.6272529Z Code push failure count: 0
+2026-12-13T20:48:02.6273975Z Checkout PR success: true
+2026-12-13T20:48:02.6285853Z AI credits: 12.91474
+2026-12-13T20:48:02.6286960Z Configured max AI credits: 1000
+2026-12-13T20:48:02.6288124Z AI credits rate-limit error: false
+2026-12-13T20:48:02.6289688Z Max AI credits exceeded (harness budget abort): false
+2026-12-13T20:48:02.6291230Z Daily workflow AIC guardrail exceeded: false
+2026-12-13T20:48:02.6292796Z Daily workflow AIC guardrail status: under_budget; error detail: (none)
+2026-12-13T20:48:02.6318867Z Daily workflow AIC guardrail continue-on-error (warning mode): false
+2026-12-13T20:48:02.6320708Z Inference access error: false
+2026-12-13T20:48:02.6321847Z MCP policy error: false
+2026-12-13T20:48:02.6323129Z Agentic engine timeout: false
+2026-12-13T20:48:02.6324774Z Model not supported error: false
+2026-12-13T20:48:02.6325977Z HTTP 400 response error: false
+2026-12-13T20:48:02.6327147Z Unknown model AI credits error: false
+2026-12-13T20:48:02.6329162Z Unknown model AI credits sources (audit/output): false/false
+2026-12-13T20:48:02.6330717Z Missing model pricing error: false (model: (unknown))
+2026-12-13T20:48:02.6332076Z Shell expansion guard rejected: false
+2026-12-13T20:48:02.6333381Z Push repo-memory result: 
+2026-12-13T20:48:02.6335508Z App token minting failed (safe_outputs/conclusion/activation): false/false/false
+2026-12-13T20:48:02.6337087Z Lockdown check failed: false
+2026-12-13T20:48:02.6338223Z OAuth token check failed: false
+2026-12-13T20:48:02.6339369Z Stale lock file check failed: false
+2026-12-13T20:48:02.6340874Z Cache memory enabled: false
+2026-12-13T20:48:02.6342122Z Cache memory restored (from restore outputs): false
+2026-12-13T20:48:02.6343447Z Missing tool report-as-failure: true
+2026-12-13T20:48:02.6345217Z Missing data report-as-failure: true
+2026-12-13T20:48:02.6347521Z Agent output content length: 2329
+2026-12-13T20:48:02.6353152Z Agent job did not fail and no assignment/discussion/code-push/push-repo-memory/app-token/lockdown/oauth-token-check/stale-lock-file/activation/daily-workflow-aic/daily-workflow-aic-accounting/ai-credits/max-ai-credits-exceeded/report-incomplete/cache-miss/missing-tool/missing-data/tool-denials-exceeded/secret-verification errors and has safe outputs (conclusion: success), skipping failure handling

@@ -1,0 +1,55 @@
+﻿2026-12-13T21:08:56.2179024Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-13T21:08:56.2179573Z with:
+2026-12-13T21:08:56.2180704Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'parse_token_usage.cjs'));
+await main();
+
+2026-12-13T21:08:56.2184103Z   github-token: ***
+2026-12-13T21:08:56.2184449Z   debug: false
+2026-12-13T21:08:56.2184667Z   user-agent: actions/github-script
+2026-12-13T21:08:56.2184943Z   result-encoding: json
+2026-12-13T21:08:56.2185167Z   retries: 0
+2026-12-13T21:08:56.2185403Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-13T21:08:56.2185699Z env:
+2026-12-13T21:08:56.2185908Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T21:08:56.2186131Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T21:08:56.2186300Z   GH_AW_OTEL_METRICS: true
+2026-12-13T21:08:56.2186506Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T21:08:56.2186974Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49163766982,github.run_id=49163766982,gh-aw.engine.id=claude
+2026-12-13T21:08:56.2187465Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T21:08:56.2187729Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T21:08:56.2187979Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T21:08:56.2188257Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T21:08:56.2188554Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T21:08:56.2188810Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T21:08:56.2189124Z   GH_AW_NODE: /opt/runner-cache/externals/node24/bin/node
+2026-12-13T21:08:56.2189561Z   GITHUB_AW_OTEL_TRACE_ID: cec7bcd7698ae2acd5aceb116f23a0ab
+2026-12-13T21:08:56.2189968Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: c60323309da62dec
+2026-12-13T21:08:56.2190319Z   GITHUB_AW_OTEL_JOB_START_MS: 1797196086396
+2026-12-13T21:08:56.2190668Z   GH_AW_RUNTIME_TMP_DIR: /tmp/gh-aw-runtime-PG91IB
+2026-12-13T21:08:56.2191007Z   GH_AW_RUNTIME_TMP_ID: 66305:8557978:1001
+2026-12-13T21:08:56.2191321Z   TMPDIR: /tmp/gh-aw-runtime-PG91IB
+2026-12-13T21:08:56.2191788Z   AWF_TOKEN_USAGE_LOG: /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+2026-12-13T21:08:56.2192332Z   GH_AW_TOKEN_USAGE_SUMMARY_TITLE: Threat Detection Token Usage
+2026-12-13T21:08:56.2192712Z   GH_AW_PHASE: detection
+2026-12-13T21:08:56.2193097Z   GH_AW_AGENT_USAGE_PATH: /tmp/gh-aw/threat-detection/detection_usage.json
+2026-12-13T21:08:56.2193647Z   GH_AW_AGENT_USAGE_JSONL_PATH: /tmp/gh-aw/threat-detection/detection_usage.jsonl
+2026-12-13T21:08:56.2193945Z   GH_AW_WRITE_EMPTY_USAGE: true
+2026-12-13T21:08:56.2194119Z ##[endgroup]
+2026-12-13T21:08:56.3228682Z Parsing token usage from 1 file(s): /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl (1551 bytes)
+2026-12-13T21:08:56.3322998Z Threat Detection Token Usage
+2026-12-13T21:08:56.3323137Z 
+2026-12-13T21:08:56.3324054Z # | Alias | Input | Output | Cache Read | Cache Write | ΔAI Credits | AI Credits | Duration 
+2026-12-13T21:08:56.3324964Z 
+2026-12-13T21:08:56.3325141Z  1 | sonnet55 | 2 | 82 | 0 | 33,888 | 8.5544 | 8.5544 | 871ms 
+2026-12-13T21:08:56.3325522Z  2 | sonnet55 | 2 | 81 | 33,888 | 975 | 0.66403 | 9.21843 | 933ms 
+2026-12-13T21:08:56.3325876Z  Total |  | 4 | 163 | 33,888 | 34,863 |  | 9.21843 | 1.8s 
+2026-12-13T21:08:56.3326080Z 
+2026-12-13T21:08:56.3326826Z Legend: `Alias` shows the model shorthand used in the table. `ΔAI Credits` is the per-request cost, and `AI Credits` is the running total mirrored from AWF fields for reporting.
+2026-12-13T21:08:56.3327466Z Token usage summary appended to step summary
+2026-12-13T21:08:56.3335548Z Primary model: claude-sonnet-5-5
+2026-12-13T21:08:56.3349012Z AI Credits: 9.21843
+2026-12-13T21:08:56.3349470Z Ambient context: 3391

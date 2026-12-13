@@ -1,0 +1,55 @@
+﻿2026-12-13T20:36:23.1914138Z ##[group]Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+2026-12-13T20:36:23.1914606Z with:
+2026-12-13T20:36:23.1914828Z   name: detection
+2026-12-13T20:36:23.1916147Z   path: /tmp/gh-aw/threat-detection/detection_result.json
+/tmp/gh-aw/threat-detection/execution.json
+/tmp/gh-aw/threat-detection/detection_usage.json
+/tmp/gh-aw/threat-detection/detection_usage.jsonl
+/tmp/gh-aw/threat-detection/detection_harness_retry.json
+/tmp/gh-aw/threat-detection/sandbox/firewall/logs/
+/tmp/gh-aw/threat-detection/sandbox/firewall/audit/
+
+2026-12-13T20:36:23.1917904Z   if-no-files-found: ignore
+2026-12-13T20:36:23.1918166Z   retention-days: 0
+2026-12-13T20:36:23.1918402Z   compression-level: 6
+2026-12-13T20:36:23.1918638Z   overwrite: false
+2026-12-13T20:36:23.1918876Z   include-hidden-files: false
+2026-12-13T20:36:23.1919137Z   archive: true
+2026-12-13T20:36:23.1919346Z env:
+2026-12-13T20:36:23.1919561Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T20:36:23.1920057Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T20:36:23.1920340Z   GH_AW_OTEL_METRICS: true
+2026-12-13T20:36:23.1920603Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T20:36:23.1921391Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49160261017,github.run_id=49160261017,gh-aw.engine.id=claude
+2026-12-13T20:36:23.1922175Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T20:36:23.1922437Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T20:36:23.1922685Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T20:36:23.1922978Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T20:36:23.1923296Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T20:36:23.1923548Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T20:36:23.1923847Z   GH_AW_NODE: /opt/runner-cache/externals/node24/bin/node
+2026-12-13T20:36:23.1924238Z   GITHUB_AW_OTEL_TRACE_ID: daea65878f8d6863b3c10e6d5c141a1c
+2026-12-13T20:36:23.1924607Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 86fd0f210789f155
+2026-12-13T20:36:23.1924943Z   GITHUB_AW_OTEL_JOB_START_MS: 1797194133814
+2026-12-13T20:36:23.1925286Z   GH_AW_RUNTIME_TMP_DIR: /tmp/gh-aw-runtime-7I1Ib2
+2026-12-13T20:36:23.1925608Z   GH_AW_RUNTIME_TMP_ID: 2049:8557978:1001
+2026-12-13T20:36:23.1925908Z   TMPDIR: /tmp/gh-aw-runtime-7I1Ib2
+2026-12-13T20:36:23.1926345Z   AWF_TOKEN_USAGE_LOG: /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+2026-12-13T20:36:23.1927123Z   GH_AW_PRIMARY_MODEL: claude-sonnet-5-5
+2026-12-13T20:36:23.1927449Z   GH_AW_AIC: 9.25565
+2026-12-13T20:36:23.1927690Z   GH_AW_AMBIENT_CONTEXT: 3393
+2026-12-13T20:36:23.1927941Z ##[endgroup]
+2026-12-13T20:36:23.3492417Z Multiple search paths detected. Calculating the least common ancestor of all paths
+2026-12-13T20:36:23.3495720Z The least common ancestor is /tmp/gh-aw/threat-detection. This will be the root directory of the artifact
+2026-12-13T20:36:23.3497029Z With the provided path, there will be 19 files uploaded
+2026-12-13T20:36:23.3501667Z Artifact name is valid!
+2026-12-13T20:36:23.3502417Z Root directory input is valid!
+2026-12-13T20:36:23.5491422Z Uploading artifact: detection.zip
+2026-12-13T20:36:23.5530996Z Beginning upload of artifact content to blob storage
+2026-12-13T20:36:23.6591912Z Uploaded bytes 19436
+2026-12-13T20:36:23.6771926Z Finished uploading artifact content to blob storage!
+2026-12-13T20:36:23.6773479Z SHA256 digest of uploaded artifact is 020a47290107e3ecc1931ead7b2bc75697254405d9ff17e4890d9197f8248d92
+2026-12-13T20:36:23.6774736Z Finalizing artifact upload
+2026-12-13T20:36:23.9974053Z Artifact detection successfully finalized. Artifact ID 16695247615
+2026-12-13T20:36:23.9975217Z Artifact detection has been successfully uploaded! Final size is 19436 bytes. Artifact ID is 16695247615
+2026-12-13T20:36:23.9978992Z Artifact download URL: https://github.com/Ikeh-Akinyemi/ci-doctor-lab/actions/runs/49160261017/artifacts/16695247615

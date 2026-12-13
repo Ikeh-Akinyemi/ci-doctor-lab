@@ -1,0 +1,40 @@
+﻿2026-12-13T20:33:21.2813179Z ##[group]Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+2026-12-13T20:33:21.2813705Z with:
+2026-12-13T20:33:21.2813952Z   name: aic-usage-scan-v2
+2026-12-13T20:33:21.2814318Z   path: /tmp/gh-aw/agentic-workflow-usage-scan-v2.jsonl
+2026-12-13T20:33:21.2814698Z   overwrite: true
+2026-12-13T20:33:21.2814965Z   if-no-files-found: ignore
+2026-12-13T20:33:21.2815273Z   retention-days: 3
+2026-12-13T20:33:21.2815576Z   compression-level: 6
+2026-12-13T20:33:21.2815859Z   include-hidden-files: false
+2026-12-13T20:33:21.2816143Z   archive: true
+2026-12-13T20:33:21.2816376Z env:
+2026-12-13T20:33:21.2816616Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T20:33:21.2816921Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T20:33:21.2817206Z   GH_AW_OTEL_METRICS: true
+2026-12-13T20:33:21.2817485Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T20:33:21.2818307Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49160261017,github.run_id=49160261017,gh-aw.engine.id=claude
+2026-12-13T20:33:21.2819621Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T20:33:21.2819917Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T20:33:21.2820196Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T20:33:21.2820506Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T20:33:21.2820854Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T20:33:21.2821146Z   GH_AW_MAX_DAILY_AI_CREDITS: 5000
+2026-12-13T20:33:21.2821438Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T20:33:21.2822005Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-13T20:33:21.2822586Z   GITHUB_AW_OTEL_TRACE_ID: daea65878f8d6863b3c10e6d5c141a1c
+2026-12-13T20:33:21.2823258Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 73b3ddd5b19264f7
+2026-12-13T20:33:21.2823710Z   GITHUB_AW_OTEL_JOB_START_MS: 1797193995321
+2026-12-13T20:33:21.2824114Z ##[endgroup]
+2026-12-13T20:33:21.6961958Z With the provided path, there will be 1 file uploaded
+2026-12-13T20:33:21.9566717Z Artifact name is valid!
+2026-12-13T20:33:21.9735020Z Root directory input is valid!
+2026-12-13T20:33:22.3170590Z Uploading artifact: aic-usage-scan-v2.zip
+2026-12-13T20:33:22.3214065Z Beginning upload of artifact content to blob storage
+2026-12-13T20:33:22.6359788Z Uploaded bytes 510
+2026-12-13T20:33:22.7043478Z Finished uploading artifact content to blob storage!
+2026-12-13T20:33:22.7057796Z SHA256 digest of uploaded artifact is 0b85cea9ac4fc8b6028c19a30dc2a522047c748b80b89dd31dc8850b192fecbc
+2026-12-13T20:33:22.7064016Z Finalizing artifact upload
+2026-12-13T20:33:23.1987605Z Artifact aic-usage-scan-v2 successfully finalized. Artifact ID 16695876044
+2026-12-13T20:33:23.1991559Z Artifact aic-usage-scan-v2 has been successfully uploaded! Final size is 510 bytes. Artifact ID is 16695876044
+2026-12-13T20:33:23.1999027Z Artifact download URL: https://github.com/Ikeh-Akinyemi/ci-doctor-lab/actions/runs/49160261017/artifacts/16695876044

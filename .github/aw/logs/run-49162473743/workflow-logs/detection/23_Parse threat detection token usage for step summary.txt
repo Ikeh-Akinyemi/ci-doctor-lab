@@ -1,0 +1,56 @@
+﻿2026-12-13T20:57:44.7100048Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-13T20:57:44.7100563Z with:
+2026-12-13T20:57:44.7101723Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'parse_token_usage.cjs'));
+await main();
+
+2026-12-13T20:57:44.7105493Z   github-token: ***
+2026-12-13T20:57:44.7105895Z   debug: false
+2026-12-13T20:57:44.7106286Z   user-agent: actions/github-script
+2026-12-13T20:57:44.7106764Z   result-encoding: json
+2026-12-13T20:57:44.7107406Z   retries: 0
+2026-12-13T20:57:44.7107822Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-13T20:57:44.7108350Z env:
+2026-12-13T20:57:44.7108712Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T20:57:44.7109155Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T20:57:44.7109596Z   GH_AW_OTEL_METRICS: true
+2026-12-13T20:57:44.7110090Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T20:57:44.7111455Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49162473743,github.run_id=49162473743,gh-aw.engine.id=claude
+2026-12-13T20:57:44.7112278Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T20:57:44.7112582Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T20:57:44.7112880Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T20:57:44.7113193Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T20:57:44.7113522Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T20:57:44.7113801Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T20:57:44.7114132Z   GH_AW_NODE: /opt/runner-cache/externals/node24/bin/node
+2026-12-13T20:57:44.7114536Z   GITHUB_AW_OTEL_TRACE_ID: 48df2b489e939c95d78f285225804202
+2026-12-13T20:57:44.7114927Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 7e75b70fb1a619a1
+2026-12-13T20:57:44.7115278Z   GITHUB_AW_OTEL_JOB_START_MS: 1797195411641
+2026-12-13T20:57:44.7115630Z   GH_AW_RUNTIME_TMP_DIR: /tmp/gh-aw-runtime-znUPVp
+2026-12-13T20:57:44.7115981Z   GH_AW_RUNTIME_TMP_ID: 2049:8557986:1001
+2026-12-13T20:57:44.7116304Z   TMPDIR: /tmp/gh-aw-runtime-znUPVp
+2026-12-13T20:57:44.7116753Z   AWF_TOKEN_USAGE_LOG: /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+2026-12-13T20:57:44.7117807Z   GH_AW_TOKEN_USAGE_SUMMARY_TITLE: Threat Detection Token Usage
+2026-12-13T20:57:44.7118214Z   GH_AW_PHASE: detection
+2026-12-13T20:57:44.7118594Z   GH_AW_AGENT_USAGE_PATH: /tmp/gh-aw/threat-detection/detection_usage.json
+2026-12-13T20:57:44.7119122Z   GH_AW_AGENT_USAGE_JSONL_PATH: /tmp/gh-aw/threat-detection/detection_usage.jsonl
+2026-12-13T20:57:44.7119572Z   GH_AW_WRITE_EMPTY_USAGE: true
+2026-12-13T20:57:44.7119852Z ##[endgroup]
+2026-12-13T20:57:44.8712459Z Parsing token usage from 1 file(s): /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl (2331 bytes)
+2026-12-13T20:57:44.8862046Z Threat Detection Token Usage
+2026-12-13T20:57:44.8862346Z 
+2026-12-13T20:57:44.8863466Z # | Alias | Input | Output | Cache Read | Cache Write | ΔAI Credits | AI Credits | Duration 
+2026-12-13T20:57:44.8864063Z 
+2026-12-13T20:57:44.8864376Z  1 | sonnet55 | 2 | 74 | 0 | 33,901 | 8.54965 | 8.54965 | 924ms 
+2026-12-13T20:57:44.8865064Z  2 | sonnet55 | 2 | 55 | 33,901 | 1,220 | 0.69941 | 9.24906 | 683ms 
+2026-12-13T20:57:44.8865774Z  3 | sonnet55 | 2 | 76 | 35,121 | 62 | 0.44311 | 9.69217 | 742ms 
+2026-12-13T20:57:44.8866751Z  Total |  | 6 | 205 | 69,022 | 35,183 |  | 9.69217 | 2.3s 
+2026-12-13T20:57:44.8867339Z 
+2026-12-13T20:57:44.8868763Z Legend: `Alias` shows the model shorthand used in the table. `ΔAI Credits` is the per-request cost, and `AI Credits` is the running total mirrored from AWF fields for reporting.
+2026-12-13T20:57:44.8869585Z Token usage summary appended to step summary
+2026-12-13T20:57:44.8880314Z Primary model: claude-sonnet-5-5
+2026-12-13T20:57:44.8928714Z AI Credits: 9.69217
+2026-12-13T20:57:44.8930816Z Ambient context: 3392

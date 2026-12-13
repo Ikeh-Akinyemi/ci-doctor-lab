@@ -1,0 +1,70 @@
+﻿2026-12-13T20:37:07.0773380Z ##[group]Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+2026-12-13T20:37:07.0774430Z with:
+2026-12-13T20:37:07.0774920Z   name: usage
+2026-12-13T20:37:07.0782936Z   path: /tmp/gh-aw/usage/aw_session.jsonl
+/tmp/gh-aw/usage/aw_info.json
+/tmp/gh-aw/usage/aw-info.jsonl
+/tmp/gh-aw/usage/agent_usage.json
+/tmp/gh-aw/usage/agent_usage.jsonl
+/tmp/gh-aw/usage/detection_usage.jsonl
+/tmp/gh-aw/usage/evals.jsonl
+/tmp/gh-aw/usage/graders/grader_manifest.json
+/tmp/gh-aw/usage/graders/grader_results.json
+/tmp/gh-aw/usage/github_rate_limits.jsonl
+/tmp/gh-aw/usage/agent/token_usage.jsonl
+/tmp/gh-aw/usage/agent/model-routing.jsonl
+/tmp/gh-aw/usage/agent/execution.json
+/tmp/gh-aw/usage/agent/harness_retry.json
+/tmp/gh-aw/usage/agent/durable-session.jsonl
+/tmp/gh-aw/usage/detection/token_usage.jsonl
+/tmp/gh-aw/usage/detection/execution.json
+/tmp/gh-aw/usage/detection/harness_retry.json
+/tmp/gh-aw/usage/detection/detection_result.json
+/tmp/gh-aw/usage/evals/token_usage.jsonl
+/tmp/gh-aw/usage/evals/execution.json
+/tmp/gh-aw/usage/evals/evals_status.json
+/tmp/gh-aw/usage/experiment/state.jsonl
+/tmp/gh-aw/usage/experiment/state.json
+/tmp/gh-aw/usage/experiment/assignments.json
+/tmp/gh-aw/usage/activity/summary.json
+
+2026-12-13T20:37:07.0791623Z   if-no-files-found: ignore
+2026-12-13T20:37:07.0792302Z   retention-days: 0
+2026-12-13T20:37:07.0792841Z   compression-level: 6
+2026-12-13T20:37:07.0793387Z   overwrite: false
+2026-12-13T20:37:07.0793921Z   include-hidden-files: false
+2026-12-13T20:37:07.0794514Z   archive: true
+2026-12-13T20:37:07.0795001Z env:
+2026-12-13T20:37:07.0795494Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T20:37:07.0796120Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T20:37:07.0796728Z   GH_AW_OTEL_METRICS: true
+2026-12-13T20:37:07.0797314Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T20:37:07.0799227Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49160261017,github.run_id=49160261017,gh-aw.engine.id=claude
+2026-12-13T20:37:07.0801243Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T20:37:07.0801862Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T20:37:07.0802447Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T20:37:07.0803094Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T20:37:07.0803838Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T20:37:07.0805403Z   GH_AW_JOB_DISPLAY_NAMES: {"activation":"activation","agent":"agent","conclusion":"conclusion","detection":"detection","pre_activation":"pre_activation","safe_outputs":"safe_outputs"}
+2026-12-13T20:37:07.0807720Z   GH_AW_JOB_RESULTS: {"activation":{"result":"success"},"agent":{"result":"success"},"detection":{"result":"success"},"safe_outputs":{"result":"success"}}
+2026-12-13T20:37:07.0809930Z   GH_AW_JOB_TIMING_ELIGIBLE: {"activation":true,"agent":true,"conclusion":true,"detection":true,"pre_activation":true,"safe_outputs":true}
+2026-12-13T20:37:07.0811271Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T20:37:07.0812119Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-13T20:37:07.0813182Z   GITHUB_AW_OTEL_TRACE_ID: daea65878f8d6863b3c10e6d5c141a1c
+2026-12-13T20:37:07.0814019Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: f28cf06ebc316a1f
+2026-12-13T20:37:07.0814772Z   GITHUB_AW_OTEL_JOB_START_MS: 1797194221184
+2026-12-13T20:37:07.0815440Z ##[endgroup]
+2026-12-13T20:37:07.2922806Z Multiple search paths detected. Calculating the least common ancestor of all paths
+2026-12-13T20:37:07.2964790Z The least common ancestor is /tmp/gh-aw/usage. This will be the root directory of the artifact
+2026-12-13T20:37:07.2967024Z With the provided path, there will be 14 files uploaded
+2026-12-13T20:37:07.2975653Z Artifact name is valid!
+2026-12-13T20:37:07.2978316Z Root directory input is valid!
+2026-12-13T20:37:07.4983364Z Uploading artifact: usage.zip
+2026-12-13T20:37:07.5027348Z Beginning upload of artifact content to blob storage
+2026-12-13T20:37:07.6312886Z Uploaded bytes 32797
+2026-12-13T20:37:07.6453327Z Finished uploading artifact content to blob storage!
+2026-12-13T20:37:07.6459831Z SHA256 digest of uploaded artifact is dc686d1ba60bd79d5acf850de07d6809315e3c18f89952105c305dd1e95eaff4
+2026-12-13T20:37:07.6463882Z Finalizing artifact upload
+2026-12-13T20:37:07.9943952Z Artifact usage successfully finalized. Artifact ID 16695672770
+2026-12-13T20:37:07.9945404Z Artifact usage has been successfully uploaded! Final size is 32797 bytes. Artifact ID is 16695672770
+2026-12-13T20:37:07.9947072Z Artifact download URL: https://github.com/Ikeh-Akinyemi/ci-doctor-lab/actions/runs/49160261017/artifacts/16695672770

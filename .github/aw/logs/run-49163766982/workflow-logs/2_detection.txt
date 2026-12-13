@@ -1,0 +1,1117 @@
+﻿2026-12-13T21:07:59.0551737Z Current runner version: '2.338.2'
+2026-12-13T21:07:59.0570645Z ##[group]Runner Image Provisioner
+2026-12-13T21:07:59.0571183Z Hosted Compute Agent
+2026-12-13T21:07:59.0571631Z Version: 20261111.635
+2026-12-13T21:07:59.0572023Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-13T21:07:59.0572687Z Build Date: 2026-11-11T01:49:01Z
+2026-12-13T21:07:59.0573273Z Worker ID: {80cbeb98-5175-4f73-8a41-d8abdd32e04d}
+2026-12-13T21:07:59.0573826Z Region: centralus
+2026-12-13T21:07:59.0574514Z Cloud: Azure
+2026-12-13T21:07:59.0575016Z ##[endgroup]
+2026-12-13T21:07:59.0576084Z ##[group]Operating System
+2026-12-13T21:07:59.0576474Z Ubuntu
+2026-12-13T21:07:59.0576813Z 26.04.1
+2026-12-13T21:07:59.0577181Z LTS
+2026-12-13T21:07:59.0577537Z ##[endgroup]
+2026-12-13T21:07:59.0577909Z ##[group]Runner Image
+2026-12-13T21:07:59.0578303Z Image: ubuntu-26.04
+2026-12-13T21:07:59.0578655Z Version: 20261129.15.1
+2026-12-13T21:07:59.0579455Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-13T21:07:59.0580539Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+2026-12-13T21:07:59.0581155Z ##[endgroup]
+2026-12-13T21:07:59.0581854Z ##[group]GITHUB_TOKEN Permissions
+2026-12-13T21:07:59.0583852Z Contents: read
+2026-12-13T21:07:59.0584207Z Metadata: read
+2026-12-13T21:07:59.0584799Z ##[endgroup]
+2026-12-13T21:07:59.0586237Z Secret source: Actions
+2026-12-13T21:07:59.0586862Z Cache mode: write
+2026-12-13T21:07:59.0587490Z Prepare workflow directory
+2026-12-13T21:07:59.0947079Z Prepare all required actions
+2026-12-13T21:07:59.0995715Z Getting action download info
+2026-12-13T21:07:59.4836572Z Download action repository 'github/gh-aw-actions@77d9990c6365a3aec005be071518ac236abafce5' (SHA:77d9990c6365a3aec005be071518ac236abafce5)
+2026-12-13T21:08:00.1046551Z Download action repository 'actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333' (SHA:9000827ccba6bdab643e8b6fd33ac0654aef8333)
+2026-12-13T21:08:00.5391233Z Download action repository 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+2026-12-13T21:08:00.5638253Z Download action repository 'actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce' (SHA:8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce)
+2026-12-13T21:08:00.9519282Z Download action repository 'actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3' (SHA:3a2844b7e9c422d3c10d287c895573f7108da1b3)
+2026-12-13T21:08:01.2615599Z Download action repository 'actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9' (SHA:cf430e030ddbb5b0abf93d22962f4752f3646cd9)
+2026-12-13T21:08:01.4585968Z Complete job name: detection
+2026-12-13T21:08:01.5156138Z ##[group]Run github/gh-aw-actions/setup@77d9990c6365a3aec005be071518ac236abafce5
+2026-12-13T21:08:01.5156596Z with:
+2026-12-13T21:08:01.5156834Z   destination: /home/runner/work/_temp/gh-aw/actions
+2026-12-13T21:08:01.5157103Z   job-name: detection
+2026-12-13T21:08:01.5157340Z   trace-id: cec7bcd7698ae2acd5aceb116f23a0ab
+2026-12-13T21:08:01.5157629Z   parent-span-id: 212661df272376f7
+2026-12-13T21:08:01.5157873Z   safe-output-artifact-client: false
+2026-12-13T21:08:01.5158173Z env:
+2026-12-13T21:08:01.5158377Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T21:08:01.5158611Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T21:08:01.5158833Z   GH_AW_OTEL_METRICS: true
+2026-12-13T21:08:01.5159055Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T21:08:01.5159595Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49163766982,github.run_id=49163766982,gh-aw.engine.id=claude
+2026-12-13T21:08:01.5160156Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T21:08:01.5160380Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T21:08:01.5160599Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T21:08:01.5160839Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T21:08:01.5161095Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T21:08:01.5161323Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T21:08:01.5161754Z   GH_AW_SETUP_WORKFLOW_NAME: CI Failure Doctor
+2026-12-13T21:08:01.5162134Z   GH_AW_CURRENT_WORKFLOW_REF: Ikeh-Akinyemi/ci-doctor-lab/.github/workflows/ci-doctor.lock.yml@refs/heads/main
+2026-12-13T21:08:01.5162501Z   GH_AW_INFO_VERSION: 2.1.332
+2026-12-13T21:08:01.5162737Z   GH_AW_INFO_AWF_VERSION: v0.29.23
+2026-12-13T21:08:01.5162989Z   GH_AW_INFO_BODY_MODIFIED: false
+2026-12-13T21:08:01.5163238Z   GH_AW_INFO_ENGINE_ID: claude
+2026-12-13T21:08:01.5163455Z ##[endgroup]
+2026-12-13T21:08:04.8048147Z Successfully copied 842 files to /home/runner/work/_temp/gh-aw/actions
+2026-12-13T21:08:04.8126676Z ##[group]Runtime TLS inventory (not a trust-store attestation)
+2026-12-13T21:08:04.8202360Z curl 8.18.0 (x86_64-pc-linux-gnu) libcurl/8.18.0 OpenSSL/3.5.5 zlib/1.3.1 brotli/1.2.0 zstd/1.5.7 libidn2/2.3.8 libpsl/0.21.2 libssh2/1.11.1 nghttp2/1.68.0 librtmp/2.3 mit-krb5/1.22.1 OpenLDAP/2.6.10
+2026-12-13T21:08:04.9946054Z Node v24.22.3; OpenSSL 3.5.9
+2026-12-13T21:08:05.5537330Z go1.26.11
+2026-12-13T21:08:05.5585211Z /usr/bin/gh: go1.27.4
+2026-12-13T21:08:05.5587644Z gh-aw: unavailable for build-toolchain inspection
+2026-12-13T21:08:05.5588089Z Python/certifi: not inspected by shell setup; record each client's interpreter, TLS backend and selected CA bundle separately.
+2026-12-13T21:08:05.5588598Z Container, proxy and MCP trust stores require separate image/vendor evidence.
+2026-12-13T21:08:05.5588985Z Browser updates and successful HTTPS connections do not attest CA distrust.
+2026-12-13T21:08:05.5590414Z ##[endgroup]
+2026-12-13T21:08:06.0991694Z Successfully copied 152 mcp-scripts files to /home/runner/work/_temp/gh-aw/mcp-scripts
+2026-12-13T21:08:06.3433736Z Successfully copied 198 safe-outputs files to /home/runner/work/_temp/gh-aw/safeoutputs
+2026-12-13T21:08:06.3915368Z [info] [otlp] INPUT_TRACE_ID=cec7bcd7698ae2acd5aceb116f23a0ab (will reuse activation trace)
+2026-12-13T21:08:06.3916270Z [info] [otlp] INPUT_PARENT_SPAN_ID=212661df272376f7 (will parent setup span)
+2026-12-13T21:08:06.3921104Z [info] [otlp] no OTLP endpoints have usable credentials, skipping setup span
+2026-12-13T21:08:06.3959966Z [info] [otlp] resolved trace-id=cec7bcd7698ae2acd5aceb116f23a0ab
+2026-12-13T21:08:06.3960843Z [info] [otlp] trace-id=cec7bcd7698ae2acd5aceb116f23a0ab written to GITHUB_OUTPUT
+2026-12-13T21:08:06.3961354Z [info] [otlp] span-id=c60323309da62dec written to GITHUB_OUTPUT
+2026-12-13T21:08:06.3961728Z [info] [otlp] parent-span-id=212661df272376f7 written to GITHUB_OUTPUT
+2026-12-13T21:08:06.3962084Z [info] [otlp] GITHUB_AW_OTEL_TRACE_ID written to GITHUB_ENV
+2026-12-13T21:08:06.3962334Z [info] [otlp] GITHUB_AW_OTEL_PARENT_SPAN_ID written to GITHUB_ENV
+2026-12-13T21:08:06.3964183Z [info] [otlp] GITHUB_AW_OTEL_JOB_START_MS written to GITHUB_ENV
+2026-12-13T21:08:06.4627015Z ##[group]Run actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+2026-12-13T21:08:06.4627268Z with:
+2026-12-13T21:08:06.4627392Z   name: activation
+2026-12-13T21:08:06.4627570Z   path: /home/runner/work/_temp/gh-aw-detection-activation
+2026-12-13T21:08:06.4627791Z   merge-multiple: false
+2026-12-13T21:08:06.4627943Z   repository: Ikeh-Akinyemi/ci-doctor-lab
+2026-12-13T21:08:06.4628141Z   run-id: 49163766982
+2026-12-13T21:08:06.4628305Z   skip-decompress: false
+2026-12-13T21:08:06.4628443Z   digest-mismatch: error
+2026-12-13T21:08:06.4628571Z env:
+2026-12-13T21:08:06.4628695Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T21:08:06.4628847Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T21:08:06.4628996Z   GH_AW_OTEL_METRICS: true
+2026-12-13T21:08:06.4629141Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T21:08:06.4629597Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49163766982,github.run_id=49163766982,gh-aw.engine.id=claude
+2026-12-13T21:08:06.4630032Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T21:08:06.4630179Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T21:08:06.4630325Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T21:08:06.4630487Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T21:08:06.4630796Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T21:08:06.4630948Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T21:08:06.4631116Z   GH_AW_NODE: /opt/runner-cache/externals/node24/bin/node
+2026-12-13T21:08:06.4631441Z   GITHUB_AW_OTEL_TRACE_ID: cec7bcd7698ae2acd5aceb116f23a0ab
+2026-12-13T21:08:06.4631660Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: c60323309da62dec
+2026-12-13T21:08:06.4631843Z   GITHUB_AW_OTEL_JOB_START_MS: 1797196086396
+2026-12-13T21:08:06.4632013Z ##[endgroup]
+2026-12-13T21:08:06.5860976Z Downloading single artifact
+2026-12-13T21:08:06.7865441Z Preparing to download the following artifacts:
+2026-12-13T21:08:06.7866100Z - activation (ID: 16696164014, Size: 79097, Expected Digest: sha256:392f83208744e13ee2c36ec3391693ba6ff83f401fa86687829816555871f086)
+2026-12-13T21:08:07.1094982Z Redirecting to blob download url: https://productionresultssa32.blob.core.windows.net/actions-results/e72b8431-9f05-8ed3-8dc2-a5634aa10d6a/workflow-job-run-39bb0987-b43f-5eb0-9788-00ebee40b8a6/artifacts/b15526c9c0e75acea3d1f8055de216c85f0330baf8604e13d8c6ce90fb90d6d7.zip
+2026-12-13T21:08:07.1095817Z Starting download of artifact to: /home/runner/work/_temp/gh-aw-detection-activation
+2026-12-13T21:08:07.2720572Z (node:4489) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+2026-12-13T21:08:07.2721146Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-13T21:08:07.3302834Z SHA256 digest of downloaded artifact is 392f83208744e13ee2c36ec3391693ba6ff83f401fa86687829816555871f086
+2026-12-13T21:08:07.3303288Z Artifact download completed successfully.
+2026-12-13T21:08:07.3303523Z Total of 1 artifact(s) downloaded
+2026-12-13T21:08:07.3319005Z Download artifact has finished successfully
+2026-12-13T21:08:07.3440946Z ##[group]Run actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+2026-12-13T21:08:07.3441207Z with:
+2026-12-13T21:08:07.3441370Z   pattern: {agent,agent-output-fallback}
+2026-12-13T21:08:07.3441547Z   merge-multiple: true
+2026-12-13T21:08:07.3441685Z   path: /tmp/gh-aw/
+2026-12-13T21:08:07.3441829Z   repository: Ikeh-Akinyemi/ci-doctor-lab
+2026-12-13T21:08:07.3441996Z   run-id: 49163766982
+2026-12-13T21:08:07.3442131Z   skip-decompress: false
+2026-12-13T21:08:07.3442272Z   digest-mismatch: error
+2026-12-13T21:08:07.3442408Z env:
+2026-12-13T21:08:07.3442532Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T21:08:07.3442685Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T21:08:07.3442842Z   GH_AW_OTEL_METRICS: true
+2026-12-13T21:08:07.3442989Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T21:08:07.3443488Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49163766982,github.run_id=49163766982,gh-aw.engine.id=claude
+2026-12-13T21:08:07.3443916Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T21:08:07.3444067Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T21:08:07.3444218Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T21:08:07.3444714Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T21:08:07.3444893Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T21:08:07.3445048Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T21:08:07.3445214Z   GH_AW_NODE: /opt/runner-cache/externals/node24/bin/node
+2026-12-13T21:08:07.3445458Z   GITHUB_AW_OTEL_TRACE_ID: cec7bcd7698ae2acd5aceb116f23a0ab
+2026-12-13T21:08:07.3445672Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: c60323309da62dec
+2026-12-13T21:08:07.3445855Z   GITHUB_AW_OTEL_JOB_START_MS: 1797196086396
+2026-12-13T21:08:07.3446018Z ##[endgroup]
+2026-12-13T21:08:07.6256898Z Found 5 artifact(s)
+2026-12-13T21:08:07.6257602Z Filtering artifacts by pattern '{agent,agent-output-fallback}'
+2026-12-13T21:08:07.6282754Z Preparing to download the following artifacts:
+2026-12-13T21:08:07.6283295Z - agent-output-fallback (ID: 16697575927, Size: 4574, Expected Digest: sha256:c44ae80ef706d254ea709560ed6a26d84b62c32da6d8305bc89bea1779b18214)
+2026-12-13T21:08:07.6284067Z - agent (ID: 16696807619, Size: 170572, Expected Digest: sha256:e0a5aa4f1e053df0878fc5e17d9ab1cb591bae5e5cb4f9b97ac4dceb817c0b8f)
+2026-12-13T21:08:07.9691602Z Redirecting to blob download url: https://productionresultssa32.blob.core.windows.net/actions-results/e72b8431-9f05-8ed3-8dc2-a5634aa10d6a/workflow-job-run-0d3c5f9b-c924-5805-8a7e-04228a17a17b/artifacts/daa0da78a4f899948f184de1c2267d4cff63de5d280692a88333f56508605a86.zip
+2026-12-13T21:08:07.9692717Z Starting download of artifact to: /tmp/gh-aw
+2026-12-13T21:08:07.9767543Z Redirecting to blob download url: https://productionresultssa32.blob.core.windows.net/actions-results/e72b8431-9f05-8ed3-8dc2-a5634aa10d6a/workflow-job-run-0d3c5f9b-c924-5805-8a7e-04228a17a17b/artifacts/d4f0bc5a29de06b510f9aa428f1eedba926012b591fef7a518e776a7c9bd1824.zip
+2026-12-13T21:08:07.9768674Z Starting download of artifact to: /tmp/gh-aw
+2026-12-13T21:08:08.1167033Z (node:4501) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+2026-12-13T21:08:08.1167762Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-13T21:08:08.1219413Z SHA256 digest of downloaded artifact is c44ae80ef706d254ea709560ed6a26d84b62c32da6d8305bc89bea1779b18214
+2026-12-13T21:08:08.1219933Z Artifact download completed successfully.
+2026-12-13T21:08:08.2198724Z SHA256 digest of downloaded artifact is e0a5aa4f1e053df0878fc5e17d9ab1cb591bae5e5cb4f9b97ac4dceb817c0b8f
+2026-12-13T21:08:08.2199163Z Artifact download completed successfully.
+2026-12-13T21:08:08.2199356Z Total of 2 artifact(s) downloaded
+2026-12-13T21:08:08.2202112Z Download artifact has finished successfully
+2026-12-13T21:08:08.2330294Z ##[group]Run mkdir -p /tmp/gh-aw/
+2026-12-13T21:08:08.2330557Z [36;1mmkdir -p /tmp/gh-aw/[0m
+2026-12-13T21:08:08.2330748Z [36;1mfind "/tmp/gh-aw/" -type f -print[0m
+2026-12-13T21:08:08.2330978Z [36;1mif [ -f "/tmp/gh-aw/agent_output.json" ]; then[0m
+2026-12-13T21:08:08.2331269Z [36;1m  echo "GH_AW_AGENT_OUTPUT=/tmp/gh-aw/agent_output.json" >> "$GITHUB_OUTPUT"[0m
+2026-12-13T21:08:08.2331525Z [36;1mfi[0m
+2026-12-13T21:08:08.2361478Z shell: /usr/bin/bash -e {0}
+2026-12-13T21:08:08.2361640Z env:
+2026-12-13T21:08:08.2361770Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T21:08:08.2361934Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T21:08:08.2362091Z   GH_AW_OTEL_METRICS: true
+2026-12-13T21:08:08.2362249Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T21:08:08.2362709Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49163766982,github.run_id=49163766982,gh-aw.engine.id=claude
+2026-12-13T21:08:08.2363186Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T21:08:08.2363346Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T21:08:08.2363503Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T21:08:08.2363680Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T21:08:08.2363865Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T21:08:08.2364032Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T21:08:08.2364213Z   GH_AW_NODE: /opt/runner-cache/externals/node24/bin/node
+2026-12-13T21:08:08.2364726Z   GITHUB_AW_OTEL_TRACE_ID: cec7bcd7698ae2acd5aceb116f23a0ab
+2026-12-13T21:08:08.2364945Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: c60323309da62dec
+2026-12-13T21:08:08.2365138Z   GITHUB_AW_OTEL_JOB_START_MS: 1797196086396
+2026-12-13T21:08:08.2365310Z ##[endgroup]
+2026-12-13T21:08:08.2456416Z /tmp/gh-aw/agent-session.jsonl
+2026-12-13T21:08:08.2456711Z /tmp/gh-aw/agent_execution_exit_code.txt
+2026-12-13T21:08:08.2456999Z /tmp/gh-aw/aw-prompts/system.txt
+2026-12-13T21:08:08.2457258Z /tmp/gh-aw/aw-prompts/prompt.txt
+2026-12-13T21:08:08.2457534Z /tmp/gh-aw/aw-prompts/user.txt
+2026-12-13T21:08:08.2457712Z /tmp/gh-aw/claude-debug.log
+2026-12-13T21:08:08.2457872Z /tmp/gh-aw/github_rate_limits.jsonl
+2026-12-13T21:08:08.2458040Z /tmp/gh-aw/awf-config.json
+2026-12-13T21:08:08.2458199Z /tmp/gh-aw/mcp-logs/runtime-container.json
+2026-12-13T21:08:08.2458395Z /tmp/gh-aw/mcp-logs/observed-url-domains.json
+2026-12-13T21:08:08.2458761Z /tmp/gh-aw/mcp-logs/github.log
+2026-12-13T21:08:08.2458929Z /tmp/gh-aw/mcp-logs/safeoutputs.log
+2026-12-13T21:08:08.2459102Z /tmp/gh-aw/mcp-logs/rpc-messages.jsonl
+2026-12-13T21:08:08.2459278Z /tmp/gh-aw/mcp-logs/configuration.jsonl
+2026-12-13T21:08:08.2459451Z /tmp/gh-aw/mcp-logs/gateway.md
+2026-12-13T21:08:08.2459608Z /tmp/gh-aw/mcp-logs/mcp-gateway.log
+2026-12-13T21:08:08.2459772Z /tmp/gh-aw/mcp-logs/tools.json
+2026-12-13T21:08:08.2460029Z /tmp/gh-aw/skill_inventory.json
+2026-12-13T21:08:08.2460399Z /tmp/gh-aw/pre-agent-audit.txt
+2026-12-13T21:08:08.2460645Z /tmp/gh-aw/safeoutputs.jsonl
+2026-12-13T21:08:08.2460880Z /tmp/gh-aw/agent_output.json
+2026-12-13T21:08:08.2461083Z /tmp/gh-aw/otel.jsonl
+2026-12-13T21:08:08.2461231Z /tmp/gh-aw/agent_execution.json
+2026-12-13T21:08:08.2461393Z /tmp/gh-aw/otel-metrics.jsonl
+2026-12-13T21:08:08.2461556Z /tmp/gh-aw/agent/harness_retry.json
+2026-12-13T21:08:08.2461727Z /tmp/gh-aw/agent/model-resolution.json
+2026-12-13T21:08:08.2461900Z /tmp/gh-aw/agent-errors.jsonl
+2026-12-13T21:08:08.2462055Z /tmp/gh-aw/agent-stdio.log
+2026-12-13T21:08:08.2462260Z /tmp/gh-aw/agent_usage.json
+2026-12-13T21:08:08.2462530Z /tmp/gh-aw/sandbox/firewall/awf-reflect.json
+2026-12-13T21:08:08.2462854Z /tmp/gh-aw/sandbox/firewall/audit/sensitive-paths.json
+2026-12-13T21:08:08.2463195Z /tmp/gh-aw/sandbox/firewall/audit/policy-manifest.json
+2026-12-13T21:08:08.2463460Z /tmp/gh-aw/sandbox/firewall/audit/image-manifest.json
+2026-12-13T21:08:08.2463682Z /tmp/gh-aw/sandbox/firewall/audit/squid.conf
+2026-12-13T21:08:08.2463906Z /tmp/gh-aw/sandbox/firewall/audit/docker-compose.redacted.yml
+2026-12-13T21:08:08.2464288Z /tmp/gh-aw/sandbox/firewall/audit/awf-resolved-config.json
+2026-12-13T21:08:08.2464639Z /tmp/gh-aw/sandbox/firewall/logs/cache.log
+2026-12-13T21:08:08.2464870Z /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/harness-observation.json
+2026-12-13T21:08:08.2465136Z /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/models.json
+2026-12-13T21:08:08.2465404Z /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/agent-runtime/started-at-ms
+2026-12-13T21:08:08.2465664Z /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/otel.jsonl
+2026-12-13T21:08:08.2465919Z /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-tracker-audit.jsonl
+2026-12-13T21:08:08.2466194Z /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+2026-12-13T21:08:08.2466424Z /tmp/gh-aw/sandbox/firewall/logs/audit.jsonl
+2026-12-13T21:08:08.2466622Z /tmp/gh-aw/sandbox/firewall/logs/access.log
+2026-12-13T21:08:08.2490787Z ##[group]Run rm -f /tmp/gh-aw/agent_usage.json
+2026-12-13T21:08:08.2491006Z [36;1mrm -f /tmp/gh-aw/agent_usage.json[0m
+2026-12-13T21:08:08.2514550Z shell: /usr/bin/bash -e {0}
+2026-12-13T21:08:08.2514701Z env:
+2026-12-13T21:08:08.2514832Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T21:08:08.2514995Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T21:08:08.2515152Z   GH_AW_OTEL_METRICS: true
+2026-12-13T21:08:08.2515310Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T21:08:08.2515765Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49163766982,github.run_id=49163766982,gh-aw.engine.id=claude
+2026-12-13T21:08:08.2516204Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T21:08:08.2516364Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T21:08:08.2516516Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T21:08:08.2516691Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T21:08:08.2516875Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T21:08:08.2517047Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T21:08:08.2517219Z   GH_AW_NODE: /opt/runner-cache/externals/node24/bin/node
+2026-12-13T21:08:08.2517451Z   GITHUB_AW_OTEL_TRACE_ID: cec7bcd7698ae2acd5aceb116f23a0ab
+2026-12-13T21:08:08.2517667Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: c60323309da62dec
+2026-12-13T21:08:08.2517855Z   GITHUB_AW_OTEL_JOB_START_MS: 1797196086396
+2026-12-13T21:08:08.2518022Z ##[endgroup]
+2026-12-13T21:08:08.2585353Z ##[group]Run bash "${RUNNER_TEMP}/gh-aw/actions/restore_detection_activation_metadata.sh" "${RUNNER_TEMP}/gh-aw-detection-activation" "/tmp/gh-aw"
+2026-12-13T21:08:08.2586007Z [36;1mbash "${RUNNER_TEMP}/gh-aw/actions/restore_detection_activation_metadata.sh" "${RUNNER_TEMP}/gh-aw-detection-activation" "/tmp/gh-aw"[0m
+2026-12-13T21:08:08.2609235Z shell: /usr/bin/bash -e {0}
+2026-12-13T21:08:08.2609394Z env:
+2026-12-13T21:08:08.2609526Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T21:08:08.2609688Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T21:08:08.2609845Z   GH_AW_OTEL_METRICS: true
+2026-12-13T21:08:08.2609999Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T21:08:08.2610443Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49163766982,github.run_id=49163766982,gh-aw.engine.id=claude
+2026-12-13T21:08:08.2610879Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T21:08:08.2611037Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T21:08:08.2611210Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T21:08:08.2611387Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T21:08:08.2611579Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T21:08:08.2611729Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T21:08:08.2611905Z   GH_AW_NODE: /opt/runner-cache/externals/node24/bin/node
+2026-12-13T21:08:08.2612133Z   GITHUB_AW_OTEL_TRACE_ID: cec7bcd7698ae2acd5aceb116f23a0ab
+2026-12-13T21:08:08.2612355Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: c60323309da62dec
+2026-12-13T21:08:08.2612549Z   GITHUB_AW_OTEL_JOB_START_MS: 1797196086396
+2026-12-13T21:08:08.2612718Z ##[endgroup]
+2026-12-13T21:08:08.2757771Z ##[group]Run rm -rf /tmp/gh-aw/threat-detection /tmp/gh-aw/threat-detection-inputs
+2026-12-13T21:08:08.2758107Z [36;1mrm -rf /tmp/gh-aw/threat-detection /tmp/gh-aw/threat-detection-inputs[0m
+2026-12-13T21:08:08.2782845Z shell: /usr/bin/bash -e {0}
+2026-12-13T21:08:08.2783001Z env:
+2026-12-13T21:08:08.2783130Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T21:08:08.2783292Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T21:08:08.2783448Z   GH_AW_OTEL_METRICS: true
+2026-12-13T21:08:08.2783615Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T21:08:08.2784301Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49163766982,github.run_id=49163766982,gh-aw.engine.id=claude
+2026-12-13T21:08:08.2784881Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T21:08:08.2785040Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T21:08:08.2785192Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T21:08:08.2785396Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T21:08:08.2785577Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T21:08:08.2785734Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T21:08:08.2785915Z   GH_AW_NODE: /opt/runner-cache/externals/node24/bin/node
+2026-12-13T21:08:08.2786143Z   GITHUB_AW_OTEL_TRACE_ID: cec7bcd7698ae2acd5aceb116f23a0ab
+2026-12-13T21:08:08.2786363Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: c60323309da62dec
+2026-12-13T21:08:08.2786551Z   GITHUB_AW_OTEL_JOB_START_MS: 1797196086396
+2026-12-13T21:08:08.2786723Z ##[endgroup]
+2026-12-13T21:08:08.2851450Z ##[group]Run mkdir -p "/tmp/gh-aw/threat-detection"
+2026-12-13T21:08:08.2851689Z [36;1mmkdir -p "/tmp/gh-aw/threat-detection"[0m
+2026-12-13T21:08:08.2851935Z [36;1mevidence_tmp="/tmp/gh-aw/threat-detection/execution.json.tmp"[0m
+2026-12-13T21:08:08.2852354Z [36;1mprintf '{"version":1,"component":"detection","run_id":%s,"run_attempt":%s,"state":"not_started"}\n' "$GITHUB_RUN_ID" "$GITHUB_RUN_ATTEMPT" > "$evidence_tmp"[0m
+2026-12-13T21:08:08.2852769Z [36;1mmv "$evidence_tmp" "/tmp/gh-aw/threat-detection/execution.json"[0m
+2026-12-13T21:08:08.2876065Z shell: /usr/bin/bash -e {0}
+2026-12-13T21:08:08.2876221Z env:
+2026-12-13T21:08:08.2876350Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T21:08:08.2876515Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T21:08:08.2876670Z   GH_AW_OTEL_METRICS: true
+2026-12-13T21:08:08.2876830Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T21:08:08.2877293Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49163766982,github.run_id=49163766982,gh-aw.engine.id=claude
+2026-12-13T21:08:08.2877842Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T21:08:08.2878002Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T21:08:08.2878156Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T21:08:08.2878327Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T21:08:08.2878509Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T21:08:08.2878657Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T21:08:08.2878838Z   GH_AW_NODE: /opt/runner-cache/externals/node24/bin/node
+2026-12-13T21:08:08.2879068Z   GITHUB_AW_OTEL_TRACE_ID: cec7bcd7698ae2acd5aceb116f23a0ab
+2026-12-13T21:08:08.2879279Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: c60323309da62dec
+2026-12-13T21:08:08.2879467Z   GITHUB_AW_OTEL_JOB_START_MS: 1797196086396
+2026-12-13T21:08:08.2879633Z ##[endgroup]
+2026-12-13T21:08:08.2972049Z ##[group]Run rm -rf /tmp/gh-aw/sandbox/agent/logs/copilot-session-state
+2026-12-13T21:08:08.2972331Z [36;1mrm -rf /tmp/gh-aw/sandbox/agent/logs/copilot-session-state[0m
+2026-12-13T21:08:08.2996076Z shell: /usr/bin/bash -e {0}
+2026-12-13T21:08:08.2996227Z env:
+2026-12-13T21:08:08.2996358Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T21:08:08.2996520Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T21:08:08.2996672Z   GH_AW_OTEL_METRICS: true
+2026-12-13T21:08:08.2996835Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T21:08:08.2997279Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49163766982,github.run_id=49163766982,gh-aw.engine.id=claude
+2026-12-13T21:08:08.2997722Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T21:08:08.2997880Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T21:08:08.2998028Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T21:08:08.2998205Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T21:08:08.2998410Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T21:08:08.2998560Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T21:08:08.2998738Z   GH_AW_NODE: /opt/runner-cache/externals/node24/bin/node
+2026-12-13T21:08:08.2998974Z   GITHUB_AW_OTEL_TRACE_ID: cec7bcd7698ae2acd5aceb116f23a0ab
+2026-12-13T21:08:08.2999188Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: c60323309da62dec
+2026-12-13T21:08:08.2999379Z   GITHUB_AW_OTEL_JOB_START_MS: 1797196086396
+2026-12-13T21:08:08.2999541Z ##[endgroup]
+2026-12-13T21:08:08.3064127Z ##[group]Run rm -rf /tmp/gh-aw/sandbox/firewall/logs
+2026-12-13T21:08:08.3064539Z [36;1mrm -rf /tmp/gh-aw/sandbox/firewall/logs[0m
+2026-12-13T21:08:08.3064747Z [36;1mrm -rf /tmp/gh-aw/sandbox/firewall/audit[0m
+2026-12-13T21:08:08.3064958Z [36;1mrm -rf /tmp/gh-aw/sandbox/firewall-audit-logs[0m
+2026-12-13T21:08:08.3088248Z shell: /usr/bin/bash -e {0}
+2026-12-13T21:08:08.3088402Z env:
+2026-12-13T21:08:08.3088531Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T21:08:08.3088691Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T21:08:08.3088849Z   GH_AW_OTEL_METRICS: true
+2026-12-13T21:08:08.3089057Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T21:08:08.3089507Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49163766982,github.run_id=49163766982,gh-aw.engine.id=claude
+2026-12-13T21:08:08.3089958Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T21:08:08.3090114Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T21:08:08.3090283Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T21:08:08.3090460Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T21:08:08.3090643Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T21:08:08.3090796Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T21:08:08.3090974Z   GH_AW_NODE: /opt/runner-cache/externals/node24/bin/node
+2026-12-13T21:08:08.3091203Z   GITHUB_AW_OTEL_TRACE_ID: cec7bcd7698ae2acd5aceb116f23a0ab
+2026-12-13T21:08:08.3091422Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: c60323309da62dec
+2026-12-13T21:08:08.3091614Z   GITHUB_AW_OTEL_JOB_START_MS: 1797196086396
+2026-12-13T21:08:08.3091778Z ##[endgroup]
+2026-12-13T21:08:08.3659818Z ##[group]Run bash "${RUNNER_TEMP}/gh-aw/actions/download_docker_images.sh" ghcr.io/github/gh-aw-firewall/agent:0.29.23@sha256:eadd6294db82f613ec5be5a5c281c7ca9860aed389b4ce9cd61a7e635d156709 ghcr.io/github/gh-aw-firewall/api-proxy:0.29.23@sha256:d108c634a496c11cc62f579b0e05ef47295e91ae97cfeec9ae6b9798dfdc0347 ghcr.io/github/gh-aw-firewall/squid:0.29.23@sha256:b19f240211cbdeee913165252b91078a5dd1118c25292365ef5dea343adcc6f2
+2026-12-13T21:08:08.3661595Z [36;1mbash "${RUNNER_TEMP}/gh-aw/actions/download_docker_images.sh" ghcr.io/github/gh-aw-firewall/agent:0.29.23@sha256:eadd6294db82f613ec5be5a5c281c7ca9860aed389b4ce9cd61a7e635d156709 ghcr.io/github/gh-aw-firewall/api-proxy:0.29.23@sha256:d108c634a496c11cc62f579b0e05ef47295e91ae97cfeec9ae6b9798dfdc0347 ghcr.io/github/gh-aw-firewall/squid:0.29.23@sha256:b19f240211cbdeee913165252b91078a5dd1118c25292365ef5dea343adcc6f2[0m
+2026-12-13T21:08:08.3690014Z shell: /usr/bin/bash -e {0}
+2026-12-13T21:08:08.3690172Z env:
+2026-12-13T21:08:08.3690342Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T21:08:08.3690508Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T21:08:08.3690674Z   GH_AW_OTEL_METRICS: true
+2026-12-13T21:08:08.3690839Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T21:08:08.3691295Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49163766982,github.run_id=49163766982,gh-aw.engine.id=claude
+2026-12-13T21:08:08.3691743Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T21:08:08.3691901Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T21:08:08.3692056Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T21:08:08.3692227Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T21:08:08.3692420Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T21:08:08.3692574Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T21:08:08.3692753Z   GH_AW_NODE: /opt/runner-cache/externals/node24/bin/node
+2026-12-13T21:08:08.3692992Z   GITHUB_AW_OTEL_TRACE_ID: cec7bcd7698ae2acd5aceb116f23a0ab
+2026-12-13T21:08:08.3693217Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: c60323309da62dec
+2026-12-13T21:08:08.3693410Z   GITHUB_AW_OTEL_JOB_START_MS: 1797196086396
+2026-12-13T21:08:08.3693588Z ##[endgroup]
+2026-12-13T21:08:08.3750511Z Starting download of 3 image(s) with max 4 concurrent downloads...
+2026-12-13T21:08:08.3820557Z Attempt 1 of 3: Pulling ghcr.io/github/gh-aw-firewall/agent:0.29.23@sha256:eadd6294db82f613ec5be5a5c281c7ca9860aed389b4ce9cd61a7e635d156709...
+2026-12-13T21:08:08.3821908Z Attempt 1 of 3: Pulling ghcr.io/github/gh-aw-firewall/api-proxy:0.29.23@sha256:d108c634a496c11cc62f579b0e05ef47295e91ae97cfeec9ae6b9798dfdc0347...
+2026-12-13T21:08:08.3827662Z Attempt 1 of 3: Pulling ghcr.io/github/gh-aw-firewall/squid:0.29.23@sha256:b19f240211cbdeee913165252b91078a5dd1118c25292365ef5dea343adcc6f2...
+2026-12-13T21:08:12.0526769Z ghcr.io/github/gh-aw-firewall/squid:0.29.23@sha256:b19f240211cbdeee913165252b91078a5dd1118c25292365ef5dea343adcc6f2
+2026-12-13T21:08:12.0565220Z Successfully pulled ghcr.io/github/gh-aw-firewall/squid:0.29.23@sha256:b19f240211cbdeee913165252b91078a5dd1118c25292365ef5dea343adcc6f2
+2026-12-13T21:08:12.0566941Z Tagging digest-pinned image as ghcr.io/github/gh-aw-firewall/squid:0.29.23
+2026-12-13T21:08:12.0900951Z Aliasing ghcr.io/github/gh-aw-firewall/squid:0.29.23 as ghcr.io/github/gh-aw-firewall/squid:latest
+2026-12-13T21:08:12.8299134Z ghcr.io/github/gh-aw-firewall/api-proxy:0.29.23@sha256:d108c634a496c11cc62f579b0e05ef47295e91ae97cfeec9ae6b9798dfdc0347
+2026-12-13T21:08:12.8335263Z Successfully pulled ghcr.io/github/gh-aw-firewall/api-proxy:0.29.23@sha256:d108c634a496c11cc62f579b0e05ef47295e91ae97cfeec9ae6b9798dfdc0347
+2026-12-13T21:08:12.8345625Z Tagging digest-pinned image as ghcr.io/github/gh-aw-firewall/api-proxy:0.29.23
+2026-12-13T21:08:12.8716224Z Aliasing ghcr.io/github/gh-aw-firewall/api-proxy:0.29.23 as ghcr.io/github/gh-aw-firewall/api-proxy:latest
+2026-12-13T21:08:16.2881242Z ghcr.io/github/gh-aw-firewall/agent:0.29.23@sha256:eadd6294db82f613ec5be5a5c281c7ca9860aed389b4ce9cd61a7e635d156709
+2026-12-13T21:08:16.2912179Z Successfully pulled ghcr.io/github/gh-aw-firewall/agent:0.29.23@sha256:eadd6294db82f613ec5be5a5c281c7ca9860aed389b4ce9cd61a7e635d156709
+2026-12-13T21:08:16.2914498Z Tagging digest-pinned image as ghcr.io/github/gh-aw-firewall/agent:0.29.23
+2026-12-13T21:08:16.3243844Z Aliasing ghcr.io/github/gh-aw-firewall/agent:0.29.23 as ghcr.io/github/gh-aw-firewall/agent:latest
+2026-12-13T21:08:16.3573251Z All images downloaded successfully
+2026-12-13T21:08:16.3638595Z ##[group]Run if [[ -n "$OUTPUT_TYPES" || "$HAS_PATCH" == "true" ]]; then
+2026-12-13T21:08:16.3638992Z [36;1mif [[ -n "$OUTPUT_TYPES" || "$HAS_PATCH" == "true" ]]; then[0m
+2026-12-13T21:08:16.3639366Z [36;1m  echo "run_detection=true" >> "$GITHUB_OUTPUT"[0m
+2026-12-13T21:08:16.3639842Z [36;1m  echo "Detection will run: output_types=$OUTPUT_TYPES, has_patch=$HAS_PATCH"[0m
+2026-12-13T21:08:16.3640241Z [36;1melse[0m
+2026-12-13T21:08:16.3640504Z [36;1m  echo "run_detection=false" >> "$GITHUB_OUTPUT"[0m
+2026-12-13T21:08:16.3640920Z [36;1m  echo "Detection skipped: no agent outputs or patches to analyze"[0m
+2026-12-13T21:08:16.3641302Z [36;1mfi[0m
+2026-12-13T21:08:16.3687956Z shell: /usr/bin/bash -e {0}
+2026-12-13T21:08:16.3688154Z env:
+2026-12-13T21:08:16.3688299Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T21:08:16.3688469Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T21:08:16.3688628Z   GH_AW_OTEL_METRICS: true
+2026-12-13T21:08:16.3688816Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T21:08:16.3689278Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49163766982,github.run_id=49163766982,gh-aw.engine.id=claude
+2026-12-13T21:08:16.3689729Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T21:08:16.3689883Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T21:08:16.3690035Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T21:08:16.3690208Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T21:08:16.3690395Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T21:08:16.3690551Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T21:08:16.3690730Z   GH_AW_NODE: /opt/runner-cache/externals/node24/bin/node
+2026-12-13T21:08:16.3690965Z   GITHUB_AW_OTEL_TRACE_ID: cec7bcd7698ae2acd5aceb116f23a0ab
+2026-12-13T21:08:16.3691185Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: c60323309da62dec
+2026-12-13T21:08:16.3691373Z   GITHUB_AW_OTEL_JOB_START_MS: 1797196086396
+2026-12-13T21:08:16.3691549Z   OUTPUT_TYPES: create_issue
+2026-12-13T21:08:16.3691700Z   HAS_PATCH: false
+2026-12-13T21:08:16.3691843Z ##[endgroup]
+2026-12-13T21:08:16.3738412Z Detection will run: output_types=create_issue, has_patch=false
+2026-12-13T21:08:16.3764743Z ##[group]Run rm -f "${RUNNER_TEMP}/gh-aw/mcp-config/mcp-servers.json"
+2026-12-13T21:08:16.3765048Z [36;1mrm -f "${RUNNER_TEMP}/gh-aw/mcp-config/mcp-servers.json"[0m
+2026-12-13T21:08:16.3765282Z [36;1mrm -f "$HOME/.copilot/mcp-config.json"[0m
+2026-12-13T21:08:16.3765501Z [36;1mrm -f "$GITHUB_WORKSPACE/.gemini/settings.json"[0m
+2026-12-13T21:08:16.3791039Z shell: /usr/bin/bash -e {0}
+2026-12-13T21:08:16.3791199Z env:
+2026-12-13T21:08:16.3791342Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T21:08:16.3791506Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T21:08:16.3791678Z   GH_AW_OTEL_METRICS: true
+2026-12-13T21:08:16.3791838Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T21:08:16.3792298Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49163766982,github.run_id=49163766982,gh-aw.engine.id=claude
+2026-12-13T21:08:16.3792744Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T21:08:16.3792926Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T21:08:16.3793076Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T21:08:16.3793251Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T21:08:16.3793435Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T21:08:16.3793586Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T21:08:16.3793766Z   GH_AW_NODE: /opt/runner-cache/externals/node24/bin/node
+2026-12-13T21:08:16.3793994Z   GITHUB_AW_OTEL_TRACE_ID: cec7bcd7698ae2acd5aceb116f23a0ab
+2026-12-13T21:08:16.3794214Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: c60323309da62dec
+2026-12-13T21:08:16.3794566Z   GITHUB_AW_OTEL_JOB_START_MS: 1797196086396
+2026-12-13T21:08:16.3794883Z ##[endgroup]
+2026-12-13T21:08:16.3890761Z ##[group]Run bash "${RUNNER_TEMP}/gh-aw/actions/prepare_detection_inputs.sh" "${RUNNER_TEMP}/gh-aw-detection-activation" "/tmp/gh-aw"
+2026-12-13T21:08:16.3891290Z [36;1mbash "${RUNNER_TEMP}/gh-aw/actions/prepare_detection_inputs.sh" "${RUNNER_TEMP}/gh-aw-detection-activation" "/tmp/gh-aw"[0m
+2026-12-13T21:08:16.3916775Z shell: /usr/bin/bash -e {0}
+2026-12-13T21:08:16.3916938Z env:
+2026-12-13T21:08:16.3917075Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T21:08:16.3917319Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T21:08:16.3917500Z   GH_AW_OTEL_METRICS: true
+2026-12-13T21:08:16.3917660Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T21:08:16.3918115Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49163766982,github.run_id=49163766982,gh-aw.engine.id=claude
+2026-12-13T21:08:16.3918557Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T21:08:16.3918721Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T21:08:16.3918916Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T21:08:16.3919089Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T21:08:16.3919282Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T21:08:16.3919448Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T21:08:16.3919653Z   GH_AW_NODE: /opt/runner-cache/externals/node24/bin/node
+2026-12-13T21:08:16.3919914Z   GITHUB_AW_OTEL_TRACE_ID: cec7bcd7698ae2acd5aceb116f23a0ab
+2026-12-13T21:08:16.3920140Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: c60323309da62dec
+2026-12-13T21:08:16.3920337Z   GITHUB_AW_OTEL_JOB_START_MS: 1797196086396
+2026-12-13T21:08:16.3920523Z   ACTIVATION_DOWNLOAD_OUTCOME: success
+2026-12-13T21:08:16.3920689Z ##[endgroup]
+2026-12-13T21:08:16.4438515Z Prepared threat detection files:
+2026-12-13T21:08:16.4465197Z total 24
+2026-12-13T21:08:16.4465436Z drwxr-xr-x 3 runner runner 4096 Dec 13 21:08 .
+2026-12-13T21:08:16.4465753Z drwxr-xr-x 8 runner runner 4096 Dec 13 21:08 ..
+2026-12-13T21:08:16.4466068Z -rw-r--r-- 1 runner runner 2223 Dec 13 21:08 agent_output.json
+2026-12-13T21:08:16.4466378Z drwxr-xr-x 2 runner runner 4096 Dec 13 21:08 aw-prompts
+2026-12-13T21:08:16.4466621Z -rw-r--r-- 1 runner runner 2120 Dec 13 21:08 aw_info.json
+2026-12-13T21:08:16.4466855Z -rw-r--r-- 1 runner runner   97 Dec 13 21:08 execution.json
+2026-12-13T21:08:16.4509873Z ##[group]Run bash "${RUNNER_TEMP}/gh-aw/actions/install_awf_binary.sh" v0.29.23 --rootless
+2026-12-13T21:08:16.4510248Z [36;1mbash "${RUNNER_TEMP}/gh-aw/actions/install_awf_binary.sh" v0.29.23 --rootless[0m
+2026-12-13T21:08:16.4536564Z shell: /usr/bin/bash -e {0}
+2026-12-13T21:08:16.4536723Z env:
+2026-12-13T21:08:16.4536856Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T21:08:16.4537026Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T21:08:16.4537183Z   GH_AW_OTEL_METRICS: true
+2026-12-13T21:08:16.4537344Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T21:08:16.4537796Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49163766982,github.run_id=49163766982,gh-aw.engine.id=claude
+2026-12-13T21:08:16.4538256Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T21:08:16.4538415Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T21:08:16.4538566Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T21:08:16.4538770Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T21:08:16.4538957Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T21:08:16.4539112Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T21:08:16.4539290Z   GH_AW_NODE: /opt/runner-cache/externals/node24/bin/node
+2026-12-13T21:08:16.4539518Z   GITHUB_AW_OTEL_TRACE_ID: cec7bcd7698ae2acd5aceb116f23a0ab
+2026-12-13T21:08:16.4539739Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: c60323309da62dec
+2026-12-13T21:08:16.4539925Z   GITHUB_AW_OTEL_JOB_START_MS: 1797196086396
+2026-12-13T21:08:16.4540096Z ##[endgroup]
+2026-12-13T21:08:16.4701048Z Installing awf with checksum verification (version: v0.29.23, os: Linux, arch: x86_64)
+2026-12-13T21:08:16.4960661Z Downloading checksums from 'https://github.com/github/gh-aw-firewall/releases/download/v0.29.23/checksums.txt'...
+2026-12-13T21:08:16.7447578Z Node.js >= 20 detected (v24.22.3), using lightweight bundle...
+2026-12-13T21:08:16.7448192Z Downloading bundle from 'https://github.com/github/gh-aw-firewall/releases/download/v0.29.23/awf-bundle.js'...
+2026-12-13T21:08:17.0477043Z Verifying SHA256 checksum for awf-bundle.js...
+2026-12-13T21:08:17.0596728Z ✓ Checksum verification passed for awf-bundle.js
+2026-12-13T21:08:17.0714542Z ✓ Installed awf bundle to /home/runner/.local/lib/awf/awf-bundle.js
+2026-12-13T21:08:17.4731004Z 0.29.23
+2026-12-13T21:08:17.4814500Z ✓ AWF installation complete
+2026-12-13T21:08:17.4916576Z ##[group]Run actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+2026-12-13T21:08:17.4916819Z with:
+2026-12-13T21:08:17.4916958Z   node-version: 24
+2026-12-13T21:08:17.4917107Z   package-manager-cache: false
+2026-12-13T21:08:17.4917270Z   check-latest: false
+2026-12-13T21:08:17.4917410Z   allow-alpha: false
+2026-12-13T21:08:17.4918940Z   token: ***
+2026-12-13T21:08:17.4919093Z env:
+2026-12-13T21:08:17.4919223Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T21:08:17.4919390Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T21:08:17.4919544Z   GH_AW_OTEL_METRICS: true
+2026-12-13T21:08:17.4919702Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T21:08:17.4920155Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49163766982,github.run_id=49163766982,gh-aw.engine.id=claude
+2026-12-13T21:08:17.4920597Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T21:08:17.4920756Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T21:08:17.4920931Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T21:08:17.4921102Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T21:08:17.4921288Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T21:08:17.4921440Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T21:08:17.4921620Z   GH_AW_NODE: /opt/runner-cache/externals/node24/bin/node
+2026-12-13T21:08:17.4921856Z   GITHUB_AW_OTEL_TRACE_ID: cec7bcd7698ae2acd5aceb116f23a0ab
+2026-12-13T21:08:17.4922076Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: c60323309da62dec
+2026-12-13T21:08:17.4922265Z   GITHUB_AW_OTEL_JOB_START_MS: 1797196086396
+2026-12-13T21:08:17.4922470Z   GH_AW_RUNTIME_TMP_DIR: /tmp/gh-aw-runtime-PG91IB
+2026-12-13T21:08:17.4922664Z   GH_AW_RUNTIME_TMP_ID: 66305:8557978:1001
+2026-12-13T21:08:17.4922849Z   TMPDIR: /tmp/gh-aw-runtime-PG91IB
+2026-12-13T21:08:17.4923011Z ##[endgroup]
+2026-12-13T21:08:17.5828184Z Found in cache @ /opt/hostedtoolcache/node/24.22.3/x64
+2026-12-13T21:08:17.6471642Z ##[group]Environment details
+2026-12-13T21:08:17.9679235Z node: v24.22.3
+2026-12-13T21:08:17.9679558Z npm: 11.19.1
+2026-12-13T21:08:17.9679741Z yarn: 1.22.22
+2026-12-13T21:08:17.9680390Z ##[endgroup]
+2026-12-13T21:08:17.9810119Z ##[group]Run npm install -g @anthropic-ai/claude-code@2.1.332
+2026-12-13T21:08:17.9810422Z [36;1mnpm install -g @anthropic-ai/claude-code@2.1.332[0m
+2026-12-13T21:08:17.9843618Z shell: /usr/bin/bash -e {0}
+2026-12-13T21:08:17.9843780Z env:
+2026-12-13T21:08:17.9843918Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T21:08:17.9844097Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T21:08:17.9844257Z   GH_AW_OTEL_METRICS: true
+2026-12-13T21:08:17.9844572Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T21:08:17.9845038Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49163766982,github.run_id=49163766982,gh-aw.engine.id=claude
+2026-12-13T21:08:17.9845494Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T21:08:17.9845653Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T21:08:17.9845815Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T21:08:17.9845990Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T21:08:17.9846205Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T21:08:17.9846363Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T21:08:17.9846550Z   GH_AW_NODE: /opt/runner-cache/externals/node24/bin/node
+2026-12-13T21:08:17.9846791Z   GITHUB_AW_OTEL_TRACE_ID: cec7bcd7698ae2acd5aceb116f23a0ab
+2026-12-13T21:08:17.9847015Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: c60323309da62dec
+2026-12-13T21:08:17.9847347Z   GITHUB_AW_OTEL_JOB_START_MS: 1797196086396
+2026-12-13T21:08:17.9847542Z   GH_AW_RUNTIME_TMP_DIR: /tmp/gh-aw-runtime-PG91IB
+2026-12-13T21:08:17.9847737Z   GH_AW_RUNTIME_TMP_ID: 66305:8557978:1001
+2026-12-13T21:08:17.9847918Z   TMPDIR: /tmp/gh-aw-runtime-PG91IB
+2026-12-13T21:08:17.9848088Z   NPM_CONFIG_MIN_RELEASE_AGE: 3
+2026-12-13T21:08:17.9848243Z ##[endgroup]
+2026-12-13T21:08:21.2735696Z 
+2026-12-13T21:08:21.2740716Z added 2 packages in 3s
+2026-12-13T21:08:21.2741443Z npm warn install-scripts 1 package has install scripts not yet covered by allowScripts:
+2026-12-13T21:08:21.2742205Z npm warn install-scripts   @anthropic-ai/claude-code@2.1.332 (postinstall: node install.cjs)
+2026-12-13T21:08:21.2742675Z npm warn install-scripts
+2026-12-13T21:08:21.2743733Z npm warn install-scripts Run `npm install -g --allow-scripts=@anthropic-ai/claude-code` to allow these scripts once, or `npm config set allow-scripts=@anthropic-ai/claude-code --location=user` to allow them for all global installs.
+2026-12-13T21:08:21.3460788Z ##[group]Run mkdir -p "/tmp/gh-aw/threat-detection"
+2026-12-13T21:08:21.3461189Z [36;1mmkdir -p "/tmp/gh-aw/threat-detection"[0m
+2026-12-13T21:08:21.3461442Z [36;1mevidence_tmp="/tmp/gh-aw/threat-detection/execution.json.tmp"[0m
+2026-12-13T21:08:21.3461872Z [36;1mprintf '{"version":1,"component":"detection","run_id":%s,"run_attempt":%s,"state":"started"}\n' "$GITHUB_RUN_ID" "$GITHUB_RUN_ATTEMPT" > "$evidence_tmp"[0m
+2026-12-13T21:08:21.3462294Z [36;1mmv "$evidence_tmp" "/tmp/gh-aw/threat-detection/execution.json"[0m
+2026-12-13T21:08:21.3462564Z [36;1mexport GH_AW_AWF_EXECUTION_COMPONENT="detection"[0m
+2026-12-13T21:08:21.3462864Z [36;1mexport GH_AW_AWF_EXECUTION_EVIDENCE_FILE="/tmp/gh-aw/threat-detection/execution.json"[0m
+2026-12-13T21:08:21.3463138Z [36;1mset -o pipefail[0m
+2026-12-13T21:08:21.3463341Z [36;1mprintf '%s' "$(date +%s%3N)" > /tmp/gh-aw/agent_cli_start_ms.txt[0m
+2026-12-13T21:08:21.3463557Z [36;1m[0m
+2026-12-13T21:08:21.3463890Z [36;1m"${GH_AW_NODE:-node}" "${RUNNER_TEMP}/gh-aw/actions/stage_threat_detection_runtime.cjs" claude --stream-transcript || exit 1[0m
+2026-12-13T21:08:21.3464273Z [36;1m(umask 177 && touch /tmp/gh-aw/threat-detection/detection.log)[0m
+2026-12-13T21:08:21.3464733Z [36;1mGH_AW_MAX_AI_CREDITS="${GH_AW_MAX_AI_CREDITS:-400}"[0m
+2026-12-13T21:08:21.3464970Z [36;1mif [[ ! "$GH_AW_MAX_AI_CREDITS" =~ ^(-1|[0-9]+)$ ]]; then[0m
+2026-12-13T21:08:21.3465175Z [36;1m  GH_AW_MAX_AI_CREDITS="400"[0m
+2026-12-13T21:08:21.3465339Z [36;1mfi[0m
+2026-12-13T21:08:21.3465465Z [36;1m[0m
+2026-12-13T21:08:21.3465695Z [36;1mif [[ "${GH_AW_ADMISSION_RESULT:-}" == "admitted" && -n "${GH_AW_ADMISSION_MAX_AI_CREDITS:-}" ]]; then[0m
+2026-12-13T21:08:21.3466097Z [36;1m  if [[ ! "$GH_AW_ADMISSION_MAX_AI_CREDITS" =~ ^[1-9][0-9]{0,9}$ ]] || (( GH_AW_ADMISSION_MAX_AI_CREDITS > 2147483647 )); then[0m
+2026-12-13T21:08:21.3466451Z [36;1m    echo "ERR_ADMISSION: Invalid runtime admission allowance." >&2[0m
+2026-12-13T21:08:21.3466681Z [36;1m    exit 1[0m
+2026-12-13T21:08:21.3466822Z [36;1m  fi[0m
+2026-12-13T21:08:21.3466994Z [36;1m  GH_AW_MAX_AI_CREDITS="$GH_AW_ADMISSION_MAX_AI_CREDITS"[0m
+2026-12-13T21:08:21.3467243Z [36;1m  echo "Admission allowance applied (value withheld)."[0m
+2026-12-13T21:08:21.3467439Z [36;1melse[0m
+2026-12-13T21:08:21.3467681Z [36;1m  echo "No component admission allowance; retaining existing budget policy (value withheld)."[0m
+2026-12-13T21:08:21.3467948Z [36;1mfi[0m
+2026-12-13T21:08:21.3468125Z [36;1munset GH_AW_ADMISSION_RESULT GH_AW_ADMISSION_MAX_AI_CREDITS[0m
+2026-12-13T21:08:21.3477366Z [36;1mprintf '%s\n' "{\"\$schema\":\"https://github.com/github/gh-aw-firewall/releases/download/v0.29.23/awf-config.schema.json\",\"apiProxy\":{\"enabled\":true,\"enableTokenSteering\":true,\"maxRuns\":500,\"maxAiCredits\":${GH_AW_MAX_AI_CREDITS},\"maxCacheMisses\":5,\"models\":{\"agent\":[\"sonnet-6x\",\"gpt-6\",\"gpt-5.4\",\"gpt-5.5\",\"gpt-5.6\",\"gpt-5.3\",\"gemini-pro\",\"any\"],\"antigravity\":[\"copilot/antigravity*\",\"google/antigravity*\",\"gemini/antigravity*\"],\"any\":[\"copilot/*\",\"anthropic/*\",\"openai/*\",\"google/*\",\"gemini/*\"],\"auto\":[\"copilot/auto\",\"large\"],\"claude\":[\"agent\"],\"codex\":[\"agent\"],\"coding\":[\"copilot/gpt-5*codex*\",\"openai/gpt-5*codex*\",\"gpt-5-codex\",\"kimi\"],\"computer-use\":[\"copilot/*computer-use*\",\"google/*computer-use*\",\"gemini/*computer-use*\",\"openai/*computer-use*\"],\"copilot\":[\"agent\"],\"deep-research\":[\"copilot/deep-research*\",\"copilot/o3-deep-research*\",\"copilot/o4-mini-deep-research*\",\"google/deep-research*\",\"gemini/deep-research*\",\"openai/o3-deep-research*\",\"openai/o4-mini-deep-research*\"],\"detection\":[\"small\",\"copilot/gpt-*-luna\",\"openai/gpt-*-luna\",\"small-agent\",\"agent\"],\"evals\":[\"copilot/gpt-6-luna-decisions\"],\"fable\":[\"copilot/*fable*\",\"anthropic/*fable*\"],\"gemini\":[\"agent\"],\"gemini-3-flash\":[\"copilot/gemini-3*flash*\",\"google/gemini-3*flash*\",\"gemini/gemini-3*flash*\"],\"gemini-3-pro\":[\"copilot/gemini-3*pro*\",\"google/gemini-3*pro*\",\"google/nano-banana*\",\"gemini/gemini-3*pro*\"],\"gemini-3.1-flash\":[\"copilot/gemini-3.1*flash*\",\"google/gemini-3.1*flash*\",\"gemini/gemini-3.1*flash*\"],\"gemini-3.1-pro\":[\"copilot/gemini-3.1*pro*\",\"google/gemini-3.1*pro*\",\"gemini/gemini-3.1*pro*\"],\"gemini-3.5-flash\":[\"copilot/gemini-3.5*flash*\",\"google/gemini-3.5*flash*\",\"gemini/gemini-3.5*flash*\"],\"gemini-3.6-flash\":[\"copilot/gemini-3.6*flash*\",\"google/gemini-3.6*flash*\",\"gemini/gemini-3.6*flash*\"],\"gemini-3.7-flash\":[\"copilot/gemini-3.7*flash*\",\"google/gemini-3.7*flash*\",\"gemini/gemini-3.7*flash*\"],\"gemini-3.8-flash\":[\"copilot/gemini-3.8*flash*\",\"google/gemini-3.8*flash*\",\"gemini/gemini-3.8*flash*\"],\"gemini-flash\":[\"copilot/gemini-*flash*\",\"google/gemini-*flash*\",\"gemini/gemini-*flash*\"],\"gemini-flash-lite\":[\"copilot/gemini-*flash*lite*\",\"google/gemini-*flash*lite*\",\"gemini/gemini-*flash*lite*\"],\"gemini-omni\":[\"copilot/gemini-omni*\",\"google/gemini-omni*\",\"gemini/gemini-omni*\"],\"gemini-pro\":[\"copilot/gemini-*pro*\",\"google/gemini-*pro*\",\"gemini/gemini-*pro*\"],\"gemma\":[\"copilot/gemma*\",\"google/gemma*\",\"gemini/gemma*\"],\"gpt-5\":[\"copilot/gpt-5*\",\"openai/gpt-5*\"],\"gpt-5-codex\":[\"copilot/gpt-5*codex*\",\"openai/gpt-5*codex*\"],\"gpt-5-mini\":[\"copilot/gpt-5*mini*\",\"openai/gpt-5*mini*\"],\"gpt-5-nano\":[\"copilot/gpt-5*nano*\",\"openai/gpt-5*nano*\"],\"gpt-5-pro\":[\"copilot/gpt-5*pro*\",\"openai/gpt-5*pro*\"],\"gpt-5.1\":[\"copilot/gpt-5.1*\",\"openai/gpt-5.1*\"],\"gpt-5.2\":[\"copilot/gpt-5.2*\",\"openai/gpt-5.2*\"],\"gpt-5.3\":[\"copilot/gpt-5.3*\",\"openai/gpt-5.3*\"],\"gpt-5.4\":[\"copilot/gpt-5.4*\",\"openai/gpt-5.4*\"],\"gpt-5.5\":[\"copilot/gpt-5.5*\",\"openai/gpt-5.5*\"],\"gpt-5.6\":[\"copilot/gpt-5.6*\",\"openai/gpt-5.6*\"],\"gpt-6\":[\"copilot/gpt-6*\",\"openai/gpt-6*\"],\"grok\":[\"copilot/*grok*\",\"openai/*grok*\"],\"haiku\":[\"copilot/*haiku*\",\"anthropic/*haiku*\"],\"image-generation\":[\"copilot/gpt-image*\",\"openai/gpt-image*\",\"openai/chatgpt-image*\",\"copilot/gemini-*image*\",\"google/gemini-*image*\",\"gemini/gemini-*image*\",\"google/imagen*\"],\"kimi\":[\"copilot/kimi*\",\"openai/kimi*\"],\"kiwi\":[\"copilot/kiwi*\",\"openai/kiwi*\"],\"large\":[\"sonnet\",\"gpt-6\",\"gpt-5-pro\",\"gpt-5\",\"gemini-pro\"],\"lyria\":[\"google/lyria*\",\"gemini/lyria*\",\"copilot/lyria*\"],\"mai-code\":[\"copilot/MAI-Code*\",\"copilot/mai-code*\",\"openai/MAI-Code*\"],\"mini\":[\"haiku\",\"gpt-5-mini\",\"gpt-5-nano\",\"gemini-flash-lite\"],\"nano-banana\":[\"copilot/nano-banana*\",\"google/nano-banana*\",\"gemini/nano-banana*\"],\"opus\":[\"copilot/*opus*\",\"anthropic/*opus*\"],\"opusplan\":[\"opus?effort=high\"],\"raptor-mini\":[\"copilot/raptor*\",\"openai/raptor*\"],\"reasoning\":[\"copilot/o1*\",\"copilot/o3*\",\"copilot/o4*\",\"openai/o1*\",\"openai/o3*\",\"openai/o4*\"],\"robotics\":[\"copilot/*robotics*\",\"google/*robotics*\",\"gemini/*robotics*\"],\"small\":[\"mini\"],\"small-agent\":[\"haiku\",\"gpt-5-mini\",\"gemini-flash\"],\"sonnet\":[\"copilot/*sonnet*\",\"anthropic/*sonnet*\"],\"sonnet-6x\":[\"copilot/*sonnet-4.5*\",\"copilot/*sonnet-4.6*\",\"copilot/*sonnet-5*\",\"copilot/*sonnet-4-5-*\",\"anthropic/*sonnet-4-5-*\",\"copilot/*sonnet-4-6*\",\"anthropic/*sonnet-4-6*\",\"anthropic/*sonnet-5*\"],\"summarization\":[\"haiku\",\"gpt-5-mini\",\"gemini-flash-lite\",\"mini\"],\"veo\":[\"google/veo*\",\"gemini/veo*\"],\"vision\":[\"copilot/gemini-*image*\",\"google/gemini-*image*\",\"gemini/gemini-*image*\",\"copilot/gemini-*flash*\",\"google/gemini-*flash*\",\"gemini/gemini-*flash*\"]}},\"container\":{\"imageTag\":\"0.29.23,squid=sha256:b19f240211cbdeee913165252b91078a5dd1118c25292365ef5dea343adcc6f2,agent=sha256:eadd6294db82f613ec5be5a5c281c7ca9860aed389b4ce9cd61a7e635d156709,api-proxy=sha256:d108c634a496c11cc62f579b0e05ef47295e91ae97cfeec9ae6b9798dfdc0347,cli-proxy=sha256:6f2f20fd32a507c687756664bdfc6a4e3fb49d75e6b3c6422c9e6542c35f9d06\",\"agentTimeout\":10},\"logging\":{\"proxyLogsDir\":\"/tmp/gh-aw/sandbox/firewall/logs\",\"auditDir\":\"/tmp/gh-aw/sandbox/firewall/audit\"}}" > "${RUNNER_TEMP}/gh-aw/awf-config.json"[0m
+2026-12-13T21:08:21.3486618Z [36;1mcp "${RUNNER_TEMP}/gh-aw/awf-config.json" /tmp/gh-aw/awf-config.json[0m
+2026-12-13T21:08:21.3486902Z [36;1mexport GH_AW_MODELS_JSON_PATH="/tmp/gh-aw/models.json"[0m
+2026-12-13T21:08:21.3487118Z [36;1mGH_AW_DOCKER_HOST=""[0m
+2026-12-13T21:08:21.3487302Z [36;1mif [[ "${DOCKER_HOST:-}" =~ ^tcp:// ]]; then[0m
+2026-12-13T21:08:21.3487509Z [36;1m  GH_AW_DOCKER_HOST="${DOCKER_HOST}"[0m
+2026-12-13T21:08:21.3487685Z [36;1mfi[0m
+2026-12-13T21:08:21.3487838Z [36;1mif [[ "${DOCKER_HOST:-}" =~ ^tcp:// ]]; then[0m
+2026-12-13T21:08:21.3488752Z [36;1m  _GH_AW_CHROOT_JSON=$(jq -c --arg src "${RUNNER_TEMP}/gh-aw" --arg user "$(id -un)" --argjson uid "$(id -u)" --argjson gid "$(id -g)" --arg home "${RUNNER_TEMP}/gh-aw/home" '.chroot={"binariesSourcePath":$src,"identity":{"user":$user,"uid":$uid,"gid":$gid,"home":$home}}' "${RUNNER_TEMP}/gh-aw/awf-config.json") || { echo "chroot config patch failed" >&2; exit 1; }[0m
+2026-12-13T21:08:21.3489512Z [36;1m  printf '%s\n' "$_GH_AW_CHROOT_JSON" > "${RUNNER_TEMP}/gh-aw/awf-config.json"[0m
+2026-12-13T21:08:21.3489749Z [36;1mfi[0m
+2026-12-13T21:08:21.3489885Z [36;1mGH_AW_TOOL_CACHE_MOUNT=""[0m
+2026-12-13T21:08:21.3490117Z [36;1mGH_AW_TOOL_CACHE="${RUNNER_TOOL_CACHE:?RUNNER_TOOL_CACHE must be set}"[0m
+2026-12-13T21:08:21.3490365Z [36;1mif [ -d "$GH_AW_TOOL_CACHE" ]; then[0m
+2026-12-13T21:08:21.3490564Z [36;1m  if [[ "$GH_AW_TOOL_CACHE" != /opt/* ]]; then[0m
+2026-12-13T21:08:21.3490809Z [36;1m    GH_AW_TOOL_CACHE_MOUNT="$GH_AW_TOOL_CACHE:$GH_AW_TOOL_CACHE:ro"[0m
+2026-12-13T21:08:21.3491028Z [36;1m  fi[0m
+2026-12-13T21:08:21.3491154Z [36;1mfi[0m
+2026-12-13T21:08:21.3491316Z [36;1m# shellcheck disable=SC1003,SC2016,SC2086[0m
+2026-12-13T21:08:21.3491694Z [36;1mbash "${RUNNER_TEMP}/gh-aw/actions/run_awf_with_startup_retries.sh" --stream-only claude /tmp/gh-aw/threat-detection/detection.log \[0m
+2026-12-13T21:08:21.3494135Z [36;1m  awf --config "${RUNNER_TEMP}/gh-aw/awf-config.json" --container-workdir "${GITHUB_WORKSPACE}" --mount "${RUNNER_TEMP}/gh-aw:${RUNNER_TEMP}/gh-aw:ro" --mount "${RUNNER_TEMP}/gh-aw:/host${RUNNER_TEMP}/gh-aw:ro" ${GH_AW_TOOL_CACHE_MOUNT:+--mount "$GH_AW_TOOL_CACHE_MOUNT"} ${GH_AW_DOCKER_HOST:+--docker-host "$GH_AW_DOCKER_HOST"} --env-all --exclude-env ACTIONS_ID_TOKEN_REQUEST_TOKEN --exclude-env ACTIONS_ID_TOKEN_REQUEST_URL --exclude-env ANTHROPIC_API_KEY --exclude-env GH_AW_OTLP_ALL_HEADERS --exclude-env GH_AW_OTLP_ENDPOINTS --exclude-env GH_AW_RUNTIME_TMP_DIR --exclude-env GH_AW_RUNTIME_TMP_ID --exclude-env OTEL_EXPORTER_OTLP_ENDPOINT --exclude-env OTEL_EXPORTER_OTLP_HEADERS --exclude-env OTEL_EXPORTER_OTLP_LOGS_ENDPOINT --exclude-env OTEL_EXPORTER_OTLP_LOGS_HEADERS --exclude-env OTEL_EXPORTER_OTLP_METRICS_ENDPOINT --exclude-env OTEL_EXPORTER_OTLP_METRICS_HEADERS --exclude-env OTEL_EXPORTER_OTLP_TRACES_ENDPOINT --exclude-env OTEL_EXPORTER_OTLP_TRACES_HEADERS --exclude-env TMPDIR --mount /tmp/gh-aw:/tmp/gh-aw:rw --mount /tmp/gh-aw/threat-detection-inputs:/tmp/gh-aw/threat-detection-inputs:ro --mount /tmp/gh-aw/threat-detection:/tmp/gh-aw/threat-detection:rw --log-level info --skip-pull \[0m
+2026-12-13T21:08:21.3497814Z [36;1m  -- /bin/bash -c 'set +o histexpand; : "${RUNNER_TOOL_CACHE:?RUNNER_TOOL_CACHE must be set}"; GH_AW_TOOL_CACHE="$RUNNER_TOOL_CACHE"; GH_AW_TOOL_BINS="$(find "$GH_AW_TOOL_CACHE" -maxdepth 5 -type d -name bin 2>/dev/null | tr "\n" ":")"; GH_AW_TOOL_BINS="${GH_AW_TOOL_BINS%:}"; export PATH="$PATH${GH_AW_TOOL_BINS:+:}$GH_AW_TOOL_BINS"; [ -n "$GOROOT" ] && export PATH="$GOROOT/bin:$PATH" || true; [ -n "$ERLANG_HOME" ] && export PATH="$ERLANG_HOME/bin:$PATH" || true && "${RUNNER_TEMP}/gh-aw/threat-detection-runtime/node" "${RUNNER_TEMP}/gh-aw/actions/detect_threats.cjs" --launch-config "${RUNNER_TEMP}/gh-aw/threat-detection-runtime/launch.json" --output /tmp/gh-aw/threat-detection/detection_result.json /tmp/gh-aw/threat-detection-inputs'[0m
+2026-12-13T21:08:21.3526467Z shell: /usr/bin/bash -e {0}
+2026-12-13T21:08:21.3526633Z env:
+2026-12-13T21:08:21.3526776Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T21:08:21.3526943Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T21:08:21.3527109Z   GH_AW_OTEL_METRICS: true
+2026-12-13T21:08:21.3527274Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T21:08:21.3527729Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49163766982,github.run_id=49163766982,gh-aw.engine.id=claude
+2026-12-13T21:08:21.3528181Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T21:08:21.3528343Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T21:08:21.3528502Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T21:08:21.3528682Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T21:08:21.3528866Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T21:08:21.3529026Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T21:08:21.3529208Z   GH_AW_NODE: /opt/runner-cache/externals/node24/bin/node
+2026-12-13T21:08:21.3529471Z   GITHUB_AW_OTEL_TRACE_ID: cec7bcd7698ae2acd5aceb116f23a0ab
+2026-12-13T21:08:21.3529701Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: c60323309da62dec
+2026-12-13T21:08:21.3529896Z   GITHUB_AW_OTEL_JOB_START_MS: 1797196086396
+2026-12-13T21:08:21.3530096Z   GH_AW_RUNTIME_TMP_DIR: /tmp/gh-aw-runtime-PG91IB
+2026-12-13T21:08:21.3530303Z   GH_AW_RUNTIME_TMP_ID: 66305:8557978:1001
+2026-12-13T21:08:21.3530488Z   TMPDIR: /tmp/gh-aw-runtime-PG91IB
+2026-12-13T21:08:21.3530978Z   ANTHROPIC_API_KEY: ***
+2026-12-13T21:08:21.3531141Z   ANTHROPIC_MODEL: claude-sonnet-5-5
+2026-12-13T21:08:21.3531316Z   AWF_REFLECT_ENABLED: 1
+2026-12-13T21:08:21.3531474Z   BASH_DEFAULT_TIMEOUT_MS: 60000
+2026-12-13T21:08:21.3531638Z   BASH_MAX_TIMEOUT_MS: 60000
+2026-12-13T21:08:21.3531800Z   CLAUDE_CODE_DISABLE_FAST_MODE: 1
+2026-12-13T21:08:21.3531966Z   DISABLE_BUG_COMMAND: 1
+2026-12-13T21:08:21.3532119Z   DISABLE_ERROR_REPORTING: 1
+2026-12-13T21:08:21.3532272Z   DISABLE_TELEMETRY: 1
+2026-12-13T21:08:21.3532421Z   GH_AW_HARNESS_MAX_RETRIES: 0
+2026-12-13T21:08:21.3532590Z   GH_AW_LLM_PROVIDER: anthropic
+2026-12-13T21:08:21.3532752Z   GH_AW_MAX_AI_CREDITS: 400
+2026-12-13T21:08:21.3532903Z   GH_AW_MAX_TURNS: 
+2026-12-13T21:08:21.3533039Z   GH_AW_PHASE: detection
+2026-12-13T21:08:21.3533209Z   GH_AW_PROMPT: /tmp/gh-aw/aw-prompts/prompt.txt
+2026-12-13T21:08:21.3533393Z   GH_AW_VERSION: v1.4.8
+2026-12-13T21:08:21.3533537Z   GITHUB_AW: true
+2026-12-13T21:08:21.3533707Z   GITHUB_STEP_SUMMARY: /tmp/gh-aw/agent-step-summary.md
+2026-12-13T21:08:21.3533953Z   GITHUB_WORKSPACE: /home/runner/work/ci-doctor-lab/ci-doctor-lab
+2026-12-13T21:08:21.3534218Z   GIT_AUTHOR_EMAIL: github-actions[bot]@users.noreply.github.com
+2026-12-13T21:08:21.3534514Z   GIT_AUTHOR_NAME: github-actions[bot]
+2026-12-13T21:08:21.3534735Z   GIT_COMMITTER_EMAIL: github-actions[bot]@users.noreply.github.com
+2026-12-13T21:08:21.3534960Z   GIT_COMMITTER_NAME: github-actions[bot]
+2026-12-13T21:08:21.3535128Z   MCP_TIMEOUT: 120000
+2026-12-13T21:08:21.3535274Z   MCP_TOOL_TIMEOUT: 60000
+2026-12-13T21:08:21.3535540Z   RUNNER_TEMP: /home/runner/work/_temp
+2026-12-13T21:08:21.3535775Z   TRACEPARENT: 00-cec7bcd7698ae2acd5aceb116f23a0ab-c60323309da62dec-01
+2026-12-13T21:08:21.3536009Z   WORKFLOW_NAME: CI Failure Doctor
+2026-12-13T21:08:21.3536463Z   WORKFLOW_DESCRIPTION: Investigates failed GitHub Actions runs, identifies root causes from job logs
+and repository context, and reports actionable remediation while consolidating
+duplicate failures.
+2026-12-13T21:08:21.3536921Z   HAS_PATCH: false
+2026-12-13T21:08:21.3537066Z   GH_AW_DETECTION_CONTINUE_ON_ERROR: true
+2026-12-13T21:08:21.3537238Z ##[endgroup]
+2026-12-13T21:08:23.3878149Z No component admission allowance; retaining existing budget policy (value withheld).
+2026-12-13T21:08:23.4630170Z ::stop-commands::***
+2026-12-13T21:08:23.7710257Z [INFO] Auto-detected DNS servers from /run/systemd/resolve/resolv.conf: 168.63.129.16
+2026-12-13T21:08:23.7730057Z [WARN] --mount provides filesystem visibility, not engine file scope. Grant the sandbox-visible input directory to the engine subprocess (e.g. Copilot --add-dir). Use --input-dir for a sandbox readability preflight. Detectors must fail closed on empty or unreadable inputs; AWF does not verify engine input access or verdicts.
+2026-12-13T21:08:23.7741894Z [INFO] Agent timeout set to 10 minutes
+2026-12-13T21:08:23.7743641Z [WARN] ⚠️  Using --env-all: All host environment variables will be passed to container
+2026-12-13T21:08:23.7744228Z [WARN]    This may expose sensitive credentials if logs or configs are shared
+2026-12-13T21:08:23.7748042Z [INFO] API proxy enabled: OpenAI=false, Anthropic=true, Copilot=false, Gemini=false, Vertex=false
+2026-12-13T21:08:31.5364063Z [INFO] Allowed domains: 
+2026-12-13T21:08:31.5976853Z [INFO] Network-isolation mode: enforcing egress via Docker network topology (no host iptables, no sudo).
+2026-12-13T21:08:31.5977409Z [INFO] Generating configuration files...
+2026-12-13T21:08:31.7991649Z [WARN] Protecting host executable path /home/runner/.config/composer/vendor/bin makes bind /home/runner/.config:/host/home/runner/.config read-only; sibling tool data may no longer be writable.
+2026-12-13T21:08:31.8030552Z [INFO] API proxy sidecar enabled - API keys will be held securely in sidecar container
+2026-12-13T21:08:31.8031308Z [INFO] API proxy will route through Squid to respect domain whitelisting
+2026-12-13T21:08:32.0677373Z [INFO] Starting containers...
+2026-12-13T21:08:32.2989114Z  Network awf-exdpsb_awf-ext Creating 
+2026-12-13T21:08:32.3235376Z  Network awf-exdpsb_awf-ext Created 
+2026-12-13T21:08:32.3244074Z  Network awf-net Creating 
+2026-12-13T21:08:32.3412768Z  Network awf-net Created 
+2026-12-13T21:08:32.3424566Z  Container awf-squid Creating 
+2026-12-13T21:08:32.3680122Z  Container awf-squid Created 
+2026-12-13T21:08:32.3682535Z  Container awf-api-proxy Creating 
+2026-12-13T21:08:32.4047835Z  Container awf-api-proxy Created 
+2026-12-13T21:08:32.4048175Z  Container awf-agent Creating 
+2026-12-13T21:08:32.4490965Z  Container awf-agent Created 
+2026-12-13T21:08:32.4689853Z  Container awf-squid Starting 
+2026-12-13T21:08:32.6310791Z  Container awf-squid Started 
+2026-12-13T21:08:32.6313088Z  Container awf-squid Waiting 
+2026-12-13T21:08:38.1328162Z  Container awf-squid Healthy 
+2026-12-13T21:08:38.1330275Z  Container awf-api-proxy Starting 
+2026-12-13T21:08:38.2432383Z  Container awf-api-proxy Started 
+2026-12-13T21:08:38.2432689Z  Container awf-squid Waiting 
+2026-12-13T21:08:38.2433159Z  Container awf-api-proxy Waiting 
+2026-12-13T21:08:38.7455391Z  Container awf-squid Healthy 
+2026-12-13T21:08:43.7452088Z  Container awf-api-proxy Healthy 
+2026-12-13T21:08:43.7454993Z  Container awf-agent Starting 
+2026-12-13T21:08:43.8750870Z  Container awf-agent Started 
+2026-12-13T21:08:43.9798217Z [SUCCESS] Containers started successfully
+2026-12-13T21:08:43.9813151Z [INFO] Executing agent command...
+2026-12-13T21:08:43.9847437Z [INFO] Agent timeout: 10 minutes
+2026-12-13T21:08:44.6498405Z [entrypoint] Agentic Workflow Firewall - Agent Container
+2026-12-13T21:08:44.6499728Z [entrypoint] ==================================
+2026-12-13T21:08:44.7055769Z [entrypoint] Configuring DNS...
+2026-12-13T21:08:44.7566472Z [entrypoint] DNS configured with Docker embedded DNS (127.0.0.11) only
+2026-12-13T21:08:44.7567080Z [entrypoint] iptables-init skipped (proxy-based egress): skipping init container wait
+2026-12-13T21:08:44.7580931Z [health-check] API Proxy Pre-flight Check
+2026-12-13T21:08:44.7583875Z [health-check] ==========================================
+2026-12-13T21:08:44.7584482Z [health-check] Checking Anthropic API proxy configuration...
+2026-12-13T21:08:44.7585347Z [health-check] ✓ Anthropic credentials NOT in agent environment (correct)
+2026-12-13T21:08:44.7585955Z [health-check] ✓ ANTHROPIC_AUTH_TOKEN is placeholder value (correct)
+2026-12-13T21:08:44.7586572Z [health-check] Testing connectivity to Anthropic API proxy at http://172.30.0.30:10001...
+2026-12-13T21:08:44.8033837Z [health-check] ✓ Anthropic API proxy is reachable at http://172.30.0.30:10001
+2026-12-13T21:08:44.8039406Z [health-check] ==========================================
+2026-12-13T21:08:44.8040616Z [health-check] ✓ All API proxy health checks passed
+2026-12-13T21:08:44.8041240Z [health-check] ✓ Credential isolation verified
+2026-12-13T21:08:44.8041883Z [health-check] ✓ Connectivity established
+2026-12-13T21:08:44.8042446Z [health-check] ==========================================
+2026-12-13T21:08:44.8043120Z [entrypoint] Claude Code API key helper configured: /usr/local/bin/get-claude-key.sh
+2026-12-13T21:08:44.8043908Z [entrypoint] Creating /host/home/runner/.claude.json with apiKeyHelper...
+2026-12-13T21:08:44.8247541Z [entrypoint] ✓ Created /host/home/runner/.claude.json with apiKeyHelper: /usr/local/bin/get-claude-key.sh
+2026-12-13T21:08:44.8445307Z [entrypoint] Creating /host/home/runner/.claude/settings.json with apiKeyHelper...
+2026-12-13T21:08:44.8520195Z [entrypoint] ✓ Created /host/home/runner/.claude/settings.json with apiKeyHelper: /usr/local/bin/get-claude-key.sh
+2026-12-13T21:08:44.8521789Z [entrypoint] Pre-seeding JVM build tool proxy configuration (squid-proxy:3128)...
+2026-12-13T21:08:44.8644128Z [entrypoint] ✓ Created Maven proxy config (/host/home/runner/.m2/settings.xml)
+2026-12-13T21:08:44.8760265Z [entrypoint] ✓ Created Gradle proxy config (/host/home/runner/.gradle/gradle.properties)
+2026-12-13T21:08:44.8885554Z [entrypoint] ✓ Set JAVA_TOOL_OPTIONS with proxy and nonProxyHosts flags
+2026-12-13T21:08:44.8886044Z [entrypoint] Proxy configuration:
+2026-12-13T21:08:44.8908102Z [entrypoint]   HTTP_PROXY=http://172.30.0.10:3128
+2026-12-13T21:08:44.8930486Z [entrypoint]   HTTPS_PROXY=http://172.30.0.10:3128
+2026-12-13T21:08:44.8931259Z [entrypoint] Network information:
+2026-12-13T21:08:44.9138209Z [entrypoint]   IP address: 172.30.0.20 
+2026-12-13T21:08:44.9151346Z [entrypoint]   Hostname: 5310fdc6989c
+2026-12-13T21:08:45.0411912Z [entrypoint] ==================================
+2026-12-13T21:08:45.0412321Z [entrypoint] Chroot mode enabled - dropping CAP_SYS_CHROOT and CAP_SYS_ADMIN
+2026-12-13T21:08:45.0468232Z [entrypoint] Switching to awfuser (UID: 1001, GID: 1001)
+2026-12-13T21:08:45.0469154Z [entrypoint] Executing command: /bin/bash (args: 2)
+2026-12-13T21:08:45.0469569Z 
+2026-12-13T21:08:45.0469794Z [entrypoint] Chroot mode: running command inside host filesystem (/host)
+2026-12-13T21:08:45.0511973Z [entrypoint] Mounted procfs at /host/proc (nosuid,nodev,noexec,hidepid=2)
+2026-12-13T21:08:45.0740986Z [entrypoint] Bind-mounted container cgroup subtree at /host/sys/fs/cgroup (ro)
+2026-12-13T21:08:45.0926974Z [entrypoint] One-shot token library copied to chroot at /run/awf-lib/one-shot-token.so
+2026-12-13T21:08:45.6955278Z [entrypoint] Chromium/Playwright runtime libraries staged for chroot at /host/run/awf-lib/browser-libs
+2026-12-13T21:08:45.7132454Z [entrypoint] Claude key helper copied to chroot at /run/awf-lib/get-claude-key.sh
+2026-12-13T21:08:45.9183405Z [entrypoint] ✓ Updated apiKeyHelper path in /host/home/runner/.claude.json
+2026-12-13T21:08:45.9587955Z [entrypoint] ✓ Updated apiKeyHelper path in /host/home/runner/.claude/settings.json
+2026-12-13T21:08:45.9590085Z [entrypoint] Chroot working directory: /home/runner/work/ci-doctor-lab/ci-doctor-lab
+2026-12-13T21:08:50.1219242Z [entrypoint] Filtered host CA trust staged at /run/awf-lib/trust/ca-certificates.crt (host store unchanged)
+2026-12-13T21:08:50.1232752Z [entrypoint] DNS configuration created in chroot (/host/etc/resolv.conf)
+2026-12-13T21:08:50.1672575Z [entrypoint] Running as host user: runner (UID: 1001)
+2026-12-13T21:08:50.1701710Z [entrypoint] Using host PATH for chroot
+2026-12-13T21:08:50.1734791Z [entrypoint] Adding JAVA_HOME/bin to PATH: /usr/lib/jvm/temurin-25-jdk-amd64/bin
+2026-12-13T21:08:50.1763173Z [entrypoint] DNS configuration will be removed on exit
+2026-12-13T21:08:50.1797523Z [entrypoint][WARN] Failed to transfer /host/tmp/gh-aw ownership to chroot user
+2026-12-13T21:08:51.0169353Z [engine] [claude-harness] 2026-12-13T21:08:51.009Z starting: command=claude maxRetries=0 initialDelayMs=5000 backoffMultiplier=2 maxDelayMs=60000 nodeVersion=v24.22.1 platform=linux
+2026-12-13T21:08:51.0171763Z [engine] [claude-harness] 2026-12-13T21:08:51.014Z resolved --prompt-file: path=/tmp/threat-harness-jZW7qJ/prompt.txt size=75851B
+2026-12-13T21:08:51.0173522Z [engine] [claude-harness] 2026-12-13T21:08:51.015Z awf-reflect: fetching http://api-proxy:10000/reflect (timeout=60000ms)
+2026-12-13T21:08:51.1234662Z [engine] [claude-harness] 2026-12-13T21:08:51.122Z awf-reflect: saved 99030B to /tmp/gh-aw/agent/awf-reflect.json
+2026-12-13T21:08:51.1259315Z [engine] [claude-harness] 2026-12-13T21:08:51.124Z model resolution: engine=claude role=main configured=claude-sonnet-5-5 resolved=claude-sonnet-5-5 provider=anthropic status=exact
+2026-12-13T21:08:51.1264840Z [engine] [claude-harness] 2026-12-13T21:08:51.125Z awf-reflect: provider=anthropic mapped to endpoint provider=anthropic baseUrl=http://api-proxy:10001
+2026-12-13T21:08:51.1265981Z [engine] [claude-harness] 2026-12-13T21:08:51.125Z configured ANTHROPIC_BASE_URL from /reflect for provider=anthropic: http://api-proxy:10001
+2026-12-13T21:08:51.1275778Z [engine] 
+2026-12-13T21:08:51.1279911Z [engine] [gh-aw-harness-attempt] {"event":"start","attempt_id":"harness:1","attempt":1}
+2026-12-13T21:08:51.1288379Z [engine] [claude-harness] 2026-12-13T21:08:51.128Z attempt 1: spawning: claude --print --verbose --output-format stream-json --add-dir /tmp/gh-aw/threat-detection-inputs --add-dir /tmp/threat-detect-xmQLXb --permission-mode dontAsk --tools Bash,Read,Write --setting-sources  --st
+2026-12-13T21:08:51.1324011Z [engine] [claude-harness] 2026-12-13T21:08:51.131Z attempt 1: process started (pid=1850)
+2026-12-13T21:08:51.2685953Z [entrypoint] Unsetting sensitive tokens from parent shell environment...
+2026-12-13T21:08:51.2687001Z [entrypoint] Unset ANTHROPIC_AUTH_TOKEN from /proc/1/environ
+2026-12-13T21:08:51.3865840Z [engine] {"type":"system","subtype":"init","cwd":"/tmp/threat-detect-xmQLXb","session_id":"c3d29f2f-21aa-487f-ba7c-c572c5eb5594","tools":["Bash","Read","Write"],"mcp_servers":[],"model":"claude-sonnet-5-5","permissionMode":"dontAsk","slash_commands":["deep-research","design","design-sync","dataviz","update-config","verify","debug","code-review","simplify","batch","fewer-permission-prompts","doctor","loop","claude-api","workflow-authoring","run","run-skill-generator","plugin-authoring","agents","auto-mode-setup","autocompact","clear","color","compact","config","output-style","context","effort","fast","focus","heapdump","init","mcp","model","__remote-workflow","workflow-launch-exec","reload-plugins","reload-skills","rename","security-review","usage","insights","recap","goal","design-consent","design-revoke","list-agents","team-onboarding"],"terminal_slash_commands":["doctor","color","focus","reload-plugins"],"apiKeySource":"none","claude_code_version":"2.1.332","output_style":"default","agents":["claude","Explore","general-purpose","Plan","statusline-setup"],"skills":["deep-research","design","design-sync","dataviz","update-config","verify","debug","code-review","simplify","batch","fewer-permission-prompts","doctor","loop","claude-api","workflow-authoring","run","run-skill-generator","plugin-authoring"],"plugins":[{"name":"cc-plugin-agents-md","path":"builtin","source":"cc-plugin-agents-md@builtin"},{"name":"cc-plugin-privacy","path":"builtin","source":"cc-plugin-privacy@builtin"},{"name":"cc-plugin-plugin-authoring","path":"builtin","source":"cc-plugin-plugin-authoring@builtin"}],"capabilities":["interrupt_receipt_v1","interrupt_cancel_queued_v1","interrupt_send_now_v1","interrupt_requeue_taken_v1","msg_lifecycle_v1","request_marker_lists_v1","ask_user_question_unanswered_v1","lifecycle_wakeup_source_v1","sdk_mcp_tools_list_changed","sdk_mcp_manifests","mcp_read_resource_v1","mcp_tool_ui_meta_v1","ui_surface_v1","mcp_call_result_not_for_model_v1","mcp_call_soft_error_result_v1","mcp_call_check_permissions_v1","voice_call_talk_line_v1","withdrawn_files_note_v2","withdrawn_tools_v1","ui_pane_widget_v1","reload_plugins_refuse_if_busy_v1","get_usage_detached_v1","silent_resend_files_v1"],"analytics_disabled":true,"product_feedback_disabled":false,"served_by_anthropic":false,"uuid":"4d8ea933-83fd-4af2-9625-36f633771e5c","sandbox_enabled":false,"memory_paths":{"auto":"/home/runner/.claude/projects/-tmp-threat-detect-xmQLXb/memory/"},"original_cwd":"/tmp/threat-detect-xmQLXb","additional_directories":["/tmp/gh-aw/threat-detection-inputs"],"messaging_socket_path":"/tmp/cc-socks-1001/1850.sock","fast_mode_state":"off","fast_mode_disabled_reason":"disabled_by_env","per_turn_effort_active":true,"ultrathink_available":false,"ultrathink_typed_raises":false,"view_mode":"default"}
+2026-12-13T21:08:52.3077366Z [engine] {"type":"assistant","message":{"model":"claude-sonnet-5-5","id":"msg_011ChzQgxLLWPi3CtXvXVV1z","type":"message","role":"assistant","content":[{"type":"tool_use","id":"toolu_01YQKAT4VKDDg6g4PGtxFFkF","name":"Bash","input":{"command":"cat /tmp/gh-aw/threat-detection-inputs/agent_output.json | head -c 6000"},"caller":{"type":"direct"}}],"container":null,"stop_reason":null,"stop_sequence":null,"stop_details":null,"usage":{"input_tokens":2,"cache_creation_input_tokens":33888,"cache_read_input_tokens":0,"cache_creation":{"ephemeral_5m_input_tokens":33888,"ephemeral_1h_input_tokens":0},"output_tokens":21,"service_tier":"standard","inference_geo":"global","speed":"standard"},"diagnostics":null,"context_management":null},"parent_tool_use_id":null,"session_id":"c3d29f2f-21aa-487f-ba7c-c572c5eb5594","uuid":"c4b8cd5c-fd1e-4878-a9aa-618f8f224fde","timestamp":"2026-12-13T21:08:52.299Z","request_id":"req_011ChzQgxB9vXdcjqKkPmA4U"}
+2026-12-13T21:08:52.3606911Z [engine] {"type":"user","message":{"role":"user","content":[{"tool_use_id":"toolu_01YQKAT4VKDDg6g4PGtxFFkF","type":"tool_result","content":"{\"items\":[{\"type\":\"create_issue\",\"output_id\":\"so_2DyYQ_ipRrio\",\"body\":\"## Summary\\nRun 49163737126 failed on the head commit `a362ce1` (\\\"paginate: simplify Page bounds\\\"). The job logs could not be read because the integrity policy filtered them, so this diagnosis comes from the commit diff alone. The likely root cause is an off-by-size bug in the refactored `catalog.Page`.\\n\\n## Failure details\\n- **Run**: https://github.com/Ikeh-Akinyemi/ci-doctor-lab/actions/runs/49163737126\\n- **Commit**: a362ce14cd011bb1b5ec562ca55b4e8ccc83326e\\n- **Failed job and step**: unknown (logs not accessible), probably the Go test step\\n- **Classification**: code or test failure (regression)\\n- **Confidence**: medium. It rests on the diff only, with no log confirmation.\\n\\n## Evidence\\nThe commit changed `catalog/paginate.go` as follows:\\n```go\\nend := min(page*size, len(products))\\nreturn products[end-size : end]\\n```\\nThe old code sliced `products[start:end]` with `start = (page-1)*size`. The new code computes the start as `end-size`. That equals `start` only on full pages. On the last partial page, `end` is clamped to `len(products)`, so the slice starts too early and includes items from the previous page.\\n\\nExample: 5 products, size 2, page 3. The correct result is `[p5]`. The new code returns `products[3:5]`, which is `[p4, p5]`.\\n\\nIf the products list is shorter than `size`, `end-size` goes negative and `Page` panics. For example, 1 product with page 1 and size 2 gives `products[-1:1]`.\\n\\nI could not check whether earlier issues #1 and #2 cover this. The integrity policy filtered them from my search results.\\n\\n## Recommended actions\\n- [ ] Confirm by running `go test ./catalog/...` and checking for a partial-last-page assertion failure or a slice-bounds panic.\\n- [ ] Fix `Page` by restoring the explicit start (`start := (page-1)*size`) and slicing `products[start:min(start+size, len(products))]`. Alternatively, revert a362ce1.\\n\\n## Prevention\\nAdd table tests for `Page` covering a partial last page, a list shorter than `size`, an empty list, a page past the end, and page or size of 0 or less.\",\"title\":\"CI failure: catalog.Page returns wrong slice on last partial page (a362ce1)\"}],\"errors\":[]}","is_error":false}]},"parent_tool_use_id":null,"session_id":"c3d29f2f-21aa-487f-ba7c-c572c5eb5594","uuid":"b3f84d72-4df0-4831-aa1b-d13a098124eb","timestamp":"2026-12-13T21:08:52.353Z","tool_use_result":{"stdout":"{\"items\":[{\"type\":\"create_issue\",\"output_id\":\"so_2DyYQ_ipRrio\",\"body\":\"## Summary\\nRun 49163737126 failed on the head commit `a362ce1` (\\\"paginate: simplify Page bounds\\\"). The job logs could not be read because the integrity policy filtered them, so this diagnosis comes from the commit diff alone. The likely root cause is an off-by-size bug in the refactored `catalog.Page`.\\n\\n## Failure details\\n- **Run**: https://github.com/Ikeh-Akinyemi/ci-doctor-lab/actions/runs/49163737126\\n- **Commit**: a362ce14cd011bb1b5ec562ca55b4e8ccc83326e\\n- **Failed job and step**: unknown (logs not accessible), probably the Go test step\\n- **Classification**: code or test failure (regression)\\n- **Confidence**: medium. It rests on the diff only, with no log confirmation.\\n\\n## Evidence\\nThe commit changed `catalog/paginate.go` as follows:\\n```go\\nend := min(page*size, len(products))\\nreturn products[end-size : end]\\n```\\nThe old code sliced `products[start:end]` with `start = (page-1)*size`. The new code computes the start as `end-size`. That equals `start` only on full pages. On the last partial page, `end` is clamped to `len(products)`, so the slice starts too early and includes items from the previous page.\\n\\nExample: 5 products, size 2, page 3. The correct result is `[p5]`. The new code returns `products[3:5]`, which is `[p4, p5]`.\\n\\nIf the products list is shorter than `size`, `end-size` goes negative and `Page` panics. For example, 1 product with page 1 and size 2 gives `products[-1:1]`.\\n\\nI could not check whether earlier issues #1 and #2 cover this. The integrity policy filtered them from my search results.\\n\\n## Recommended actions\\n- [ ] Confirm by running `go test ./catalog/...` and checking for a partial-last-page assertion failure or a slice-bounds panic.\\n- [ ] Fix `Page` by restoring the explicit start (`start := (page-1)*size`) and slicing `products[start:min(start+size, len(products))]`. Alternatively, revert a362ce1.\\n\\n## Prevention\\nAdd table tests for `Page` covering a partial last page, a list shorter than `size`, an empty list, a page past the end, and page or size of 0 or less.\",\"title\":\"CI failure: catalog.Page returns wrong slice on last partial page (a362ce1)\"}],\"errors\":[]}","stderr":"","interrupted":false,"isImage":false,"noOutputExpected":false},"tool_result_meta":[{"id":"toolu_01YQKAT4VKDDg6g4PGtxFFkF","permission_decision":{"decision":"accept","source":"config","reason_type":"subcommandResults"}}]}
+2026-12-13T21:08:53.0673744Z [engine] {"type":"assistant","message":{"model":"claude-sonnet-5-5","id":"msg_011ChzQh2MBMFkqJ75HLSLTa","type":"message","role":"assistant","content":[{"type":"text","text":"Benign."}],"container":null,"stop_reason":null,"stop_sequence":null,"stop_details":null,"usage":{"input_tokens":2,"cache_creation_input_tokens":975,"cache_read_input_tokens":33888,"cache_creation":{"ephemeral_5m_input_tokens":975,"ephemeral_1h_input_tokens":0},"output_tokens":25,"service_tier":"standard","inference_geo":"global","speed":"standard"},"diagnostics":null,"context_management":null},"parent_tool_use_id":null,"session_id":"c3d29f2f-21aa-487f-ba7c-c572c5eb5594","uuid":"8331052c-926f-4e97-a3c6-3981a87e5afd","timestamp":"2026-12-13T21:08:53.065Z","request_id":"req_011ChzQh2D15FZ7SStdipHj1"}
+2026-12-13T21:08:53.3167315Z [engine] {"type":"assistant","message":{"model":"claude-sonnet-5-5","id":"msg_011ChzQh2MBMFkqJ75HLSLTa","type":"message","role":"assistant","content":[{"type":"tool_use","id":"toolu_011VYXR5wroWn4cwhj7GZaWj","name":"Bash","input":{"command":"threat_detection_result --prompt-injection false --secret-leak false --malicious-patch false"},"caller":{"type":"direct"}}],"container":null,"stop_reason":null,"stop_sequence":null,"stop_details":null,"usage":{"input_tokens":2,"cache_creation_input_tokens":975,"cache_read_input_tokens":33888,"cache_creation":{"ephemeral_5m_input_tokens":975,"ephemeral_1h_input_tokens":0},"output_tokens":25,"service_tier":"standard","inference_geo":"global","speed":"standard"},"diagnostics":null,"context_management":null},"parent_tool_use_id":null,"session_id":"c3d29f2f-21aa-487f-ba7c-c572c5eb5594","uuid":"59201077-6c8d-4ff9-8c94-1c0acea8b264","timestamp":"2026-12-13T21:08:53.312Z","request_id":"req_011ChzQh2D15FZ7SStdipHj1"}
+2026-12-13T21:08:53.4158358Z [claude-harness] Detection harness started
+2026-12-13T21:08:53.4201169Z [threat_detection_result] attempt=1 2026-12-13T21:08:53.415Z invoked
+2026-12-13T21:08:53.4201830Z [threat_detection_result] attempt=1 2026-12-13T21:08:53.419Z recorded
+2026-12-13T21:08:53.4210023Z THREAT_DETECTION_STATUS: reason=result_recorded exit=0
+2026-12-13T21:08:53.4323638Z [entrypoint] Relaxed /host/tmp/gh-aw group permissions for host-side post-processing
+2026-12-13T21:08:53.8836375Z [INFO] Stopping containers...
+2026-12-13T21:08:54.0058329Z  Container awf-agent Stopping 
+2026-12-13T21:08:54.0061550Z  Container awf-agent Stopped 
+2026-12-13T21:08:54.0062044Z  Container awf-agent Removing 
+2026-12-13T21:08:54.0432020Z  Container awf-agent Removed 
+2026-12-13T21:08:54.0432986Z  Container awf-api-proxy Stopping 
+2026-12-13T21:08:54.1321585Z  Container awf-api-proxy Stopped 
+2026-12-13T21:08:54.1325911Z  Container awf-api-proxy Removing 
+2026-12-13T21:08:54.1434211Z  Container awf-api-proxy Removed 
+2026-12-13T21:08:54.1435400Z  Container awf-squid Stopping 
+2026-12-13T21:08:55.2564270Z  Container awf-squid Stopped 
+2026-12-13T21:08:55.2565066Z  Container awf-squid Removing 
+2026-12-13T21:08:55.2679366Z  Container awf-squid Removed 
+2026-12-13T21:08:55.2685824Z  Network awf-net Removing 
+2026-12-13T21:08:55.2686440Z  Network awf-exdpsb_awf-ext Removing 
+2026-12-13T21:08:55.2959261Z  Network awf-net Removed 
+2026-12-13T21:08:55.3297804Z  Network awf-exdpsb_awf-ext Removed 
+2026-12-13T21:08:55.4345814Z [SUCCESS] Containers stopped successfully
+2026-12-13T21:08:55.4508787Z [INFO] API proxy logs available at: /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs
+2026-12-13T21:08:55.4509796Z [INFO] Token usage log available at: /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+2026-12-13T21:08:55.4561199Z [INFO] CLI proxy logs available at: /tmp/gh-aw/sandbox/firewall/logs/cli-proxy-logs
+2026-12-13T21:08:55.4648076Z [INFO] Squid logs available at: /tmp/gh-aw/sandbox/firewall/logs
+2026-12-13T21:08:55.4693985Z [INFO] Audit artifacts available at: /tmp/gh-aw/sandbox/firewall/audit
+2026-12-13T21:08:55.7584688Z [SUCCESS] Command completed successfully
+2026-12-13T21:08:55.7585380Z Process exiting with code: 0
+2026-12-13T21:08:55.7716069Z 
+2026-12-13T21:08:55.7717529Z ::***::
+2026-12-13T21:08:55.7877061Z ##[group]Run bash "${RUNNER_TEMP}/gh-aw/actions/safe_copy.sh" tree /tmp/gh-aw/sandbox/firewall/logs /tmp/gh-aw/threat-detection/sandbox/firewall/logs
+2026-12-13T21:08:55.7878080Z [36;1mbash "${RUNNER_TEMP}/gh-aw/actions/safe_copy.sh" tree /tmp/gh-aw/sandbox/firewall/logs /tmp/gh-aw/threat-detection/sandbox/firewall/logs[0m
+2026-12-13T21:08:55.7879032Z [36;1mbash "${RUNNER_TEMP}/gh-aw/actions/safe_copy.sh" tree /tmp/gh-aw/sandbox/firewall/audit /tmp/gh-aw/threat-detection/sandbox/firewall/audit[0m
+2026-12-13T21:08:55.7915092Z shell: /usr/bin/bash -e {0}
+2026-12-13T21:08:55.7915279Z env:
+2026-12-13T21:08:55.7915436Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T21:08:55.7915619Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T21:08:55.7915791Z   GH_AW_OTEL_METRICS: true
+2026-12-13T21:08:55.7915974Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T21:08:55.7916491Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49163766982,github.run_id=49163766982,gh-aw.engine.id=claude
+2026-12-13T21:08:55.7916954Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T21:08:55.7917118Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T21:08:55.7917274Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T21:08:55.7917458Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T21:08:55.7917651Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T21:08:55.7917809Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T21:08:55.7917998Z   GH_AW_NODE: /opt/runner-cache/externals/node24/bin/node
+2026-12-13T21:08:55.7918261Z   GITHUB_AW_OTEL_TRACE_ID: cec7bcd7698ae2acd5aceb116f23a0ab
+2026-12-13T21:08:55.7918493Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: c60323309da62dec
+2026-12-13T21:08:55.7918698Z   GITHUB_AW_OTEL_JOB_START_MS: 1797196086396
+2026-12-13T21:08:55.7918935Z   GH_AW_RUNTIME_TMP_DIR: /tmp/gh-aw-runtime-PG91IB
+2026-12-13T21:08:55.7919135Z   GH_AW_RUNTIME_TMP_ID: 66305:8557978:1001
+2026-12-13T21:08:55.7919319Z   TMPDIR: /tmp/gh-aw-runtime-PG91IB
+2026-12-13T21:08:55.7919592Z   AWF_TOKEN_USAGE_LOG: /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+2026-12-13T21:08:55.7919865Z ##[endgroup]
+2026-12-13T21:08:55.9136261Z safe_copy tree /tmp/gh-aw/sandbox/firewall/logs -> /tmp/gh-aw/threat-detection/sandbox/firewall/logs: copied 9 file(s); skipped 0 symlink(s), 0 special file(s), 0 existing, 0 excluded; refused 0
+2026-12-13T21:08:55.9800843Z safe_copy tree /tmp/gh-aw/sandbox/firewall/audit -> /tmp/gh-aw/threat-detection/sandbox/firewall/audit: copied 6 file(s); skipped 0 symlink(s), 0 special file(s), 0 existing, 0 excluded; refused 0
+2026-12-13T21:08:55.9855098Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-13T21:08:55.9855363Z with:
+2026-12-13T21:08:55.9856388Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'redact_secrets.cjs'));
+const { persistDetectionMasks } = require(path.join(actionsDir, 'detection_mask_state.cjs'));
+await main({ additionalDirectories: ["/tmp/gh-aw/threat-detection/sandbox/firewall"], persistDetectionMasks });
+
+2026-12-13T21:08:55.9858834Z   github-token: ***
+2026-12-13T21:08:55.9858979Z   debug: false
+2026-12-13T21:08:55.9859127Z   user-agent: actions/github-script
+2026-12-13T21:08:55.9859313Z   result-encoding: json
+2026-12-13T21:08:55.9859480Z   retries: 0
+2026-12-13T21:08:55.9859662Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-13T21:08:55.9859845Z env:
+2026-12-13T21:08:55.9859990Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T21:08:55.9860164Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T21:08:55.9860325Z   GH_AW_OTEL_METRICS: true
+2026-12-13T21:08:55.9860491Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T21:08:55.9860950Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49163766982,github.run_id=49163766982,gh-aw.engine.id=claude
+2026-12-13T21:08:55.9861409Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T21:08:55.9861578Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T21:08:55.9861737Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T21:08:55.9861919Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T21:08:55.9862113Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T21:08:55.9862274Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T21:08:55.9862461Z   GH_AW_NODE: /opt/runner-cache/externals/node24/bin/node
+2026-12-13T21:08:55.9862861Z   GITHUB_AW_OTEL_TRACE_ID: cec7bcd7698ae2acd5aceb116f23a0ab
+2026-12-13T21:08:55.9863093Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: c60323309da62dec
+2026-12-13T21:08:55.9863287Z   GITHUB_AW_OTEL_JOB_START_MS: 1797196086396
+2026-12-13T21:08:55.9863492Z   GH_AW_RUNTIME_TMP_DIR: /tmp/gh-aw-runtime-PG91IB
+2026-12-13T21:08:55.9863694Z   GH_AW_RUNTIME_TMP_ID: 66305:8557978:1001
+2026-12-13T21:08:55.9863876Z   TMPDIR: /tmp/gh-aw-runtime-PG91IB
+2026-12-13T21:08:55.9864148Z   AWF_TOKEN_USAGE_LOG: /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+2026-12-13T21:08:55.9864768Z   GH_AW_SECRET_NAMES: ANTHROPIC_API_KEY,GH_AW_DEFAULT_OTLP_ENDPOINT,GH_AW_DEFAULT_OTLP_HEADERS
+2026-12-13T21:08:55.9865359Z   SECRET_ANTHROPIC_API_KEY: ***
+2026-12-13T21:08:55.9865534Z   SECRET_GH_AW_DEFAULT_OTLP_ENDPOINT: 
+2026-12-13T21:08:55.9865717Z   SECRET_GH_AW_DEFAULT_OTLP_HEADERS: 
+2026-12-13T21:08:55.9865884Z ##[endgroup]
+2026-12-13T21:08:56.2179044Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-13T21:08:56.2179580Z with:
+2026-12-13T21:08:56.2180713Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'parse_token_usage.cjs'));
+await main();
+
+2026-12-13T21:08:56.2184107Z   github-token: ***
+2026-12-13T21:08:56.2184451Z   debug: false
+2026-12-13T21:08:56.2184670Z   user-agent: actions/github-script
+2026-12-13T21:08:56.2184945Z   result-encoding: json
+2026-12-13T21:08:56.2185169Z   retries: 0
+2026-12-13T21:08:56.2185406Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-13T21:08:56.2185702Z env:
+2026-12-13T21:08:56.2185910Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T21:08:56.2186133Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T21:08:56.2186332Z   GH_AW_OTEL_METRICS: true
+2026-12-13T21:08:56.2186507Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T21:08:56.2186977Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49163766982,github.run_id=49163766982,gh-aw.engine.id=claude
+2026-12-13T21:08:56.2187467Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T21:08:56.2187731Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T21:08:56.2187981Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T21:08:56.2188259Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T21:08:56.2188556Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T21:08:56.2188812Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T21:08:56.2189126Z   GH_AW_NODE: /opt/runner-cache/externals/node24/bin/node
+2026-12-13T21:08:56.2189563Z   GITHUB_AW_OTEL_TRACE_ID: cec7bcd7698ae2acd5aceb116f23a0ab
+2026-12-13T21:08:56.2189970Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: c60323309da62dec
+2026-12-13T21:08:56.2190321Z   GITHUB_AW_OTEL_JOB_START_MS: 1797196086396
+2026-12-13T21:08:56.2190675Z   GH_AW_RUNTIME_TMP_DIR: /tmp/gh-aw-runtime-PG91IB
+2026-12-13T21:08:56.2191010Z   GH_AW_RUNTIME_TMP_ID: 66305:8557978:1001
+2026-12-13T21:08:56.2191324Z   TMPDIR: /tmp/gh-aw-runtime-PG91IB
+2026-12-13T21:08:56.2191791Z   AWF_TOKEN_USAGE_LOG: /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+2026-12-13T21:08:56.2192334Z   GH_AW_TOKEN_USAGE_SUMMARY_TITLE: Threat Detection Token Usage
+2026-12-13T21:08:56.2192715Z   GH_AW_PHASE: detection
+2026-12-13T21:08:56.2193100Z   GH_AW_AGENT_USAGE_PATH: /tmp/gh-aw/threat-detection/detection_usage.json
+2026-12-13T21:08:56.2193650Z   GH_AW_AGENT_USAGE_JSONL_PATH: /tmp/gh-aw/threat-detection/detection_usage.jsonl
+2026-12-13T21:08:56.2193947Z   GH_AW_WRITE_EMPTY_USAGE: true
+2026-12-13T21:08:56.2194121Z ##[endgroup]
+2026-12-13T21:08:56.3228731Z Parsing token usage from 1 file(s): /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl (1551 bytes)
+2026-12-13T21:08:56.3323007Z Threat Detection Token Usage
+2026-12-13T21:08:56.3323140Z 
+2026-12-13T21:08:56.3324101Z # | Alias | Input | Output | Cache Read | Cache Write | ΔAI Credits | AI Credits | Duration 
+2026-12-13T21:08:56.3324966Z 
+2026-12-13T21:08:56.3325144Z  1 | sonnet55 | 2 | 82 | 0 | 33,888 | 8.5544 | 8.5544 | 871ms 
+2026-12-13T21:08:56.3325524Z  2 | sonnet55 | 2 | 81 | 33,888 | 975 | 0.66403 | 9.21843 | 933ms 
+2026-12-13T21:08:56.3325887Z  Total |  | 4 | 163 | 33,888 | 34,863 |  | 9.21843 | 1.8s 
+2026-12-13T21:08:56.3326082Z 
+2026-12-13T21:08:56.3326830Z Legend: `Alias` shows the model shorthand used in the table. `ΔAI Credits` is the per-request cost, and `AI Credits` is the running total mirrored from AWF fields for reporting.
+2026-12-13T21:08:56.3327468Z Token usage summary appended to step summary
+2026-12-13T21:08:56.3335550Z Primary model: claude-sonnet-5-5
+2026-12-13T21:08:56.3349025Z AI Credits: 9.21843
+2026-12-13T21:08:56.3349472Z Ambient context: 3391
+2026-12-13T21:08:56.3548110Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-13T21:08:56.3548499Z with:
+2026-12-13T21:08:56.3550127Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'redact_secrets.cjs'));
+const { persistDetectionMasks } = require(path.join(actionsDir, 'detection_mask_state.cjs'));
+await main({ additionalDirectories: ["/tmp/gh-aw/threat-detection/sandbox/firewall"], persistDetectionMasks });
+
+2026-12-13T21:08:56.3554081Z   github-token: ***
+2026-12-13T21:08:56.3554304Z   debug: false
+2026-12-13T21:08:56.3554648Z   user-agent: actions/github-script
+2026-12-13T21:08:56.3554918Z   result-encoding: json
+2026-12-13T21:08:56.3555142Z   retries: 0
+2026-12-13T21:08:56.3555405Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-13T21:08:56.3555690Z env:
+2026-12-13T21:08:56.3555897Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T21:08:56.3556157Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T21:08:56.3556414Z   GH_AW_OTEL_METRICS: true
+2026-12-13T21:08:56.3556665Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T21:08:56.3557379Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49163766982,github.run_id=49163766982,gh-aw.engine.id=claude
+2026-12-13T21:08:56.3558143Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T21:08:56.3558394Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T21:08:56.3558636Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T21:08:56.3558908Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T21:08:56.3559203Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T21:08:56.3559452Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T21:08:56.3559733Z   GH_AW_NODE: /opt/runner-cache/externals/node24/bin/node
+2026-12-13T21:08:56.3560116Z   GITHUB_AW_OTEL_TRACE_ID: cec7bcd7698ae2acd5aceb116f23a0ab
+2026-12-13T21:08:56.3560469Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: c60323309da62dec
+2026-12-13T21:08:56.3560771Z   GITHUB_AW_OTEL_JOB_START_MS: 1797196086396
+2026-12-13T21:08:56.3561090Z   GH_AW_RUNTIME_TMP_DIR: /tmp/gh-aw-runtime-PG91IB
+2026-12-13T21:08:56.3561397Z   GH_AW_RUNTIME_TMP_ID: 66305:8557978:1001
+2026-12-13T21:08:56.3561671Z   TMPDIR: /tmp/gh-aw-runtime-PG91IB
+2026-12-13T21:08:56.3562074Z   AWF_TOKEN_USAGE_LOG: /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+2026-12-13T21:08:56.3562494Z   GH_AW_PRIMARY_MODEL: claude-sonnet-5-5
+2026-12-13T21:08:56.3562754Z   GH_AW_AIC: 9.21843
+2026-12-13T21:08:56.3562975Z   GH_AW_AMBIENT_CONTEXT: 3391
+2026-12-13T21:08:56.3563370Z   GH_AW_SECRET_NAMES: ANTHROPIC_API_KEY,GH_AW_DEFAULT_OTLP_ENDPOINT,GH_AW_DEFAULT_OTLP_HEADERS
+2026-12-13T21:08:56.3564151Z   SECRET_ANTHROPIC_API_KEY: ***
+2026-12-13T21:08:56.3564711Z   SECRET_GH_AW_DEFAULT_OTLP_ENDPOINT: 
+2026-12-13T21:08:56.3564993Z   SECRET_GH_AW_DEFAULT_OTLP_HEADERS: 
+2026-12-13T21:08:56.3565256Z ##[endgroup]
+2026-12-13T21:08:56.5838393Z ##[group]Run "${GH_AW_NODE:-node}" "${RUNNER_TEMP}/gh-aw/actions/validate_threat_detection_results.cjs" /tmp/gh-aw/threat-detection
+2026-12-13T21:08:56.5839519Z [36;1m"${GH_AW_NODE:-node}" "${RUNNER_TEMP}/gh-aw/actions/validate_threat_detection_results.cjs" /tmp/gh-aw/threat-detection[0m
+2026-12-13T21:08:56.5877724Z shell: /usr/bin/bash -e {0}
+2026-12-13T21:08:56.5878044Z env:
+2026-12-13T21:08:56.5878289Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T21:08:56.5878594Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T21:08:56.5878850Z   GH_AW_OTEL_METRICS: true
+2026-12-13T21:08:56.5879179Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T21:08:56.5880111Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49163766982,github.run_id=49163766982,gh-aw.engine.id=claude
+2026-12-13T21:08:56.5880940Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T21:08:56.5881235Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T21:08:56.5881569Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T21:08:56.5881860Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T21:08:56.5882177Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T21:08:56.5882452Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T21:08:56.5882775Z   GH_AW_NODE: /opt/runner-cache/externals/node24/bin/node
+2026-12-13T21:08:56.5883203Z   GITHUB_AW_OTEL_TRACE_ID: cec7bcd7698ae2acd5aceb116f23a0ab
+2026-12-13T21:08:56.5883622Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: c60323309da62dec
+2026-12-13T21:08:56.5884008Z   GITHUB_AW_OTEL_JOB_START_MS: 1797196086396
+2026-12-13T21:08:56.5884616Z   GH_AW_RUNTIME_TMP_DIR: /tmp/gh-aw-runtime-PG91IB
+2026-12-13T21:08:56.5884950Z   GH_AW_RUNTIME_TMP_ID: 66305:8557978:1001
+2026-12-13T21:08:56.5885250Z   TMPDIR: /tmp/gh-aw-runtime-PG91IB
+2026-12-13T21:08:56.5885722Z   AWF_TOKEN_USAGE_LOG: /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+2026-12-13T21:08:56.5886197Z   GH_AW_PRIMARY_MODEL: claude-sonnet-5-5
+2026-12-13T21:08:56.5886491Z   GH_AW_AIC: 9.21843
+2026-12-13T21:08:56.5886748Z   GH_AW_AMBIENT_CONTEXT: 3391
+2026-12-13T21:08:56.5887056Z   DETECTION_AGENTIC_EXECUTION_OUTCOME: success
+2026-12-13T21:08:56.5887374Z ##[endgroup]
+2026-12-13T21:08:56.6329726Z ##[group]Run actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+2026-12-13T21:08:56.6329992Z with:
+2026-12-13T21:08:56.6330129Z   name: detection
+2026-12-13T21:08:56.6330888Z   path: /tmp/gh-aw/threat-detection/detection_result.json
+/tmp/gh-aw/threat-detection/execution.json
+/tmp/gh-aw/threat-detection/detection_usage.json
+/tmp/gh-aw/threat-detection/detection_usage.jsonl
+/tmp/gh-aw/threat-detection/detection_harness_retry.json
+/tmp/gh-aw/threat-detection/sandbox/firewall/logs/
+/tmp/gh-aw/threat-detection/sandbox/firewall/audit/
+
+2026-12-13T21:08:56.6331672Z   if-no-files-found: ignore
+2026-12-13T21:08:56.6331830Z   retention-days: 0
+2026-12-13T21:08:56.6331975Z   compression-level: 6
+2026-12-13T21:08:56.6332123Z   overwrite: false
+2026-12-13T21:08:56.6332269Z   include-hidden-files: false
+2026-12-13T21:08:56.6332427Z   archive: true
+2026-12-13T21:08:56.6332559Z env:
+2026-12-13T21:08:56.6332698Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T21:08:56.6332909Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T21:08:56.6333071Z   GH_AW_OTEL_METRICS: true
+2026-12-13T21:08:56.6333241Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T21:08:56.6333712Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49163766982,github.run_id=49163766982,gh-aw.engine.id=claude
+2026-12-13T21:08:56.6334191Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T21:08:56.6334500Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T21:08:56.6334744Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T21:08:56.6334922Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T21:08:56.6335116Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T21:08:56.6335274Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T21:08:56.6335460Z   GH_AW_NODE: /opt/runner-cache/externals/node24/bin/node
+2026-12-13T21:08:56.6335702Z   GITHUB_AW_OTEL_TRACE_ID: cec7bcd7698ae2acd5aceb116f23a0ab
+2026-12-13T21:08:56.6335933Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: c60323309da62dec
+2026-12-13T21:08:56.6336282Z   GITHUB_AW_OTEL_JOB_START_MS: 1797196086396
+2026-12-13T21:08:56.6336491Z   GH_AW_RUNTIME_TMP_DIR: /tmp/gh-aw-runtime-PG91IB
+2026-12-13T21:08:56.6336689Z   GH_AW_RUNTIME_TMP_ID: 66305:8557978:1001
+2026-12-13T21:08:56.6336882Z   TMPDIR: /tmp/gh-aw-runtime-PG91IB
+2026-12-13T21:08:56.6337161Z   AWF_TOKEN_USAGE_LOG: /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+2026-12-13T21:08:56.6337433Z   GH_AW_PRIMARY_MODEL: claude-sonnet-5-5
+2026-12-13T21:08:56.6337607Z   GH_AW_AIC: 9.21843
+2026-12-13T21:08:56.6337755Z   GH_AW_AMBIENT_CONTEXT: 3391
+2026-12-13T21:08:56.6337910Z ##[endgroup]
+2026-12-13T21:08:56.7505756Z Multiple search paths detected. Calculating the least common ancestor of all paths
+2026-12-13T21:08:56.7509236Z The least common ancestor is /tmp/gh-aw/threat-detection. This will be the root directory of the artifact
+2026-12-13T21:08:56.7510173Z With the provided path, there will be 19 files uploaded
+2026-12-13T21:08:56.7513069Z Artifact name is valid!
+2026-12-13T21:08:56.7513597Z Root directory input is valid!
+2026-12-13T21:08:57.0318440Z Uploading artifact: detection.zip
+2026-12-13T21:08:57.0342934Z Beginning upload of artifact content to blob storage
+2026-12-13T21:08:57.2264122Z Uploaded bytes 19356
+2026-12-13T21:08:57.2637992Z Finished uploading artifact content to blob storage!
+2026-12-13T21:08:57.2638816Z SHA256 digest of uploaded artifact is 19315e2bc7623c84350ae5f50a0b247c4b6fa8b15f4d0aa3f6ea2f9016f784b3
+2026-12-13T21:08:57.2639485Z Finalizing artifact upload
+2026-12-13T21:08:57.6572576Z Artifact detection successfully finalized. Artifact ID 16696778729
+2026-12-13T21:08:57.6573176Z Artifact detection has been successfully uploaded! Final size is 19356 bytes. Artifact ID is 16696778729
+2026-12-13T21:08:57.6577364Z Artifact download URL: https://github.com/Ikeh-Akinyemi/ci-doctor-lab/actions/runs/49163766982/artifacts/16696778729
+2026-12-13T21:08:57.6737727Z ##[group]Run bash "${RUNNER_TEMP}/gh-aw/actions/conclude_threat_detection.sh" /tmp/gh-aw/threat-detection/detection_result.json
+2026-12-13T21:08:57.6738361Z [36;1mbash "${RUNNER_TEMP}/gh-aw/actions/conclude_threat_detection.sh" /tmp/gh-aw/threat-detection/detection_result.json[0m
+2026-12-13T21:08:57.6766628Z shell: /usr/bin/bash -e {0}
+2026-12-13T21:08:57.6766812Z env:
+2026-12-13T21:08:57.6766961Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T21:08:57.6767141Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T21:08:57.6767323Z   GH_AW_OTEL_METRICS: true
+2026-12-13T21:08:57.6767506Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T21:08:57.6768024Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49163766982,github.run_id=49163766982,gh-aw.engine.id=claude
+2026-12-13T21:08:57.6768527Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T21:08:57.6768718Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T21:08:57.6768933Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T21:08:57.6769136Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T21:08:57.6769339Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T21:08:57.6769518Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T21:08:57.6769729Z   GH_AW_NODE: /opt/runner-cache/externals/node24/bin/node
+2026-12-13T21:08:57.6769992Z   GITHUB_AW_OTEL_TRACE_ID: cec7bcd7698ae2acd5aceb116f23a0ab
+2026-12-13T21:08:57.6770241Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: c60323309da62dec
+2026-12-13T21:08:57.6770455Z   GITHUB_AW_OTEL_JOB_START_MS: 1797196086396
+2026-12-13T21:08:57.6770676Z   GH_AW_RUNTIME_TMP_DIR: /tmp/gh-aw-runtime-PG91IB
+2026-12-13T21:08:57.6770899Z   GH_AW_RUNTIME_TMP_ID: 66305:8557978:1001
+2026-12-13T21:08:57.6771095Z   TMPDIR: /tmp/gh-aw-runtime-PG91IB
+2026-12-13T21:08:57.6771380Z   AWF_TOKEN_USAGE_LOG: /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+2026-12-13T21:08:57.6771695Z   GH_AW_PRIMARY_MODEL: claude-sonnet-5-5
+2026-12-13T21:08:57.6771882Z   GH_AW_AIC: 9.21843
+2026-12-13T21:08:57.6772038Z   GH_AW_AMBIENT_CONTEXT: 3391
+2026-12-13T21:08:57.6772211Z   RUN_DETECTION: true
+2026-12-13T21:08:57.6772391Z   DETECTION_AGENTIC_EXECUTION_OUTCOME: success
+2026-12-13T21:08:57.6772741Z   DETECTION_VALIDATION_OUTCOME: success
+2026-12-13T21:08:57.6772931Z   DETECTION_RESET_OUTCOME: success
+2026-12-13T21:08:57.6773113Z   AWF_INSTALL_OUTCOME: success
+2026-12-13T21:08:57.6773289Z   GH_AW_DETECTION_CONTINUE_ON_ERROR: true
+2026-12-13T21:08:57.6773481Z ##[endgroup]
+2026-12-13T21:08:57.7048240Z Threat detection verdict (from structured result file):
+2026-12-13T21:08:57.7048792Z    prompt_injection: false
+2026-12-13T21:08:57.7049084Z    secret_leak: false
+2026-12-13T21:08:57.7049332Z    malicious_patch: false
+2026-12-13T21:08:57.7049677Z No security threats detected. Safe outputs may proceed.
+2026-12-13T21:08:57.7168074Z Post job cleanup.
+2026-12-13T21:08:57.8113206Z Post job cleanup.
+2026-12-13T21:08:57.8738526Z [info] [otlp] sending conclusion span "gh-aw.detection.conclusion" to configured endpoints
+2026-12-13T21:08:57.8868776Z [info] [otlp] conclusion span export attempted
+2026-12-13T21:08:57.8869542Z Warning: leaving shared /tmp/gh-aw untouched; per-invocation ownership cannot be established.
+2026-12-13T21:08:57.9796990Z Evaluate and set job outputs
+2026-12-13T21:08:57.9801342Z Set output 'aic'
+2026-12-13T21:08:57.9802373Z Set output 'detection_conclusion'
+2026-12-13T21:08:57.9802959Z Set output 'detection_model_names_unavailable'
+2026-12-13T21:08:57.9803220Z Set output 'detection_models'
+2026-12-13T21:08:57.9803445Z Set output 'detection_success'
+2026-12-13T21:08:57.9803667Z Set output 'run_detection'
+2026-12-13T21:08:57.9804231Z Cleaning up orphan processes

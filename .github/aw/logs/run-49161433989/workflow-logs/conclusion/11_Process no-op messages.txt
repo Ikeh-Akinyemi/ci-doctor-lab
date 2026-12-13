@@ -1,0 +1,57 @@
+﻿2026-12-13T20:48:00.4953994Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-13T20:48:00.4956063Z with:
+2026-12-13T20:48:00.4965026Z   github-token: ***
+2026-12-13T20:48:00.4969448Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'handle_noop_message.cjs'));
+await main();
+
+2026-12-13T20:48:00.4974266Z   debug: false
+2026-12-13T20:48:00.4975439Z   user-agent: actions/github-script
+2026-12-13T20:48:00.4976714Z   result-encoding: json
+2026-12-13T20:48:00.4977802Z   retries: 0
+2026-12-13T20:48:00.4978926Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-13T20:48:00.4980258Z env:
+2026-12-13T20:48:00.4981236Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T20:48:00.4982449Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T20:48:00.4983659Z   GH_AW_OTEL_METRICS: true
+2026-12-13T20:48:00.4985283Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T20:48:00.4988292Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49161433989,github.run_id=49161433989,gh-aw.engine.id=claude
+2026-12-13T20:48:00.4991330Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T20:48:00.4992524Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T20:48:00.4993688Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T20:48:00.4995176Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T20:48:00.4996591Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T20:48:00.4999334Z   GH_AW_JOB_DISPLAY_NAMES: {"activation":"activation","agent":"agent","conclusion":"conclusion","detection":"detection","pre_activation":"pre_activation","safe_outputs":"safe_outputs"}
+2026-12-13T20:48:00.5003282Z   GH_AW_JOB_RESULTS: {"activation":{"result":"success"},"agent":{"result":"success"},"detection":{"result":"success"},"safe_outputs":{"result":"success"}}
+2026-12-13T20:48:00.5006906Z   GH_AW_JOB_TIMING_ELIGIBLE: {"activation":true,"agent":true,"conclusion":true,"detection":true,"pre_activation":true,"safe_outputs":true}
+2026-12-13T20:48:00.5009239Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T20:48:00.5010848Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-13T20:48:00.5014884Z   GITHUB_AW_OTEL_TRACE_ID: 2870f149c5350c2e17db32c555b2a58c
+2026-12-13T20:48:00.5016757Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 20089794b01bc30f
+2026-12-13T20:48:00.5018278Z   GITHUB_AW_OTEL_JOB_START_MS: 1797194876019
+2026-12-13T20:48:00.5019718Z   GH_AW_AGENT_OUTPUT: /tmp/gh-aw/agent_output.json
+2026-12-13T20:48:00.5021117Z   GH_AW_NOOP_MAX: 2
+2026-12-13T20:48:00.5022242Z   GH_AW_WORKFLOW_NAME: CI Failure Doctor
+2026-12-13T20:48:00.5024501Z   GH_AW_WORKFLOW_SOURCE: githubnext/agentics/workflows/ci-doctor.md@139fa09ef17cde4135e696ff8e7af09bc5ddfa6e
+2026-12-13T20:48:00.5027776Z   GH_AW_WORKFLOW_SOURCE_URL: https://github.com/githubnext/agentics/blob/139fa09ef17cde4135e696ff8e7af09bc5ddfa6e/workflows/ci-doctor.md
+2026-12-13T20:48:00.5031204Z   GH_AW_ENGINE_ID: claude
+2026-12-13T20:48:00.5033793Z   GH_AW_ENGINE_MODEL: claude-sonnet-5-5
+2026-12-13T20:48:00.5036022Z   GH_AW_RUN_URL: https://github.com/Ikeh-Akinyemi/ci-doctor-lab/actions/runs/49161433989
+2026-12-13T20:48:00.5037876Z   GH_AW_AGENT_CONCLUSION: success
+2026-12-13T20:48:00.5039132Z   GH_AW_NOOP_REPORT_AS_ISSUE: false
+2026-12-13T20:48:00.5040395Z   GH_AW_AIC: 12.91474
+2026-12-13T20:48:00.5041519Z   GH_AW_THREAT_DETECTION_AIC: 9.74903
+2026-12-13T20:48:00.5042804Z   GH_AW_AMBIENT_CONTEXT: 2598
+2026-12-13T20:48:00.5044193Z   GH_AW_WORKFLOW_ID: ci-doctor
+2026-12-13T20:48:00.5045873Z ##[endgroup]
+2026-12-13T20:48:00.7403847Z Agent output content length: 2329
+2026-12-13T20:48:00.7425123Z Found 1 noop item(s)
+2026-12-13T20:48:00.7672216Z Successfully processed 1 noop message(s)
+2026-12-13T20:48:00.8621367Z Workflow name: CI Failure Doctor
+2026-12-13T20:48:00.8626884Z Run URL: https://github.com/Ikeh-Akinyemi/ci-doctor-lab/actions/runs/49161433989
+2026-12-13T20:48:00.8631905Z No-op outcome: reported_action
+2026-12-13T20:48:00.8635868Z Report as issue: false
+2026-12-13T20:48:00.8640231Z report-as-issue is disabled (set to false), skipping no-op message posting to issue

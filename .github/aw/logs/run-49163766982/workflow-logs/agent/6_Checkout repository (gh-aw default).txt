@@ -1,0 +1,147 @@
+﻿2026-12-13T21:06:27.0538888Z ##[group]Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+2026-12-13T21:06:27.0539204Z with:
+2026-12-13T21:06:27.0539385Z   persist-credentials: false
+2026-12-13T21:06:27.0539602Z   repository: Ikeh-Akinyemi/ci-doctor-lab
+2026-12-13T21:06:27.0541798Z   token: ***
+2026-12-13T21:06:27.0541965Z   ssh-strict: true
+2026-12-13T21:06:27.0542140Z   ssh-user: git
+2026-12-13T21:06:27.0542302Z   clean: true
+2026-12-13T21:06:27.0542485Z   sparse-checkout-cone-mode: true
+2026-12-13T21:06:27.0542701Z   fetch-depth: 1
+2026-12-13T21:06:27.0542881Z   fetch-tags: false
+2026-12-13T21:06:27.0543056Z   show-progress: true
+2026-12-13T21:06:27.0543233Z   lfs: false
+2026-12-13T21:06:27.0543397Z   submodules: false
+2026-12-13T21:06:27.0543572Z   set-safe-directory: true
+2026-12-13T21:06:27.0543778Z   allow-unsafe-pr-checkout: false
+2026-12-13T21:06:27.0543983Z env:
+2026-12-13T21:06:27.0544153Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T21:06:27.0544363Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T21:06:27.0544574Z   GH_AW_OTEL_METRICS: true
+2026-12-13T21:06:27.0544797Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T21:06:27.0545390Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49163766982,github.run_id=49163766982,gh-aw.engine.id=claude
+2026-12-13T21:06:27.0545968Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T21:06:27.0546365Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T21:06:27.0546575Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T21:06:27.0546821Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T21:06:27.0547063Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T21:06:27.0547260Z   DEFAULT_BRANCH: main
+2026-12-13T21:06:27.0547448Z   GH_AW_ASSETS_ALLOWED_EXTS: 
+2026-12-13T21:06:27.0547639Z   GH_AW_ASSETS_BRANCH: 
+2026-12-13T21:06:27.0547833Z   GH_AW_ASSETS_MAX_SIZE_KB: 0
+2026-12-13T21:06:27.0548053Z   GH_AW_MCP_LOG_DIR: /tmp/gh-aw/mcp-logs/safeoutputs
+2026-12-13T21:06:27.0548302Z   GH_AW_OBJECT_PACK_FETCH_DEPTHS: 
+2026-12-13T21:06:27.0548516Z   GH_AW_OBJECT_PACK_MAX_BYTES: 
+2026-12-13T21:06:27.0548719Z   GH_AW_OBJECT_PACK_MAX_OBJECTS: 
+2026-12-13T21:06:27.0548926Z   GH_AW_OBJECT_PACK_TIMEOUT_MS: 
+2026-12-13T21:06:27.0549135Z   GH_AW_PR_HEAD_BASE_BRANCH: 
+2026-12-13T21:06:27.0549330Z   GH_AW_PR_HEAD_BASE_PR_NUMBER: 
+2026-12-13T21:06:27.0549528Z   GH_AW_PR_HEAD_BASE_REF: 
+2026-12-13T21:06:27.0549717Z   GH_AW_PR_HEAD_BASE_REPO: 
+2026-12-13T21:06:27.0549909Z   GH_AW_PR_HEAD_BASE_SHA: 
+2026-12-13T21:06:27.0550096Z   GH_AW_PR_HEAD_REPO: 
+2026-12-13T21:06:27.0550296Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T21:06:27.0550491Z   GH_AW_TARGET_REPO_SLUG: 
+2026-12-13T21:06:27.0550691Z   GH_AW_WORKFLOW_ID_SANITIZED: cidoctor
+2026-12-13T21:06:27.0550959Z   GH_AW_NODE: /opt/runner-cache/externals/node24/bin/node
+2026-12-13T21:06:27.0551258Z   GITHUB_AW_OTEL_TRACE_ID: cec7bcd7698ae2acd5aceb116f23a0ab
+2026-12-13T21:06:27.0551545Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: f59ea15ce79b8814
+2026-12-13T21:06:27.0551801Z   GITHUB_AW_OTEL_JOB_START_MS: 1797195986933
+2026-12-13T21:06:27.0552026Z ##[endgroup]
+2026-12-13T21:06:27.1446548Z Syncing repository: Ikeh-Akinyemi/ci-doctor-lab
+2026-12-13T21:06:27.1447590Z ##[group]Getting Git version info
+2026-12-13T21:06:27.1448130Z Working directory is '/home/runner/work/ci-doctor-lab/ci-doctor-lab'
+2026-12-13T21:06:27.1448890Z [command]/usr/bin/git version
+2026-12-13T21:06:27.1449672Z git version 2.56.1
+2026-12-13T21:06:27.1466100Z ##[endgroup]
+2026-12-13T21:06:27.1473288Z Temporarily overriding HOME='/home/runner/work/_temp/dd05d98c-523a-4b82-81bb-cbb850dee11d' before making global git config changes
+2026-12-13T21:06:27.1474456Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-13T21:06:27.1479131Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/ci-doctor-lab/ci-doctor-lab
+2026-12-13T21:06:27.1647357Z Deleting the contents of '/home/runner/work/ci-doctor-lab/ci-doctor-lab'
+2026-12-13T21:06:27.1650366Z ##[group]Determining repository object format
+2026-12-13T21:06:27.1652140Z ##[endgroup]
+2026-12-13T21:06:27.1652925Z ##[group]Initializing the repository
+2026-12-13T21:06:27.1658100Z [command]/usr/bin/git init /home/runner/work/ci-doctor-lab/ci-doctor-lab
+2026-12-13T21:06:27.1771788Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-13T21:06:27.1782895Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-13T21:06:27.1783928Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-13T21:06:27.1784740Z hint: call:
+2026-12-13T21:06:27.1785296Z hint:
+2026-12-13T21:06:27.1785753Z hint: 	git config --global init.defaultBranch <name>
+2026-12-13T21:06:27.1786155Z hint:
+2026-12-13T21:06:27.1786699Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-13T21:06:27.1787366Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-13T21:06:27.1787837Z hint:
+2026-12-13T21:06:27.1788098Z hint: 	git branch -m <name>
+2026-12-13T21:06:27.1788425Z hint:
+2026-12-13T21:06:27.1788807Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-13T21:06:27.1789475Z Initialized empty Git repository in /home/runner/work/ci-doctor-lab/ci-doctor-lab/.git/
+2026-12-13T21:06:27.1790891Z [command]/usr/bin/git remote add origin https://github.com/Ikeh-Akinyemi/ci-doctor-lab
+2026-12-13T21:06:27.1852942Z ##[endgroup]
+2026-12-13T21:06:27.1853583Z ##[group]Disabling automatic garbage collection
+2026-12-13T21:06:27.1857304Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-13T21:06:27.1894155Z ##[endgroup]
+2026-12-13T21:06:27.1895101Z ##[group]Setting up auth
+2026-12-13T21:06:27.1895887Z Removing SSH command configuration
+2026-12-13T21:06:27.1899633Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-13T21:06:27.1937999Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-13T21:06:27.2348849Z Removing HTTP extra header
+2026-12-13T21:06:27.2353900Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-13T21:06:27.2390596Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-13T21:06:27.2628528Z Removing includeIf entries pointing to credentials config files
+2026-12-13T21:06:27.2654761Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-13T21:06:27.2665365Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-13T21:06:27.2907328Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-9d41666e-c2f8-4587-b0f1-e64e64828583.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-13T21:06:27.2942176Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/ci-doctor-lab/ci-doctor-lab/.git.path /home/runner/work/_temp/git-credentials-9d41666e-c2f8-4587-b0f1-e64e64828583.config
+2026-12-13T21:06:27.2970063Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/ci-doctor-lab/ci-doctor-lab/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-9d41666e-c2f8-4587-b0f1-e64e64828583.config
+2026-12-13T21:06:27.3002060Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-9d41666e-c2f8-4587-b0f1-e64e64828583.config
+2026-12-13T21:06:27.3040398Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-9d41666e-c2f8-4587-b0f1-e64e64828583.config
+2026-12-13T21:06:27.3071340Z ##[endgroup]
+2026-12-13T21:06:27.3071728Z ##[group]Fetching the repository
+2026-12-13T21:06:27.3077658Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +a362ce14cd011bb1b5ec562ca55b4e8ccc83326e:refs/remotes/origin/main
+2026-12-13T21:06:27.5153003Z From https://github.com/Ikeh-Akinyemi/ci-doctor-lab
+2026-12-13T21:06:27.5153603Z  * [new ref]         a362ce14cd011bb1b5ec562ca55b4e8ccc83326e -> origin/main
+2026-12-13T21:06:27.5167909Z [command]/usr/bin/git branch --list --remote origin/main
+2026-12-13T21:06:27.5199070Z   origin/main
+2026-12-13T21:06:27.5208611Z [command]/usr/bin/git rev-parse refs/remotes/origin/main
+2026-12-13T21:06:27.5233588Z a362ce14cd011bb1b5ec562ca55b4e8ccc83326e
+2026-12-13T21:06:27.5238042Z ##[endgroup]
+2026-12-13T21:06:27.5238562Z ##[group]Determining the checkout info
+2026-12-13T21:06:27.5239118Z ##[endgroup]
+2026-12-13T21:06:27.5243523Z [command]/usr/bin/git sparse-checkout disable
+2026-12-13T21:06:27.5293707Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-13T21:06:27.5322136Z ##[group]Checking out the ref
+2026-12-13T21:06:27.5325894Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-12-13T21:06:27.5398050Z Switched to a new branch 'main'
+2026-12-13T21:06:27.5402499Z branch 'main' set up to track 'origin/main'.
+2026-12-13T21:06:27.5406799Z ##[endgroup]
+2026-12-13T21:06:27.5448602Z [command]/usr/bin/git log -1 --format=%H
+2026-12-13T21:06:27.5472837Z a362ce14cd011bb1b5ec562ca55b4e8ccc83326e
+2026-12-13T21:06:27.5484311Z ##[group]Removing auth
+2026-12-13T21:06:27.5484709Z Removing SSH command configuration
+2026-12-13T21:06:27.5485115Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-13T21:06:27.5514660Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-13T21:06:27.5766719Z Removing HTTP extra header
+2026-12-13T21:06:27.5770180Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-13T21:06:27.5800860Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-13T21:06:27.6045155Z Removing includeIf entries pointing to credentials config files
+2026-12-13T21:06:27.6049374Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-13T21:06:27.6076720Z includeif.gitdir:/home/runner/work/ci-doctor-lab/ci-doctor-lab/.git.path
+2026-12-13T21:06:27.6077476Z includeif.gitdir:/home/runner/work/ci-doctor-lab/ci-doctor-lab/.git/worktrees/*.path
+2026-12-13T21:06:27.6078083Z includeif.gitdir:/github/workspace/.git.path
+2026-12-13T21:06:27.6078517Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-13T21:06:27.6084671Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/ci-doctor-lab/ci-doctor-lab/.git.path
+2026-12-13T21:06:27.6105656Z /home/runner/work/_temp/git-credentials-9d41666e-c2f8-4587-b0f1-e64e64828583.config
+2026-12-13T21:06:27.6114460Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/ci-doctor-lab/ci-doctor-lab/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-9d41666e\-c2f8\-4587\-b0f1\-e64e64828583\.config
+2026-12-13T21:06:27.6144792Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/ci-doctor-lab/ci-doctor-lab/.git/worktrees/*.path
+2026-12-13T21:06:27.6164817Z /home/runner/work/_temp/git-credentials-9d41666e-c2f8-4587-b0f1-e64e64828583.config
+2026-12-13T21:06:27.6173160Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/ci-doctor-lab/ci-doctor-lab/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-9d41666e\-c2f8\-4587\-b0f1\-e64e64828583\.config
+2026-12-13T21:06:27.6204615Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+2026-12-13T21:06:27.6226127Z /github/runner_temp/git-credentials-9d41666e-c2f8-4587-b0f1-e64e64828583.config
+2026-12-13T21:06:27.6232749Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-9d41666e\-c2f8\-4587\-b0f1\-e64e64828583\.config
+2026-12-13T21:06:27.6262595Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-13T21:06:27.6283425Z /github/runner_temp/git-credentials-9d41666e-c2f8-4587-b0f1-e64e64828583.config
+2026-12-13T21:06:27.6290935Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-9d41666e\-c2f8\-4587\-b0f1\-e64e64828583\.config
+2026-12-13T21:06:27.6326395Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-13T21:06:27.6581248Z Removing credentials config '/home/runner/work/_temp/git-credentials-9d41666e-c2f8-4587-b0f1-e64e64828583.config'
+2026-12-13T21:06:27.6591208Z ##[endgroup]

@@ -1,0 +1,43 @@
+﻿2026-12-13T21:09:37.4244850Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-13T21:09:37.4246142Z with:
+2026-12-13T21:09:37.4254188Z   github-token: ***
+2026-12-13T21:09:37.4258127Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'report_incomplete_handler.cjs'));
+await main();
+
+2026-12-13T21:09:37.4262442Z   debug: false
+2026-12-13T21:09:37.4263094Z   user-agent: actions/github-script
+2026-12-13T21:09:37.4263922Z   result-encoding: json
+2026-12-13T21:09:37.4264582Z   retries: 0
+2026-12-13T21:09:37.4265297Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-13T21:09:37.4266204Z env:
+2026-12-13T21:09:37.4266802Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T21:09:37.4267597Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T21:09:37.4268364Z   GH_AW_OTEL_METRICS: true
+2026-12-13T21:09:37.4269137Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T21:09:37.4271795Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49163766982,github.run_id=49163766982,gh-aw.engine.id=claude
+2026-12-13T21:09:37.4274315Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T21:09:37.4275086Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T21:09:37.4275818Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T21:09:37.4276632Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T21:09:37.4277551Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T21:09:37.4279752Z   GH_AW_JOB_DISPLAY_NAMES: {"activation":"activation","agent":"agent","conclusion":"conclusion","detection":"detection","pre_activation":"pre_activation","safe_outputs":"safe_outputs"}
+2026-12-13T21:09:37.4283395Z   GH_AW_JOB_RESULTS: {"activation":{"result":"success"},"agent":{"result":"success"},"detection":{"result":"success"},"safe_outputs":{"result":"success"}}
+2026-12-13T21:09:37.4286333Z   GH_AW_JOB_TIMING_ELIGIBLE: {"activation":true,"agent":true,"conclusion":true,"detection":true,"pre_activation":true,"safe_outputs":true}
+2026-12-13T21:09:37.4288185Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T21:09:37.4289318Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-13T21:09:37.4290939Z   GITHUB_AW_OTEL_TRACE_ID: cec7bcd7698ae2acd5aceb116f23a0ab
+2026-12-13T21:09:37.4292076Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 25593f8493162590
+2026-12-13T21:09:37.4293040Z   GITHUB_AW_OTEL_JOB_START_MS: 1797196171904
+2026-12-13T21:09:37.4294019Z   GH_AW_AGENT_OUTPUT: /tmp/gh-aw/agent_output.json
+2026-12-13T21:09:37.4295023Z   GH_AW_REPORT_INCOMPLETE_CREATE_ISSUE: true
+2026-12-13T21:09:37.4295937Z   GH_AW_WORKFLOW_NAME: CI Failure Doctor
+2026-12-13T21:09:37.4297500Z   GH_AW_WORKFLOW_SOURCE: githubnext/agentics/workflows/ci-doctor.md@139fa09ef17cde4135e696ff8e7af09bc5ddfa6e
+2026-12-13T21:09:37.4300169Z   GH_AW_WORKFLOW_SOURCE_URL: https://github.com/githubnext/agentics/blob/139fa09ef17cde4135e696ff8e7af09bc5ddfa6e/workflows/ci-doctor.md
+2026-12-13T21:09:37.4302322Z   GH_AW_ENGINE_ID: claude
+2026-12-13T21:09:37.4303077Z   GH_AW_ENGINE_MODEL: claude-sonnet-5-5
+2026-12-13T21:09:37.4303894Z ##[endgroup]
+2026-12-13T21:09:37.5565656Z Max count: unlimited

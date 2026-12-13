@@ -1,0 +1,60 @@
+﻿2026-12-13T19:31:16.1259630Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-13T19:31:16.1260533Z with:
+2026-12-13T19:31:16.1264599Z   github-token: ***
+2026-12-13T19:31:16.1266898Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'check_daily_aic_workflow_guardrail.cjs'));
+await main();
+
+2026-12-13T19:31:16.1269475Z   debug: false
+2026-12-13T19:31:16.1269971Z   user-agent: actions/github-script
+2026-12-13T19:31:16.1270562Z   result-encoding: json
+2026-12-13T19:31:16.1271059Z   retries: 0
+2026-12-13T19:31:16.1271573Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-13T19:31:16.1272453Z env:
+2026-12-13T19:31:16.1272927Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T19:31:16.1273514Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T19:31:16.1274074Z   GH_AW_OTEL_METRICS: true
+2026-12-13T19:31:16.1274662Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T19:31:16.1276157Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49153658412,github.run_id=49153658412,gh-aw.engine.id=claude
+2026-12-13T19:31:16.1277666Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T19:31:16.1278229Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T19:31:16.1278768Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T19:31:16.1279355Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T19:31:16.1280009Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T19:31:16.1280567Z   GH_AW_MAX_DAILY_AI_CREDITS: 5000
+2026-12-13T19:31:16.1281143Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T19:31:16.1282101Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-13T19:31:16.1283073Z   GITHUB_AW_OTEL_TRACE_ID: 31a259c6503147566348b9592f2720a0
+2026-12-13T19:31:16.1283849Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: defe8ea8bd801016
+2026-12-13T19:31:16.1284558Z   GITHUB_AW_OTEL_JOB_START_MS: 1797190273925
+2026-12-13T19:31:16.1285204Z   GH_AW_WORKFLOW_NAME: CI Failure Doctor
+2026-12-13T19:31:16.1285822Z   GH_AW_WORKFLOW_ID: ci-doctor
+2026-12-13T19:31:16.1286643Z   GH_AW_RUN_URL: https://github.com/Ikeh-Akinyemi/ci-doctor-lab/actions/runs/49153658412
+2026-12-13T19:31:16.1287540Z   GH_AW_WORKFLOW_DISPATCH_AW_CONTEXT: 
+2026-12-13T19:31:16.1288145Z   GH_AW_HAS_SLASH_COMMAND: false
+2026-12-13T19:31:16.1288734Z   GH_AW_HAS_LABEL_COMMAND: false
+2026-12-13T19:31:16.1292739Z   GH_AW_GITHUB_TOKEN: ***
+2026-12-13T19:31:16.1293300Z   GH_AW_MAX_AI_CREDITS: 1000
+2026-12-13T19:31:16.1293831Z ##[endgroup]
+2026-12-13T19:31:16.3725556Z [daily-workflow-aic] Resolved daily AIC guardrail limits: {"dailyAICThreshold":5000,"perRunMaxAICredits":1000,"perRunFallbackAvailable":true}
+2026-12-13T19:31:16.8593077Z [daily-workflow-aic] Started authoritative AIC scan: {"repository":"Ikeh-Akinyemi/ci-doctor-lab","currentRunId":49153658412,"workflowId":452511833,"fallbackAIC":1000}
+2026-12-13T19:31:16.8639559Z [daily-workflow-aic] Loaded scan observations: {"workflowId":452511833,"cachedEntries":0}
+2026-12-13T19:31:17.1699989Z [daily-workflow-aic] Listed workflow run candidates: {"page":1,"lookupMode":"workflow_id","sourceRunCount":2,"returnedRunCount":2}
+2026-12-13T19:31:17.1709344Z [daily-workflow-aic] Resolving run AIC: {"runId":49140775099,"runAttempt":1,"conclusion":"skipped","cacheHit":false}
+2026-12-13T19:31:17.4243348Z [daily-workflow-aic] Computed component AIC: {"runId":49140775099,"component":"detection","invocation":"top-level workflow","jobId":151164963846,"runAttempt":1,"conclusion":"skipped","aic":0,"reason":"job_skipped"}
+2026-12-13T19:31:17.4251007Z [daily-workflow-aic] Computed component AIC: {"runId":49140775099,"component":"agent","invocation":"top-level workflow","jobId":151164991517,"runAttempt":1,"conclusion":"skipped","aic":0,"reason":"job_skipped"}
+2026-12-13T19:31:17.4258647Z [daily-workflow-aic] Computed run AIC: {"runId":49140775099,"aic":0,"reason":"all_billable_jobs_skipped"}
+2026-12-13T19:31:17.4264684Z [daily-workflow-aic] Computed run AIC: {"runId":49140775099,"aic":0,"reason":"artifact_accounting"}
+2026-12-13T19:31:17.4306651Z [daily-workflow-aic] Resolving run AIC: {"runId":49139848672,"runAttempt":1,"conclusion":"skipped","cacheHit":false}
+2026-12-13T19:31:17.6710649Z [daily-workflow-aic] Computed component AIC: {"runId":49139848672,"component":"agent","invocation":"top-level workflow","jobId":151161989502,"runAttempt":1,"conclusion":"skipped","aic":0,"reason":"job_skipped"}
+2026-12-13T19:31:17.6782612Z [daily-workflow-aic] Computed component AIC: {"runId":49139848672,"component":"detection","invocation":"top-level workflow","jobId":151161989621,"runAttempt":1,"conclusion":"skipped","aic":0,"reason":"job_skipped"}
+2026-12-13T19:31:17.6784798Z [daily-workflow-aic] Computed run AIC: {"runId":49139848672,"aic":0,"reason":"all_billable_jobs_skipped"}
+2026-12-13T19:31:17.6905175Z [daily-workflow-aic] Computed run AIC: {"runId":49139848672,"aic":0,"reason":"artifact_accounting"}
+2026-12-13T19:31:17.6907097Z [daily-workflow-aic] Persisted scan observations: {"cachePath":"/tmp/gh-aw/agentic-workflow-usage-scan-v2.jsonl","entries":2}
+2026-12-13T19:31:17.6908692Z [daily-workflow-aic] Completed authoritative AIC scan: {"candidateRuns":2,"countedRuns":2,"cacheHits":0}
+2026-12-13T19:31:17.6910683Z [daily-workflow-aic] Completed AIC inspection window: {"candidateRunsCount":2,"inspectedRunsCount":2,"countedRunIds":[49140775099,49139848672],"currentAIC":0,"threshold":5000,"exceeded":false}
+2026-12-13T19:31:17.6912698Z [daily-workflow-aic] Daily AIC business API requests: {"requests":4,"cacheHits":0}
+2026-12-13T19:31:17.7031686Z Daily workflow AIC guardrail not exceeded (0/5000).

@@ -1,0 +1,37 @@
+﻿2026-12-13T21:07:59.0551285Z Current runner version: '2.338.2'
+2026-12-13T21:07:59.0570622Z ##[group]Runner Image Provisioner
+2026-12-13T21:07:59.0571181Z Hosted Compute Agent
+2026-12-13T21:07:59.0571630Z Version: 20261111.635
+2026-12-13T21:07:59.0572020Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-13T21:07:59.0572684Z Build Date: 2026-11-11T01:49:01Z
+2026-12-13T21:07:59.0573271Z Worker ID: {80cbeb98-5175-4f73-8a41-d8abdd32e04d}
+2026-12-13T21:07:59.0573823Z Region: centralus
+2026-12-13T21:07:59.0574511Z Cloud: Azure
+2026-12-13T21:07:59.0575014Z ##[endgroup]
+2026-12-13T21:07:59.0576081Z ##[group]Operating System
+2026-12-13T21:07:59.0576472Z Ubuntu
+2026-12-13T21:07:59.0576812Z 26.04.1
+2026-12-13T21:07:59.0577179Z LTS
+2026-12-13T21:07:59.0577535Z ##[endgroup]
+2026-12-13T21:07:59.0577907Z ##[group]Runner Image
+2026-12-13T21:07:59.0578301Z Image: ubuntu-26.04
+2026-12-13T21:07:59.0578652Z Version: 20261129.15.1
+2026-12-13T21:07:59.0579329Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-13T21:07:59.0580537Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+2026-12-13T21:07:59.0581152Z ##[endgroup]
+2026-12-13T21:07:59.0581851Z ##[group]GITHUB_TOKEN Permissions
+2026-12-13T21:07:59.0583844Z Contents: read
+2026-12-13T21:07:59.0584205Z Metadata: read
+2026-12-13T21:07:59.0584797Z ##[endgroup]
+2026-12-13T21:07:59.0586233Z Secret source: Actions
+2026-12-13T21:07:59.0586860Z Cache mode: write
+2026-12-13T21:07:59.0587488Z Prepare workflow directory
+2026-12-13T21:07:59.0946978Z Prepare all required actions
+2026-12-13T21:07:59.0995694Z Getting action download info
+2026-12-13T21:07:59.4836525Z Download action repository 'github/gh-aw-actions@77d9990c6365a3aec005be071518ac236abafce5' (SHA:77d9990c6365a3aec005be071518ac236abafce5)
+2026-12-13T21:08:00.1046515Z Download action repository 'actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333' (SHA:9000827ccba6bdab643e8b6fd33ac0654aef8333)
+2026-12-13T21:08:00.5391141Z Download action repository 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+2026-12-13T21:08:00.5638227Z Download action repository 'actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce' (SHA:8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce)
+2026-12-13T21:08:00.9519236Z Download action repository 'actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3' (SHA:3a2844b7e9c422d3c10d287c895573f7108da1b3)
+2026-12-13T21:08:01.2615566Z Download action repository 'actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9' (SHA:cf430e030ddbb5b0abf93d22962f4752f3646cd9)
+2026-12-13T21:08:01.4585935Z Complete job name: detection

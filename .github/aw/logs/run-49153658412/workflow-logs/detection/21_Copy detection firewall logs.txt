@@ -1,0 +1,27 @@
+﻿2026-12-13T19:34:45.2419745Z ##[group]Run bash "${RUNNER_TEMP}/gh-aw/actions/safe_copy.sh" tree /tmp/gh-aw/sandbox/firewall/logs /tmp/gh-aw/threat-detection/sandbox/firewall/logs
+2026-12-13T19:34:45.2421625Z [36;1mbash "${RUNNER_TEMP}/gh-aw/actions/safe_copy.sh" tree /tmp/gh-aw/sandbox/firewall/logs /tmp/gh-aw/threat-detection/sandbox/firewall/logs[0m
+2026-12-13T19:34:45.2423386Z [36;1mbash "${RUNNER_TEMP}/gh-aw/actions/safe_copy.sh" tree /tmp/gh-aw/sandbox/firewall/audit /tmp/gh-aw/threat-detection/sandbox/firewall/audit[0m
+2026-12-13T19:34:45.2467982Z shell: /usr/bin/bash -e {0}
+2026-12-13T19:34:45.2468276Z env:
+2026-12-13T19:34:45.2468499Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T19:34:45.2468795Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T19:34:45.2469059Z   GH_AW_OTEL_METRICS: true
+2026-12-13T19:34:45.2469320Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T19:34:45.2470130Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49153658412,github.run_id=49153658412,gh-aw.engine.id=claude
+2026-12-13T19:34:45.2470973Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T19:34:45.2471246Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T19:34:45.2471511Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T19:34:45.2471796Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T19:34:45.2472116Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T19:34:45.2472374Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T19:34:45.2472666Z   GH_AW_NODE: /opt/runner-cache/externals/node24/bin/node
+2026-12-13T19:34:45.2473051Z   GITHUB_AW_OTEL_TRACE_ID: 31a259c6503147566348b9592f2720a0
+2026-12-13T19:34:45.2473421Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 8740425443586881
+2026-12-13T19:34:45.2473746Z   GITHUB_AW_OTEL_JOB_START_MS: 1797190429352
+2026-12-13T19:34:45.2474080Z   GH_AW_RUNTIME_TMP_DIR: /tmp/gh-aw-runtime-yi1TcM
+2026-12-13T19:34:45.2474412Z   GH_AW_RUNTIME_TMP_ID: 2049:8557984:1001
+2026-12-13T19:34:45.2474703Z   TMPDIR: /tmp/gh-aw-runtime-yi1TcM
+2026-12-13T19:34:45.2475139Z   AWF_TOKEN_USAGE_LOG: /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+2026-12-13T19:34:45.2475582Z ##[endgroup]
+2026-12-13T19:34:45.3847842Z safe_copy tree /tmp/gh-aw/sandbox/firewall/logs -> /tmp/gh-aw/threat-detection/sandbox/firewall/logs: copied 9 file(s); skipped 0 symlink(s), 0 special file(s), 0 existing, 0 excluded; refused 0
+2026-12-13T19:34:45.4632382Z safe_copy tree /tmp/gh-aw/sandbox/firewall/audit -> /tmp/gh-aw/threat-detection/sandbox/firewall/audit: copied 6 file(s); skipped 0 symlink(s), 0 special file(s), 0 existing, 0 excluded; refused 0

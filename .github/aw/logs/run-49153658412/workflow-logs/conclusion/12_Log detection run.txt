@@ -1,0 +1,51 @@
+﻿2026-12-13T19:35:37.8144211Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-13T19:35:37.8145882Z with:
+2026-12-13T19:35:37.8165299Z   github-token: ***
+2026-12-13T19:35:37.8169665Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'handle_detection_runs.cjs'));
+await main();
+
+2026-12-13T19:35:37.8176997Z   debug: false
+2026-12-13T19:35:37.8177962Z   user-agent: actions/github-script
+2026-12-13T19:35:37.8179651Z   result-encoding: json
+2026-12-13T19:35:37.8180590Z   retries: 0
+2026-12-13T19:35:37.8181573Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-13T19:35:37.8183050Z env:
+2026-12-13T19:35:37.8183896Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T19:35:37.8185057Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T19:35:37.8186114Z   GH_AW_OTEL_METRICS: true
+2026-12-13T19:35:37.8187280Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T19:35:37.8190043Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49153658412,github.run_id=49153658412,gh-aw.engine.id=claude
+2026-12-13T19:35:37.8193070Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T19:35:37.8200013Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T19:35:37.8201097Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T19:35:37.8205819Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T19:35:37.8210720Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T19:35:37.8213589Z   GH_AW_JOB_DISPLAY_NAMES: {"activation":"activation","agent":"agent","conclusion":"conclusion","detection":"detection","pre_activation":"pre_activation","safe_outputs":"safe_outputs"}
+2026-12-13T19:35:37.8217376Z   GH_AW_JOB_RESULTS: {"activation":{"result":"success"},"agent":{"result":"success"},"detection":{"result":"success"},"safe_outputs":{"result":"success"}}
+2026-12-13T19:35:37.8223228Z   GH_AW_JOB_TIMING_ELIGIBLE: {"activation":true,"agent":true,"conclusion":true,"detection":true,"pre_activation":true,"safe_outputs":true}
+2026-12-13T19:35:37.8225926Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T19:35:37.8227367Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-13T19:35:37.8229190Z   GITHUB_AW_OTEL_TRACE_ID: 31a259c6503147566348b9592f2720a0
+2026-12-13T19:35:37.8230590Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: a6f90e5aff565ec5
+2026-12-13T19:35:37.8231855Z   GITHUB_AW_OTEL_JOB_START_MS: 1797190529842
+2026-12-13T19:35:37.8233305Z   GH_AW_AGENT_OUTPUT: /tmp/gh-aw/agent_output.json
+2026-12-13T19:35:37.8234560Z   GH_AW_WORKFLOW_NAME: CI Failure Doctor
+2026-12-13T19:35:37.8236446Z   GH_AW_WORKFLOW_SOURCE: githubnext/agentics/workflows/ci-doctor.md@139fa09ef17cde4135e696ff8e7af09bc5ddfa6e
+2026-12-13T19:35:37.8240716Z   GH_AW_WORKFLOW_SOURCE_URL: https://github.com/githubnext/agentics/blob/139fa09ef17cde4135e696ff8e7af09bc5ddfa6e/workflows/ci-doctor.md
+2026-12-13T19:35:37.8246596Z   GH_AW_RUN_URL: https://github.com/Ikeh-Akinyemi/ci-doctor-lab/actions/runs/49153658412
+2026-12-13T19:35:37.8278819Z   GH_AW_DETECTION_CONCLUSION: success
+2026-12-13T19:35:37.8280041Z   GH_AW_DETECTION_REASON: 
+2026-12-13T19:35:37.8283661Z   GH_AW_DETECTION_THREAT_KINDS: 
+2026-12-13T19:35:37.8284930Z   GH_AW_DETECTION_MODELS: ["claude-sonnet-5-5"]
+2026-12-13T19:35:37.8287699Z   GH_AW_DETECTION_MODEL_NAMES_UNAVAILABLE: false
+2026-12-13T19:35:37.8288978Z   GH_AW_RUN_DETECTION: true
+2026-12-13T19:35:37.8291681Z ##[endgroup]
+2026-12-13T19:35:38.3202487Z Detection conclusion: success
+2026-12-13T19:35:38.3214992Z Detection category: detection_outcome_unknown
+2026-12-13T19:35:38.3219442Z Workflow name: CI Failure Doctor
+2026-12-13T19:35:38.3236669Z Run URL: https://github.com/Ikeh-Akinyemi/ci-doctor-lab/actions/runs/49153658412
+2026-12-13T19:35:38.3246469Z Detection did not produce a warning or failure, no issue comment needed

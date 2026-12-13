@@ -1,0 +1,68 @@
+﻿2026-12-13T20:44:06.0361135Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-13T20:44:06.0362388Z with:
+2026-12-13T20:44:06.0364756Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'generate_aw_info.cjs'));
+await main(core, context);
+
+2026-12-13T20:44:06.0371458Z   github-token: ***
+2026-12-13T20:44:06.0372208Z   debug: false
+2026-12-13T20:44:06.0372697Z   user-agent: actions/github-script
+2026-12-13T20:44:06.0373267Z   result-encoding: json
+2026-12-13T20:44:06.0373755Z   retries: 0
+2026-12-13T20:44:06.0374259Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-13T20:44:06.0374869Z env:
+2026-12-13T20:44:06.0375309Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T20:44:06.0375872Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T20:44:06.0376424Z   GH_AW_OTEL_METRICS: true
+2026-12-13T20:44:06.0377024Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T20:44:06.0378492Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49161433989,github.run_id=49161433989,gh-aw.engine.id=claude
+2026-12-13T20:44:06.0379983Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T20:44:06.0380528Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T20:44:06.0381056Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T20:44:06.0381859Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T20:44:06.0382523Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T20:44:06.0383097Z   GH_AW_MAX_DAILY_AI_CREDITS: 5000
+2026-12-13T20:44:06.0383671Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T20:44:06.0384424Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-13T20:44:06.0385350Z   GITHUB_AW_OTEL_TRACE_ID: 2870f149c5350c2e17db32c555b2a58c
+2026-12-13T20:44:06.0386081Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 02a2a2612dae6fc1
+2026-12-13T20:44:06.0386749Z   GITHUB_AW_OTEL_JOB_START_MS: 1797194645957
+2026-12-13T20:44:06.0387349Z   GH_AW_INFO_ENGINE_ID: claude
+2026-12-13T20:44:06.0387900Z   GH_AW_INFO_ENGINE_NAME: Claude Code
+2026-12-13T20:44:06.0388495Z   GH_AW_INFO_MODEL: claude-sonnet-5-5
+2026-12-13T20:44:06.0389079Z   GH_AW_INFO_VERSION: 2.1.332
+2026-12-13T20:44:06.0389628Z   GH_AW_INFO_AGENT_VERSION: 2.1.332
+2026-12-13T20:44:06.0390202Z   GH_AW_INFO_CLI_VERSION: v1.4.8
+2026-12-13T20:44:06.0391883Z   GH_AW_INFO_WORKFLOW_NAME: CI Failure Doctor
+2026-12-13T20:44:06.0392971Z   GH_AW_INFO_WORKFLOW_ID: Ikeh-Akinyemi/ci-doctor-lab/.github/workflows/ci-doctor.lock.yml@refs/heads/main
+2026-12-13T20:44:06.0394109Z   GH_AW_INFO_WORKFLOW_SHA: 92e9e0c2ae22bfa3586ee98e3400aafdf3dff41a
+2026-12-13T20:44:06.0394870Z   GH_AW_INFO_EXPERIMENTAL: false
+2026-12-13T20:44:06.0395458Z   GH_AW_INFO_SUPPORTS_TOOLS_ALLOWLIST: true
+2026-12-13T20:44:06.0396070Z   GH_AW_INFO_STAGED: false
+2026-12-13T20:44:06.0396613Z   GH_AW_INFO_ALLOWED_DOMAINS: ["defaults"]
+2026-12-13T20:44:06.0397245Z   GH_AW_INFO_FIREWALL_ENABLED: true
+2026-12-13T20:44:06.0397825Z   GH_AW_INFO_AWF_VERSION: v0.29.23
+2026-12-13T20:44:06.0398385Z   GH_AW_INFO_AWMG_VERSION: 
+2026-12-13T20:44:06.0398922Z   GH_AW_INFO_FIREWALL_TYPE: squid
+2026-12-13T20:44:06.0399500Z   GH_AW_INFO_AGENT_RUNTIME: 
+2026-12-13T20:44:06.0400487Z   GH_AW_INFO_MODEL_CONFIG: {"routing":{"enabled":false},"models":{"allowed":[],"blocked":[]},"max_ai_credits_source":"default"}
+2026-12-13T20:44:06.0401535Z   GH_AW_INFO_MAX_AI_CREDITS: 1000
+2026-12-13T20:44:06.0402741Z   GH_AW_INFO_FRONTMATTER_SOURCE: githubnext/agentics/workflows/ci-doctor.md@139fa09ef17cde4135e696ff8e7af09bc5ddfa6e
+2026-12-13T20:44:06.0403847Z   GH_AW_INFO_BODY_MODIFIED: false
+2026-12-13T20:44:06.0404416Z   GH_AW_COMPILED_STRICT: true
+2026-12-13T20:44:06.0404947Z ##[endgroup]
+2026-12-13T20:44:06.3257566Z Starting context variable validation...
+2026-12-13T20:44:06.3276513Z ✓ github.event.repository.id is valid: 1495287833
+2026-12-13T20:44:06.3279734Z ✓ github.event.sender.id is valid: 60588809
+2026-12-13T20:44:06.3283820Z ✓ github.event.workflow_run.id is valid: 49161407327
+2026-12-13T20:44:06.3285619Z Validated 3 context variables
+2026-12-13T20:44:06.3287288Z ✅ All context variables validated successfully
+2026-12-13T20:44:06.3290370Z Lockdown mode not explicitly enabled, skipping validation
+2026-12-13T20:44:06.3292700Z Repository visibility: unknown
+2026-12-13T20:44:06.3294173Z Compiled with strict mode: true
+2026-12-13T20:44:06.3450635Z Generated model overrides at: /tmp/gh-aw/models.json
+2026-12-13T20:44:06.3527177Z Generated aw_info.json at: /tmp/gh-aw/aw_info.json
+2026-12-13T20:44:06.3528432Z Generated workflow overview in step summary

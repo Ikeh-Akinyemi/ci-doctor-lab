@@ -1,0 +1,37 @@
+﻿2026-12-13T20:32:52.0325064Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-13T20:32:52.0327359Z with:
+2026-12-13T20:32:52.0337735Z   github-token: ***
+2026-12-13T20:32:52.0354483Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'check_membership.cjs'));
+await main();
+
+2026-12-13T20:32:52.0357159Z   debug: false
+2026-12-13T20:32:52.0358271Z   user-agent: actions/github-script
+2026-12-13T20:32:52.0358873Z   result-encoding: json
+2026-12-13T20:32:52.0359381Z   retries: 0
+2026-12-13T20:32:52.0359933Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-13T20:32:52.0360797Z env:
+2026-12-13T20:32:52.0361286Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T20:32:52.0363265Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T20:32:52.0363843Z   GH_AW_OTEL_METRICS: true
+2026-12-13T20:32:52.0364460Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T20:32:52.0365967Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49160261017,github.run_id=49160261017,gh-aw.engine.id=claude
+2026-12-13T20:32:52.0367792Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T20:32:52.0369852Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T20:32:52.0372340Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T20:32:52.0374278Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T20:32:52.0376727Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T20:32:52.0377393Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T20:32:52.0378444Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-13T20:32:52.0379611Z   GITHUB_AW_OTEL_TRACE_ID: daea65878f8d6863b3c10e6d5c141a1c
+2026-12-13T20:32:52.0383016Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 89f80ff0f8d7bcdd
+2026-12-13T20:32:52.0383904Z   GITHUB_AW_OTEL_JOB_START_MS: 1797193971981
+2026-12-13T20:32:52.0384681Z   GH_AW_REQUIRED_ROLES: admin,maintainer,write
+2026-12-13T20:32:52.0385370Z ##[endgroup]
+2026-12-13T20:32:52.5647611Z Checking if user '0xull' has required permissions for Ikeh-Akinyemi/ci-doctor-lab
+2026-12-13T20:32:52.5662455Z Required permissions: admin, maintainer, write
+2026-12-13T20:32:52.5665071Z Repository permission level: write
+2026-12-13T20:32:52.5670146Z ✅ User has write access to repository

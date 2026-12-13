@@ -1,0 +1,40 @@
+﻿2026-12-13T20:44:15.3131581Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-13T20:44:15.3133439Z with:
+2026-12-13T20:44:15.3141027Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'check_version_updates.cjs'));
+await main();
+
+2026-12-13T20:44:15.3154577Z   github-token: ***
+2026-12-13T20:44:15.3158856Z   debug: false
+2026-12-13T20:44:15.3159808Z   user-agent: actions/github-script
+2026-12-13T20:44:15.3160884Z   result-encoding: json
+2026-12-13T20:44:15.3162003Z   retries: 0
+2026-12-13T20:44:15.3162959Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-13T20:44:15.3164918Z env:
+2026-12-13T20:44:15.3165784Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T20:44:15.3166815Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T20:44:15.3167819Z   GH_AW_OTEL_METRICS: true
+2026-12-13T20:44:15.3168866Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T20:44:15.3171553Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49161433989,github.run_id=49161433989,gh-aw.engine.id=claude
+2026-12-13T20:44:15.3174513Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T20:44:15.3207740Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T20:44:15.3208796Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T20:44:15.3209882Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T20:44:15.3211061Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T20:44:15.3212384Z   GH_AW_MAX_DAILY_AI_CREDITS: 5000
+2026-12-13T20:44:15.3213435Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T20:44:15.3215362Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-13T20:44:15.3217074Z   GITHUB_AW_OTEL_TRACE_ID: 2870f149c5350c2e17db32c555b2a58c
+2026-12-13T20:44:15.3218399Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 02a2a2612dae6fc1
+2026-12-13T20:44:15.3219622Z   GITHUB_AW_OTEL_JOB_START_MS: 1797194645957
+2026-12-13T20:44:15.3220746Z   GH_AW_COMPILED_VERSION: v1.4.8
+2026-12-13T20:44:15.3221964Z   GH_AW_HAS_SAFE_OUTPUTS: true
+2026-12-13T20:44:15.3223025Z   GH_AW_BLOCKED_VERSION_REPORT_AS_ISSUE: true
+2026-12-13T20:44:15.3224273Z   GH_AW_WORKFLOW_NAME: CI Failure Doctor
+2026-12-13T20:44:15.3225318Z ##[endgroup]
+2026-12-13T20:44:15.5275438Z Checking compile-agentic version: v1.4.8
+2026-12-13T20:44:15.5467995Z Fetching update configuration from: https://raw.githubusercontent.com/github/gh-aw-actions/main/.github/aw/compat.json
+2026-12-13T20:44:15.6358022Z ✅ Version check passed: v1.4.8

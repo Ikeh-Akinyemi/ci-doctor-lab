@@ -1,0 +1,102 @@
+﻿2026-12-13T20:44:07.3756787Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-13T20:44:07.3757683Z with:
+2026-12-13T20:44:07.3762245Z   github-token: ***
+2026-12-13T20:44:07.3764535Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'check_daily_aic_workflow_guardrail.cjs'));
+await main();
+
+2026-12-13T20:44:07.3800020Z   debug: false
+2026-12-13T20:44:07.3800596Z   user-agent: actions/github-script
+2026-12-13T20:44:07.3801185Z   result-encoding: json
+2026-12-13T20:44:07.3801888Z   retries: 0
+2026-12-13T20:44:07.3802455Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-13T20:44:07.3803092Z env:
+2026-12-13T20:44:07.3803537Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T20:44:07.3804099Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T20:44:07.3804646Z   GH_AW_OTEL_METRICS: true
+2026-12-13T20:44:07.3805216Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T20:44:07.3806742Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49161433989,github.run_id=49161433989,gh-aw.engine.id=claude
+2026-12-13T20:44:07.3808322Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T20:44:07.3808873Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T20:44:07.3809812Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T20:44:07.3810514Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T20:44:07.3811169Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T20:44:07.3811879Z   GH_AW_MAX_DAILY_AI_CREDITS: 5000
+2026-12-13T20:44:07.3812449Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T20:44:07.3813210Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-13T20:44:07.3814164Z   GITHUB_AW_OTEL_TRACE_ID: 2870f149c5350c2e17db32c555b2a58c
+2026-12-13T20:44:07.3814910Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 02a2a2612dae6fc1
+2026-12-13T20:44:07.3815596Z   GITHUB_AW_OTEL_JOB_START_MS: 1797194645957
+2026-12-13T20:44:07.3816231Z   GH_AW_WORKFLOW_NAME: CI Failure Doctor
+2026-12-13T20:44:07.3816836Z   GH_AW_WORKFLOW_ID: ci-doctor
+2026-12-13T20:44:07.3817647Z   GH_AW_RUN_URL: https://github.com/Ikeh-Akinyemi/ci-doctor-lab/actions/runs/49161433989
+2026-12-13T20:44:07.3818561Z   GH_AW_WORKFLOW_DISPATCH_AW_CONTEXT: 
+2026-12-13T20:44:07.3819172Z   GH_AW_HAS_SLASH_COMMAND: false
+2026-12-13T20:44:07.3819749Z   GH_AW_HAS_LABEL_COMMAND: false
+2026-12-13T20:44:07.3824499Z   GH_AW_GITHUB_TOKEN: ***
+2026-12-13T20:44:07.3825052Z   GH_AW_MAX_AI_CREDITS: 1000
+2026-12-13T20:44:07.3825576Z ##[endgroup]
+2026-12-13T20:44:07.5666294Z [daily-workflow-aic] Resolved daily AIC guardrail limits: {"dailyAICThreshold":5000,"perRunMaxAICredits":1000,"perRunFallbackAvailable":true}
+2026-12-13T20:44:07.8924693Z [daily-workflow-aic] Started authoritative AIC scan: {"repository":"Ikeh-Akinyemi/ci-doctor-lab","currentRunId":49161433989,"workflowId":452511833,"fallbackAIC":1000}
+2026-12-13T20:44:07.8934278Z [daily-workflow-aic] Loaded scan observations: {"workflowId":452511833,"cachedEntries":0}
+2026-12-13T20:44:08.2082135Z [daily-workflow-aic] Listed workflow run candidates: {"page":1,"lookupMode":"workflow_id","sourceRunCount":8,"returnedRunCount":8}
+2026-12-13T20:44:08.2089933Z [daily-workflow-aic] Resolving run AIC: {"runId":49161196209,"runAttempt":1,"conclusion":"skipped","cacheHit":false}
+2026-12-13T20:44:08.4222602Z [daily-workflow-aic] Computed component AIC: {"runId":49161196209,"component":"agent","invocation":"top-level workflow","jobId":151230250397,"runAttempt":1,"conclusion":"skipped","aic":0,"reason":"job_skipped"}
+2026-12-13T20:44:08.4229566Z [daily-workflow-aic] Computed component AIC: {"runId":49161196209,"component":"detection","invocation":"top-level workflow","jobId":151230250535,"runAttempt":1,"conclusion":"skipped","aic":0,"reason":"job_skipped"}
+2026-12-13T20:44:08.4234239Z [daily-workflow-aic] Computed run AIC: {"runId":49161196209,"aic":0,"reason":"all_billable_jobs_skipped"}
+2026-12-13T20:44:08.4239621Z [daily-workflow-aic] Computed run AIC: {"runId":49161196209,"aic":0,"reason":"artifact_accounting"}
+2026-12-13T20:44:08.4243832Z [daily-workflow-aic] Resolving run AIC: {"runId":49160261017,"runAttempt":1,"conclusion":"success","cacheHit":false}
+2026-12-13T20:44:09.0230427Z [daily-workflow-aic] Listed workflow artifacts: {"runId":49160261017,"artifactCount":8,"artifacts":[{"id":16695672770,"name":"usage","expired":false},{"id":16695637491,"name":"safe-outputs-items","expired":false},{"id":16695247615,"name":"detection","expired":false},{"id":16695755919,"name":"agent","expired":false},{"id":16694973454,"name":"agent-output-fallback","expired":false},{"id":16695024713,"name":"activation","expired":false},{"id":16695845860,"name":"info","expired":false},{"id":16695876044,"name":"aic-usage-scan-v2","expired":false}]}
+2026-12-13T20:44:09.0484411Z [daily-workflow-aic] Selected guardrail artifact: {"runId":49160261017,"artifactId":16695672770,"artifactName":"usage"}
+2026-12-13T20:44:09.5033492Z [daily-workflow-aic] Downloaded guardrail artifact: {"runId":49160261017,"artifactId":16695672770,"artifactName":"usage","downloadPath":"/tmp/gh-aw-daily-guardrail-49160261017-HMgF4W","usageJSONLFiles":["/tmp/gh-aw-daily-guardrail-49160261017-HMgF4W/aw_session.jsonl","/tmp/gh-aw-daily-guardrail-49160261017-HMgF4W/github_rate_limits.jsonl","/tmp/gh-aw-daily-guardrail-49160261017-HMgF4W/agent/token_usage.jsonl","/tmp/gh-aw-daily-guardrail-49160261017-HMgF4W/detection/token_usage.jsonl"]}
+2026-12-13T20:44:09.5057528Z [daily-workflow-aic] Inspected component accounting: {"runId":49160261017,"component":"agent","jobId":151227565088,"runAttempt":1,"conclusion":"success","candidates":[{"file":"agent/token_usage.jsonl","state":"non-empty"},{"file":"agent_usage.jsonl","state":"missing"},{"file":"agent_usage.json","state":"non-empty"}]}
+2026-12-13T20:44:09.5076159Z [daily-workflow-aic] Computed component AIC: {"runId":49160261017,"component":"agent","jobId":151227565088,"runAttempt":1,"conclusion":"success","aic":14.067379999999998,"reason":"accounting_file","source":"agent/token_usage.jsonl"}
+2026-12-13T20:44:09.5099601Z [daily-workflow-aic] Inspected component accounting: {"runId":49160261017,"component":"detection","jobId":151228168319,"runAttempt":1,"conclusion":"success","candidates":[{"file":"detection/token_usage.jsonl","state":"non-empty"},{"file":"detection_usage.jsonl","state":"missing"}]}
+2026-12-13T20:44:09.5121427Z [daily-workflow-aic] Computed component AIC: {"runId":49160261017,"component":"detection","jobId":151228168319,"runAttempt":1,"conclusion":"success","aic":9.25565,"reason":"accounting_file","source":"detection/token_usage.jsonl"}
+2026-12-13T20:44:09.5126492Z [daily-workflow-aic] Computed covered component total: {"runId":49160261017,"aic":23.323029999999996}
+2026-12-13T20:44:09.5130491Z [daily-workflow-aic] Computed run AIC from artifact: {"runId":49160261017,"artifactId":16695672770,"aic":23.323029999999996,"reason":"covered_components"}
+2026-12-13T20:44:09.5134445Z [daily-workflow-aic] Computed run AIC: {"runId":49160261017,"aic":23.323029999999996,"reason":"artifact_accounting"}
+2026-12-13T20:44:09.5137573Z [daily-workflow-aic] Resolving run AIC: {"runId":49160080874,"runAttempt":1,"conclusion":"skipped","cacheHit":false}
+2026-12-13T20:44:09.7296585Z [daily-workflow-aic] Computed component AIC: {"runId":49160080874,"component":"detection","invocation":"top-level workflow","jobId":151226655505,"runAttempt":1,"conclusion":"skipped","aic":0,"reason":"job_skipped"}
+2026-12-13T20:44:09.7304909Z [daily-workflow-aic] Computed component AIC: {"runId":49160080874,"component":"agent","invocation":"top-level workflow","jobId":151226655585,"runAttempt":1,"conclusion":"skipped","aic":0,"reason":"job_skipped"}
+2026-12-13T20:44:09.7327812Z [daily-workflow-aic] Computed run AIC: {"runId":49160080874,"aic":0,"reason":"all_billable_jobs_skipped"}
+2026-12-13T20:44:09.7331118Z [daily-workflow-aic] Computed run AIC: {"runId":49160080874,"aic":0,"reason":"artifact_accounting"}
+2026-12-13T20:44:09.7336150Z [daily-workflow-aic] Resolving run AIC: {"runId":49159447971,"runAttempt":1,"conclusion":"skipped","cacheHit":false}
+2026-12-13T20:44:09.9207095Z [daily-workflow-aic] Computed component AIC: {"runId":49159447971,"component":"detection","invocation":"top-level workflow","jobId":151224630620,"runAttempt":1,"conclusion":"skipped","aic":0,"reason":"job_skipped"}
+2026-12-13T20:44:09.9215347Z [daily-workflow-aic] Computed component AIC: {"runId":49159447971,"component":"agent","invocation":"top-level workflow","jobId":151224665298,"runAttempt":1,"conclusion":"skipped","aic":0,"reason":"job_skipped"}
+2026-12-13T20:44:09.9228051Z [daily-workflow-aic] Computed run AIC: {"runId":49159447971,"aic":0,"reason":"all_billable_jobs_skipped"}
+2026-12-13T20:44:09.9231296Z [daily-workflow-aic] Computed run AIC: {"runId":49159447971,"aic":0,"reason":"artifact_accounting"}
+2026-12-13T20:44:09.9234920Z [daily-workflow-aic] Resolving run AIC: {"runId":49159355754,"runAttempt":1,"conclusion":"skipped","cacheHit":false}
+2026-12-13T20:44:10.1105127Z [daily-workflow-aic] Computed component AIC: {"runId":49159355754,"component":"detection","invocation":"top-level workflow","jobId":151224340894,"runAttempt":1,"conclusion":"skipped","aic":0,"reason":"job_skipped"}
+2026-12-13T20:44:10.1113609Z [daily-workflow-aic] Computed component AIC: {"runId":49159355754,"component":"agent","invocation":"top-level workflow","jobId":151224376230,"runAttempt":1,"conclusion":"skipped","aic":0,"reason":"job_skipped"}
+2026-12-13T20:44:10.1119661Z [daily-workflow-aic] Computed run AIC: {"runId":49159355754,"aic":0,"reason":"all_billable_jobs_skipped"}
+2026-12-13T20:44:10.1130683Z [daily-workflow-aic] Computed run AIC: {"runId":49159355754,"aic":0,"reason":"artifact_accounting"}
+2026-12-13T20:44:10.1134446Z [daily-workflow-aic] Resolving run AIC: {"runId":49153658412,"runAttempt":1,"conclusion":"success","cacheHit":false}
+2026-12-13T20:44:11.3049506Z [daily-workflow-aic] Listed workflow artifacts: {"runId":49153658412,"artifactCount":8,"artifacts":[{"id":16692947819,"name":"usage","expired":false},{"id":16692074030,"name":"safe-outputs-items","expired":false},{"id":16692469516,"name":"detection","expired":false},{"id":16692991091,"name":"agent","expired":false},{"id":16692791784,"name":"agent-output-fallback","expired":false},{"id":16692647988,"name":"activation","expired":false},{"id":16693076568,"name":"info","expired":false},{"id":16693141104,"name":"aic-usage-scan-v2","expired":false}]}
+2026-12-13T20:44:11.3060615Z [daily-workflow-aic] Selected guardrail artifact: {"runId":49153658412,"artifactId":16692947819,"artifactName":"usage"}
+2026-12-13T20:44:11.8447041Z [daily-workflow-aic] Downloaded guardrail artifact: {"runId":49153658412,"artifactId":16692947819,"artifactName":"usage","downloadPath":"/tmp/gh-aw-daily-guardrail-49153658412-yjGydZ","usageJSONLFiles":["/tmp/gh-aw-daily-guardrail-49153658412-yjGydZ/aw_session.jsonl","/tmp/gh-aw-daily-guardrail-49153658412-yjGydZ/github_rate_limits.jsonl","/tmp/gh-aw-daily-guardrail-49153658412-yjGydZ/agent/token_usage.jsonl","/tmp/gh-aw-daily-guardrail-49153658412-yjGydZ/detection/token_usage.jsonl"]}
+2026-12-13T20:44:11.8467882Z [daily-workflow-aic] Inspected component accounting: {"runId":49153658412,"component":"agent","jobId":151206348861,"runAttempt":1,"conclusion":"success","candidates":[{"file":"agent/token_usage.jsonl","state":"non-empty"},{"file":"agent_usage.jsonl","state":"missing"},{"file":"agent_usage.json","state":"non-empty"}]}
+2026-12-13T20:44:11.8504090Z [daily-workflow-aic] Computed component AIC: {"runId":49153658412,"component":"agent","jobId":151206348861,"runAttempt":1,"conclusion":"success","aic":12.25661,"reason":"accounting_file","source":"agent/token_usage.jsonl"}
+2026-12-13T20:44:11.8514759Z [daily-workflow-aic] Inspected component accounting: {"runId":49153658412,"component":"detection","jobId":151207073992,"runAttempt":1,"conclusion":"success","candidates":[{"file":"detection/token_usage.jsonl","state":"non-empty"},{"file":"detection_usage.jsonl","state":"missing"}]}
+2026-12-13T20:44:11.8526873Z [daily-workflow-aic] Computed component AIC: {"runId":49153658412,"component":"detection","jobId":151207073992,"runAttempt":1,"conclusion":"success","aic":9.291640000000001,"reason":"accounting_file","source":"detection/token_usage.jsonl"}
+2026-12-13T20:44:11.8535012Z [daily-workflow-aic] Computed covered component total: {"runId":49153658412,"aic":21.548250000000003}
+2026-12-13T20:44:11.8539949Z [daily-workflow-aic] Computed run AIC from artifact: {"runId":49153658412,"artifactId":16692947819,"aic":21.548250000000003,"reason":"covered_components"}
+2026-12-13T20:44:11.8543990Z [daily-workflow-aic] Computed run AIC: {"runId":49153658412,"aic":21.548250000000003,"reason":"artifact_accounting"}
+2026-12-13T20:44:11.8547337Z [daily-workflow-aic] Resolving run AIC: {"runId":49140775099,"runAttempt":1,"conclusion":"skipped","cacheHit":false}
+2026-12-13T20:44:11.8552153Z [daily-workflow-aic] Computed component AIC: {"runId":49140775099,"component":"detection","invocation":"top-level workflow","jobId":151164963846,"runAttempt":1,"conclusion":"skipped","aic":0,"reason":"job_skipped"}
+2026-12-13T20:44:11.8557945Z [daily-workflow-aic] Computed component AIC: {"runId":49140775099,"component":"agent","invocation":"top-level workflow","jobId":151164991517,"runAttempt":1,"conclusion":"skipped","aic":0,"reason":"job_skipped"}
+2026-12-13T20:44:11.8562418Z [daily-workflow-aic] Computed run AIC: {"runId":49140775099,"aic":0,"reason":"all_billable_jobs_skipped"}
+2026-12-13T20:44:11.8565299Z [daily-workflow-aic] Computed run AIC: {"runId":49140775099,"aic":0,"reason":"artifact_accounting"}
+2026-12-13T20:44:11.8568360Z [daily-workflow-aic] Resolving run AIC: {"runId":49139848672,"runAttempt":1,"conclusion":"skipped","cacheHit":false}
+2026-12-13T20:44:11.8572965Z [daily-workflow-aic] Computed component AIC: {"runId":49139848672,"component":"agent","invocation":"top-level workflow","jobId":151161989502,"runAttempt":1,"conclusion":"skipped","aic":0,"reason":"job_skipped"}
+2026-12-13T20:44:11.8578633Z [daily-workflow-aic] Computed component AIC: {"runId":49139848672,"component":"detection","invocation":"top-level workflow","jobId":151161989621,"runAttempt":1,"conclusion":"skipped","aic":0,"reason":"job_skipped"}
+2026-12-13T20:44:11.8583053Z [daily-workflow-aic] Computed run AIC: {"runId":49139848672,"aic":0,"reason":"all_billable_jobs_skipped"}
+2026-12-13T20:44:11.8585849Z [daily-workflow-aic] Computed run AIC: {"runId":49139848672,"aic":0,"reason":"artifact_accounting"}
+2026-12-13T20:44:11.8589092Z [daily-workflow-aic] Persisted scan observations: {"cachePath":"/tmp/gh-aw/agentic-workflow-usage-scan-v2.jsonl","entries":8}
+2026-12-13T20:44:11.8592525Z [daily-workflow-aic] Completed authoritative AIC scan: {"candidateRuns":8,"countedRuns":8,"cacheHits":0}
+2026-12-13T20:44:11.8597706Z [daily-workflow-aic] Completed AIC inspection window: {"candidateRunsCount":8,"inspectedRunsCount":8,"countedRunIds":[49161196209,49160261017,49160080874,49159447971,49159355754,49153658412,49140775099,49139848672],"currentAIC":44.87128,"threshold":5000,"exceeded":false}
+2026-12-13T20:44:11.8602912Z [daily-workflow-aic] Daily AIC business API requests: {"requests":14,"cacheHits":0}
+2026-12-13T20:44:11.8604991Z Daily workflow AIC guardrail not exceeded (44.87128/5000).

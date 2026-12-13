@@ -1,0 +1,421 @@
+{
+  "schema": "usage-activity-summary/v1",
+  "firewall": {
+    "total_requests": 26,
+    "allowed_requests": 26,
+    "blocked_requests": 0,
+    "allowed_domains": [
+      "api.anthropic.com:443",
+      "api.github.com:443"
+    ],
+    "blocked_domains": [],
+    "requests_by_domain": {
+      "api.github.com:443": {
+        "allowed": 14,
+        "blocked": 0
+      },
+      "api.anthropic.com:443": {
+        "allowed": 12,
+        "blocked": 0
+      }
+    }
+  },
+  "gateway": {
+    "total_calls": 6,
+    "failed_calls": 0,
+    "total_input_size": 2276,
+    "total_output_size": 0,
+    "avg_input_size": 379,
+    "avg_output_size": 0,
+    "max_input_size": 1803,
+    "max_output_size": 0,
+    "total_duration_ms": 0,
+    "max_duration_ms": 0,
+    "tool_calls": [
+      {
+        "tool_call_id": "call-1",
+        "timestamp": "2026-12-13T21:22:18.938Z",
+        "server_name": "github",
+        "tool_name": "search_repositories",
+        "request_size": 67,
+        "response_size": 0,
+        "duration_ms": 0,
+        "outcome": "incomplete"
+      },
+      {
+        "tool_call_id": "call-2",
+        "timestamp": "2026-12-13T21:22:19.396Z",
+        "server_name": "github",
+        "tool_name": "get_job_logs",
+        "request_size": 127,
+        "response_size": 0,
+        "duration_ms": 0,
+        "outcome": "incomplete"
+      },
+      {
+        "tool_call_id": "call-3",
+        "timestamp": "2026-12-13T21:22:19.641Z",
+        "server_name": "github",
+        "tool_name": "get_commit",
+        "request_size": 89,
+        "response_size": 0,
+        "duration_ms": 0,
+        "outcome": "incomplete"
+      },
+      {
+        "tool_call_id": "call-4",
+        "timestamp": "2026-12-13T21:22:20.283Z",
+        "server_name": "github",
+        "tool_name": "search_issues",
+        "request_size": 116,
+        "response_size": 0,
+        "duration_ms": 0,
+        "outcome": "incomplete"
+      },
+      {
+        "tool_call_id": "call-5",
+        "timestamp": "2026-12-13T21:22:27.412Z",
+        "server_name": "safeoutputs",
+        "tool_name": "create_issue",
+        "request_size": 1803,
+        "response_size": 0,
+        "duration_ms": 0,
+        "outcome": "incomplete"
+      },
+      {
+        "tool_call_id": "call-6",
+        "timestamp": "2026-12-13T21:22:31.348Z",
+        "server_name": "safeoutputs",
+        "tool_name": "noop",
+        "request_size": 74,
+        "response_size": 0,
+        "duration_ms": 0,
+        "outcome": "incomplete"
+      }
+    ],
+    "servers": [
+      {
+        "server_name": "github",
+        "request_count": 4,
+        "tool_call_count": 4,
+        "failed_calls": 0,
+        "total_input_size": 399,
+        "total_output_size": 0,
+        "max_input_size": 127,
+        "max_output_size": 0,
+        "total_duration_ms": 0,
+        "avg_input_size": 100,
+        "avg_output_size": 0,
+        "avg_duration_ms": 0
+      },
+      {
+        "server_name": "safeoutputs",
+        "request_count": 2,
+        "tool_call_count": 2,
+        "failed_calls": 0,
+        "total_input_size": 1877,
+        "total_output_size": 0,
+        "max_input_size": 1803,
+        "max_output_size": 0,
+        "total_duration_ms": 0,
+        "avg_input_size": 939,
+        "avg_output_size": 0,
+        "avg_duration_ms": 0
+      }
+    ],
+    "tools": [
+      {
+        "server_name": "github",
+        "tool_name": "get_commit",
+        "call_count": 1,
+        "failed_calls": 0,
+        "total_input_size": 89,
+        "total_output_size": 0,
+        "max_input_size": 89,
+        "max_output_size": 0,
+        "total_duration_ms": 0,
+        "max_duration_ms": 0,
+        "avg_input_size": 89,
+        "avg_output_size": 0,
+        "avg_duration_ms": 0
+      },
+      {
+        "server_name": "github",
+        "tool_name": "get_job_logs",
+        "call_count": 1,
+        "failed_calls": 0,
+        "total_input_size": 127,
+        "total_output_size": 0,
+        "max_input_size": 127,
+        "max_output_size": 0,
+        "total_duration_ms": 0,
+        "max_duration_ms": 0,
+        "avg_input_size": 127,
+        "avg_output_size": 0,
+        "avg_duration_ms": 0
+      },
+      {
+        "server_name": "github",
+        "tool_name": "search_issues",
+        "call_count": 1,
+        "failed_calls": 0,
+        "total_input_size": 116,
+        "total_output_size": 0,
+        "max_input_size": 116,
+        "max_output_size": 0,
+        "total_duration_ms": 0,
+        "max_duration_ms": 0,
+        "avg_input_size": 116,
+        "avg_output_size": 0,
+        "avg_duration_ms": 0
+      },
+      {
+        "server_name": "github",
+        "tool_name": "search_repositories",
+        "call_count": 1,
+        "failed_calls": 0,
+        "total_input_size": 67,
+        "total_output_size": 0,
+        "max_input_size": 67,
+        "max_output_size": 0,
+        "total_duration_ms": 0,
+        "max_duration_ms": 0,
+        "avg_input_size": 67,
+        "avg_output_size": 0,
+        "avg_duration_ms": 0
+      },
+      {
+        "server_name": "safeoutputs",
+        "tool_name": "create_issue",
+        "call_count": 1,
+        "failed_calls": 0,
+        "total_input_size": 1803,
+        "total_output_size": 0,
+        "max_input_size": 1803,
+        "max_output_size": 0,
+        "total_duration_ms": 0,
+        "max_duration_ms": 0,
+        "avg_input_size": 1803,
+        "avg_output_size": 0,
+        "avg_duration_ms": 0
+      },
+      {
+        "server_name": "safeoutputs",
+        "tool_name": "noop",
+        "call_count": 1,
+        "failed_calls": 0,
+        "total_input_size": 74,
+        "total_output_size": 0,
+        "max_input_size": 74,
+        "max_output_size": 0,
+        "total_duration_ms": 0,
+        "max_duration_ms": 0,
+        "avg_input_size": 74,
+        "avg_output_size": 0,
+        "avg_duration_ms": 0
+      }
+    ]
+  },
+  "integrity": {
+    "total_filtered": 1,
+    "filtered_server_counts": {
+      "github": 1
+    },
+    "filtered_tool_counts": {
+      "get_job_logs": 1
+    },
+    "filtered_reason_counts": {
+      "Resource 'resource:get_job_logs' has lower integrity than agent requires. The agent cannot read data with integrity below \"approved\".": 1
+    }
+  },
+  "working_set": {
+    "measurement_state": "measured",
+    "cumulative_input_tokens": 12,
+    "peak_input_tokens": 4,
+    "rebuild_excess_tokens": 8,
+    "invocations": 5,
+    "rebuild_factor": 3
+  },
+  "friction": {
+    "measurement_state": "statistical",
+    "canonical_unit": "aic",
+    "sources": [
+      "agent_token_usage",
+      "firewall",
+      "mcp_gateway"
+    ],
+    "total_events": 1,
+    "total_occurrences": 1,
+    "counted_occurrences": 1,
+    "suppressed_occurrences": 0,
+    "linked_invocations": 0,
+    "unattributed_occurrences": 0,
+    "cost": {
+      "aic": 2.393568,
+      "tokens": {
+        "input": 2,
+        "output": 434,
+        "cache_read": 24389,
+        "cache_write": 6861,
+        "reasoning": 0,
+        "total": 31686
+      },
+      "turns": 0,
+      "tool_calls": 1,
+      "latency_ms": 0
+    },
+    "total_run_aic": 11.96784,
+    "friction_ratio": 0.2,
+    "dimension_states": {
+      "aic": "statistical",
+      "tokens": "statistical",
+      "turns": "unavailable",
+      "tool_calls": "measured",
+      "latency_ms": "unavailable"
+    },
+    "uncertainty": {
+      "aic": {
+        "state": "statistical",
+        "method": "mean_invocation_apportionment",
+        "confidence": "low",
+        "sample_size": 5,
+        "basis": "AI credits of errored invocations (measured), of linked follow-up invocations (causal), or the mean healthy-invocation cost (statistical)",
+        "relative_error": 0.45070887752716043,
+        "confidence_level": 0.95,
+        "lower_bound": 0.27911540073273666,
+        "upper_bound": 4.5080205992672635
+      },
+      "tokens": {
+        "state": "statistical",
+        "method": "mean_invocation_apportionment",
+        "confidence": "medium",
+        "sample_size": 5,
+        "basis": "token classes of the attributed invocations",
+        "relative_error": 0.05175741132677803,
+        "confidence_level": 0.95,
+        "lower_bound": 28471.628742811434,
+        "upper_bound": 34900.37125718856
+      },
+      "turns": {
+        "state": "unavailable",
+        "method": "none",
+        "confidence": "none",
+        "sample_size": 0,
+        "basis": "one additional turn per errored or retried model invocation"
+      },
+      "tool_calls": {
+        "state": "measured",
+        "method": "direct_record",
+        "confidence": "high",
+        "sample_size": 1,
+        "basis": "counted friction occurrences that consumed a tool call",
+        "relative_error": 0,
+        "lower_bound": 1,
+        "upper_bound": 1
+      },
+      "latency_ms": {
+        "state": "unavailable",
+        "method": "none",
+        "confidence": "none",
+        "sample_size": 1,
+        "basis": "wall-clock duration recorded on the failing tool call or invocation"
+      }
+    },
+    "drivers": [
+      {
+        "driver": "integrity_filter",
+        "class": "integrity_filter",
+        "source": "mcp_gateway",
+        "events": 1,
+        "occurrences": 1,
+        "counted_occurrences": 1,
+        "suppressed_occurrences": 0,
+        "state": "statistical",
+        "cost": {
+          "aic": 2.393568,
+          "tokens": {
+            "input": 2,
+            "output": 434,
+            "cache_read": 24389,
+            "cache_write": 6861,
+            "reasoning": 0,
+            "total": 31686
+          },
+          "turns": 0,
+          "tool_calls": 1,
+          "latency_ms": 0
+        }
+      }
+    ],
+    "groups": [
+      {
+        "group_id": "integrity_filter",
+        "primary_source": "mcp_gateway",
+        "event_ids": [
+          "integrity_filter:get_job_logs"
+        ],
+        "total_occurrences": 1,
+        "counted_occurrences": 1,
+        "suppressed_occurrences": 0,
+        "rule": "highest-fidelity source owns overlapping occurrences; lower-fidelity sources contribute only their excess"
+      }
+    ],
+    "events": [
+      {
+        "id": "integrity_filter:get_job_logs",
+        "driver": "integrity_filter",
+        "source": "mcp_gateway",
+        "group_id": "integrity_filter",
+        "label": "get_job_logs",
+        "occurrences": 1,
+        "counted_occurrences": 1,
+        "suppressed_occurrences": 0,
+        "attribution_class": "statistically_estimated",
+        "state": "statistical",
+        "estimation_method": "mean_invocation_apportionment",
+        "dimension_states": {
+          "aic": "statistical",
+          "tokens": "statistical",
+          "turns": "unsupported",
+          "tool_calls": "measured",
+          "latency_ms": "unsupported"
+        },
+        "cost": {
+          "aic": 2.393568,
+          "tokens": {
+            "input": 2,
+            "output": 434,
+            "cache_read": 24389,
+            "cache_write": 6861,
+            "reasoning": 0,
+            "total": 31686
+          },
+          "turns": 0,
+          "tool_calls": 1,
+          "latency_ms": 0
+        },
+        "confidence": "low",
+        "lower_bound_aic": 0.27911540073273666,
+        "upper_bound_aic": 4.5080205992672635
+      }
+    ],
+    "unmeasured_drivers": [
+      {
+        "driver": "agent_api_error",
+        "reason": "no_occurrences"
+      },
+      {
+        "driver": "firewall_block",
+        "reason": "no_occurrences"
+      },
+      {
+        "driver": "mcp_tool_error",
+        "reason": "no_occurrences"
+      },
+      {
+        "driver": "session_tool_failure",
+        "reason": "source_unavailable:agent_session"
+      }
+    ]
+  }
+}

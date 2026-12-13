@@ -1,0 +1,50 @@
+﻿2026-12-13T21:06:10.9911033Z ##[group]Run actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+2026-12-13T21:06:10.9911563Z with:
+2026-12-13T21:06:10.9913684Z   script: const path = require('path');
+const actionsDir = path.join(process.env.RUNNER_TEMP, 'gh-aw', 'actions');
+const { setupGlobals } = require(path.join(actionsDir, 'setup_globals.cjs'));
+setupGlobals(core, github, context, exec, io, getOctokit);
+const { main } = require(path.join(actionsDir, 'check_workflow_timestamp_api.cjs'));
+await main();
+
+2026-12-13T21:06:10.9917831Z   github-token: ***
+2026-12-13T21:06:10.9918128Z   debug: false
+2026-12-13T21:06:10.9918429Z   user-agent: actions/github-script
+2026-12-13T21:06:10.9918780Z   result-encoding: json
+2026-12-13T21:06:10.9919063Z   retries: 0
+2026-12-13T21:06:10.9919378Z   retry-exempt-status-codes: 400,401,403,404,422
+2026-12-13T21:06:10.9919735Z env:
+2026-12-13T21:06:10.9920001Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T21:06:10.9920333Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T21:06:10.9920645Z   GH_AW_OTEL_METRICS: true
+2026-12-13T21:06:10.9921005Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T21:06:10.9921856Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49163766982,github.run_id=49163766982,gh-aw.engine.id=claude
+2026-12-13T21:06:10.9922721Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T21:06:10.9923048Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T21:06:10.9923588Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T21:06:10.9923948Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T21:06:10.9924327Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T21:06:10.9924659Z   GH_AW_MAX_DAILY_AI_CREDITS: 5000
+2026-12-13T21:06:10.9929853Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T21:06:10.9930466Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-13T21:06:10.9931027Z   GITHUB_AW_OTEL_TRACE_ID: cec7bcd7698ae2acd5aceb116f23a0ab
+2026-12-13T21:06:10.9931463Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: e49ee3f0b83f57bd
+2026-12-13T21:06:10.9931892Z   GITHUB_AW_OTEL_JOB_START_MS: 1797195962640
+2026-12-13T21:06:10.9932270Z   GH_AW_WORKFLOW_FILE: ci-doctor.lock.yml
+2026-12-13T21:06:10.9932863Z   GH_AW_CONTEXT_WORKFLOW_REF: Ikeh-Akinyemi/ci-doctor-lab/.github/workflows/ci-doctor.lock.yml@refs/heads/main
+2026-12-13T21:06:10.9933689Z ##[endgroup]
+2026-12-13T21:06:11.1431144Z Checking for stale lock file using frontmatter hash:
+2026-12-13T21:06:11.1435382Z   Source: .github/workflows/ci-doctor.md
+2026-12-13T21:06:11.1437102Z   Lock file: .github/workflows/ci-doctor.lock.yml
+2026-12-13T21:06:11.1439371Z Using immutable workflow revision from GITHUB_WORKFLOW_SHA: a362ce14cd011bb1b5ec562ca55b4e8ccc83326e
+2026-12-13T21:06:11.1440889Z Env workflow ref already identifies this workflow, skipping referenced_workflows API lookup
+2026-12-13T21:06:11.1442428Z GITHUB_WORKFLOW_REF: Ikeh-Akinyemi/ci-doctor-lab/.github/workflows/ci-doctor.lock.yml@refs/heads/main
+2026-12-13T21:06:11.1444473Z GH_AW_CONTEXT_WORKFLOW_REF: Ikeh-Akinyemi/ci-doctor-lab/.github/workflows/ci-doctor.lock.yml@refs/heads/main (available as env fallback)
+2026-12-13T21:06:11.1445907Z GITHUB_REPOSITORY: Ikeh-Akinyemi/ci-doctor-lab
+2026-12-13T21:06:11.1447127Z Resolved source repo: Ikeh-Akinyemi/ci-doctor-lab @ a362ce14cd011bb1b5ec562ca55b4e8ccc83326e
+2026-12-13T21:06:11.1450226Z Same-repo invocation: checking out Ikeh-Akinyemi/ci-doctor-lab @ a362ce14cd011bb1b5ec562ca55b4e8ccc83326e
+2026-12-13T21:06:11.5119213Z Frontmatter hash comparison:
+2026-12-13T21:06:11.5122263Z   Lock file hash:    3d53f1cd83b634a2e96eb504d6f26a8246d0978adf9cb06232a198466864a0cf
+2026-12-13T21:06:11.5125571Z   Recomputed hash:   3d53f1cd83b634a2e96eb504d6f26a8246d0978adf9cb06232a198466864a0cf
+2026-12-13T21:06:11.5128965Z   Status: ✅ Hashes match
+2026-12-13T21:06:11.5132794Z ✅ Lock file is up to date (hashes match)

@@ -1,0 +1,33 @@
+[2026-12-13T19:32:26.428Z] [INFO] [difc] Guard policy: {"allow-only":{"min-integrity":"approved","repos":"public"}}
+[2026-12-13T19:32:26.540Z] [INFO] [difc] Loaded discovered WASM guard from file: 00-github-guard.wasm
+[2026-12-13T19:32:27.191Z] [WARN] [difc] FORCED REPOS=PUBLIC: workflow repo Ikeh-Akinyemi/ci-doctor-lab is public or has invalid visibility — overriding allow-only scope to 'public' to prevent private data reads
+[2026-12-13T19:32:27.192Z] [INFO] [difc] Registered guard 'github'
+[2026-12-13T19:32:27.196Z] [DEBUG] [backend] GetOrLaunch called for server: github
+[2026-12-13T19:32:27.196Z] [INFO] [backend] Launching MCP backend server: server=github, command=docker, args=[run --rm -i -e NO_COLOR=... -e TERM=... -e PYTHONUNBUFFERED=... -e GITHUB_READ_ONLY=... -e GITHUB_TOOLSETS=cont... -e GITHUB_FEATURES=fiel... -e GITHUB_HOST=http... -e GITHUB_PERSONAL_ACCESS_TOKEN=ghs_... ghcr.io/github/github-mcp-server:v2.3.0]
+[2026-12-13T19:32:29.637Z] [INFO] [backend] [stderr] time=2026-12-13T19:32:29.608Z level=INFO msg="starting server" version=v2.3.0 host=https://github.com readOnly=true lockdownEnabled=false
+[2026-12-13T19:32:29.773Z] [INFO] [backend] [stderr] GitHub MCP Server running on stdio
+[2026-12-13T19:32:29.777Z] [INFO] [backend] [stderr] time=2026-12-13T19:32:29.777Z level=INFO msg="server run start"
+[2026-12-13T19:32:29.777Z] [INFO] [backend] [stderr] time=2026-12-13T19:32:29.777Z level=INFO msg="server connecting"
+[2026-12-13T19:32:29.788Z] [INFO] [backend] [stderr] time=2026-12-13T19:32:29.782Z level=INFO msg="server session connected" session_id=""
+[2026-12-13T19:32:29.794Z] [INFO] [backend] Successfully launched MCP backend server: server=github
+[2026-12-13T19:32:29.795Z] [INFO] [backend] Backend server info: name=github-mcp-server, version=v2.3.0
+[2026-12-13T19:32:29.849Z] [INFO] [backend] Successfully registered tools from github (took 2.652976957s)
+[2026-12-13T19:33:06.798Z] [INFO] [difc] Initializing guard session state: session=agent:9f42d55bb6d8, policy_source=server
+[2026-12-13T19:33:06.798Z] [INFO] [difc] Calling label_agent: session=agent:9f42d55bb6d8, guard=github, policy={"allow-only":{"repos":"public","min-integrity":"approved"}}
+[2026-12-13T19:33:06.802Z] [INFO] [difc] label_agent response: session=agent:9f42d55bb6d8, guard=github, response={"agent":{"secrecy":[],"integrity":["none:public","unapproved:public","approved:public"]},"difc_mode":"filter","normalized_policy":{"min-integrity":"approved","scope_kind":"Public"}}
+[2026-12-13T19:33:06.802Z] [INFO] [difc] Guard policy initialized: session=agent:9f42d55bb6d8, guard_policy.source=server, difc_mode=filter, guard_policy.normalized=map[min-integrity:approved scope_kind:public]
+[2026-12-13T19:33:06.807Z] [DEBUG] [backend] GetOrLaunchForSession called: server=github, session=agent:9f42d55bb6d8
+[2026-12-13T19:33:06.808Z] [INFO] [backend] Launching MCP backend server for session 'agent:9f42d55bb6d8': server=github for session 'agent:9f42d55bb6d8', command=docker, args=[run --rm -i -e NO_COLOR=... -e TERM=... -e PYTHONUNBUFFERED=... -e GITHUB_READ_ONLY=... -e GITHUB_TOOLSETS=cont... -e GITHUB_FEATURES=fiel... -e GITHUB_HOST=http... -e GITHUB_PERSONAL_ACCESS_TOKEN=ghs_... ghcr.io/github/github-mcp-server:v2.3.0]
+[2026-12-13T19:33:07.196Z] [INFO] [backend] [stderr] time=2026-12-13T19:33:07.195Z level=INFO msg="starting server" version=v2.3.0 host=https://github.com readOnly=true lockdownEnabled=false
+[2026-12-13T19:33:07.238Z] [INFO] [backend] [stderr] GitHub MCP Server running on stdio
+[2026-12-13T19:33:07.239Z] [INFO] [backend] [stderr] time=2026-12-13T19:33:07.237Z level=INFO msg="server run start"
+[2026-12-13T19:33:07.240Z] [INFO] [backend] [stderr] time=2026-12-13T19:33:07.237Z level=INFO msg="server connecting"
+[2026-12-13T19:33:07.240Z] [INFO] [backend] Successfully launched MCP backend server for session 'agent:9f42d55bb6d8': server=github for session 'agent:9f42d55bb6d8'
+[2026-12-13T19:33:07.240Z] [INFO] [backend] [stderr] time=2026-12-13T19:33:07.237Z level=INFO msg="server session connected" session_id=""
+[2026-12-13T19:33:08.012Z] [DEBUG] [backend] GetOrLaunchForSession called: server=github, session=agent:9f42d55bb6d8
+[2026-12-13T19:33:08.012Z] [DEBUG] [backend] GetOrLaunchForSession called: server=github, session=agent:9f42d55bb6d8
+[2026-12-13T19:33:08.013Z] [DEBUG] [backend] Reusing session connection: server=github, session=agent:9f42d55bb6d8
+[2026-12-13T19:33:08.013Z] [DEBUG] [backend] Reusing session connection: server=github, session=agent:9f42d55bb6d8
+[2026-12-13T19:33:08.592Z] [DEBUG] [backend] GetOrLaunchForSession called: server=github, session=agent:9f42d55bb6d8
+[2026-12-13T19:33:08.642Z] [DEBUG] [backend] Reusing session connection: server=github, session=agent:9f42d55bb6d8
+[2026-12-13T19:33:08.659Z] [INFO] [difc] [DIFC-FILTERED] {"server_id":"github","tool_name":"get_job_logs","description":"resource:get_job_logs","reason":"Resource 'resource:get_job_logs' has lower integrity than agent requires. The agent cannot read data with integrity below \"approved\".","secrecy_tags":[],"integrity_tags":["none:public"]}

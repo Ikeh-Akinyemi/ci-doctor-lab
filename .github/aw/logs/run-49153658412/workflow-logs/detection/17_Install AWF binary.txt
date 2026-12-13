@@ -1,0 +1,29 @@
+﻿2026-12-13T19:34:01.3569252Z ##[group]Run bash "${RUNNER_TEMP}/gh-aw/actions/install_awf_binary.sh" v0.29.23 --rootless
+2026-12-13T19:34:01.3569906Z [36;1mbash "${RUNNER_TEMP}/gh-aw/actions/install_awf_binary.sh" v0.29.23 --rootless[0m
+2026-12-13T19:34:01.3601130Z shell: /usr/bin/bash -e {0}
+2026-12-13T19:34:01.3601413Z env:
+2026-12-13T19:34:01.3601644Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T19:34:01.3601943Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T19:34:01.3602218Z   GH_AW_OTEL_METRICS: true
+2026-12-13T19:34:01.3602490Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T19:34:01.3603351Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49153658412,github.run_id=49153658412,gh-aw.engine.id=claude
+2026-12-13T19:34:01.3604222Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T19:34:01.3604501Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T19:34:01.3604763Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T19:34:01.3605065Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T19:34:01.3605416Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T19:34:01.3605687Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T19:34:01.3605993Z   GH_AW_NODE: /opt/runner-cache/externals/node24/bin/node
+2026-12-13T19:34:01.3606406Z   GITHUB_AW_OTEL_TRACE_ID: 31a259c6503147566348b9592f2720a0
+2026-12-13T19:34:01.3606795Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 8740425443586881
+2026-12-13T19:34:01.3607130Z   GITHUB_AW_OTEL_JOB_START_MS: 1797190429352
+2026-12-13T19:34:01.3607658Z ##[endgroup]
+2026-12-13T19:34:01.3791421Z Installing awf with checksum verification (version: v0.29.23, os: Linux, arch: x86_64)
+2026-12-13T19:34:01.4040302Z Downloading checksums from 'https://github.com/github/gh-aw-firewall/releases/download/v0.29.23/checksums.txt'...
+2026-12-13T19:34:01.7293451Z Node.js >= 20 detected (v24.22.3), using lightweight bundle...
+2026-12-13T19:34:01.7294944Z Downloading bundle from 'https://github.com/github/gh-aw-firewall/releases/download/v0.29.23/awf-bundle.js'...
+2026-12-13T19:34:02.0519575Z Verifying SHA256 checksum for awf-bundle.js...
+2026-12-13T19:34:02.0619971Z ✓ Checksum verification passed for awf-bundle.js
+2026-12-13T19:34:02.0722637Z ✓ Installed awf bundle to /home/runner/.local/lib/awf/awf-bundle.js
+2026-12-13T19:34:02.5740847Z 0.29.23
+2026-12-13T19:34:02.5832883Z ✓ AWF installation complete

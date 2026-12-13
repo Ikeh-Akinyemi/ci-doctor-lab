@@ -1,0 +1,50 @@
+﻿2026-12-13T20:58:18.1505682Z ##[group]Run github/gh-aw-actions/setup@77d9990c6365a3aec005be071518ac236abafce5
+2026-12-13T20:58:18.1506910Z with:
+2026-12-13T20:58:18.1507430Z   destination: /home/runner/work/_temp/gh-aw/actions
+2026-12-13T20:58:18.1508060Z   job-name: conclusion
+2026-12-13T20:58:18.1508556Z   trace-id: 48df2b489e939c95d78f285225804202
+2026-12-13T20:58:18.1509134Z   parent-span-id: 612e81a616cb9b0d
+2026-12-13T20:58:18.1509677Z   safe-output-artifact-client: false
+2026-12-13T20:58:18.1510392Z env:
+2026-12-13T20:58:18.1510833Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T20:58:18.1511366Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T20:58:18.1511884Z   GH_AW_OTEL_METRICS: true
+2026-12-13T20:58:18.1512384Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T20:58:18.1513747Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49162473743,github.run_id=49162473743,gh-aw.engine.id=claude
+2026-12-13T20:58:18.1515476Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T20:58:18.1516040Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T20:58:18.1516538Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T20:58:18.1517094Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T20:58:18.1517683Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T20:58:18.1518922Z   GH_AW_JOB_DISPLAY_NAMES: {"activation":"activation","agent":"agent","conclusion":"conclusion","detection":"detection","pre_activation":"pre_activation","safe_outputs":"safe_outputs"}
+2026-12-13T20:58:18.1520718Z   GH_AW_JOB_RESULTS: {"activation":{"result":"success"},"agent":{"result":"success"},"detection":{"result":"success"},"safe_outputs":{"result":"success"}}
+2026-12-13T20:58:18.1522278Z   GH_AW_JOB_TIMING_ELIGIBLE: {"activation":true,"agent":true,"conclusion":true,"detection":true,"pre_activation":true,"safe_outputs":true}
+2026-12-13T20:58:18.1523329Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T20:58:18.1524085Z   GH_AW_SETUP_WORKFLOW_NAME: CI Failure Doctor
+2026-12-13T20:58:18.1525291Z   GH_AW_CURRENT_WORKFLOW_REF: Ikeh-Akinyemi/ci-doctor-lab/.github/workflows/ci-doctor.lock.yml@refs/heads/main
+2026-12-13T20:58:18.1526230Z   GH_AW_INFO_VERSION: 2.1.332
+2026-12-13T20:58:18.1526722Z   GH_AW_INFO_AWF_VERSION: v0.29.23
+2026-12-13T20:58:18.1527247Z   GH_AW_INFO_BODY_MODIFIED: false
+2026-12-13T20:58:18.1527763Z   GH_AW_INFO_ENGINE_ID: claude
+2026-12-13T20:58:18.1528241Z ##[endgroup]
+2026-12-13T20:58:20.6630797Z Successfully copied 842 files to /home/runner/work/_temp/gh-aw/actions
+2026-12-13T20:58:20.6696853Z ##[group]Runtime TLS inventory (not a trust-store attestation)
+2026-12-13T20:58:20.8861386Z curl 8.5.0 (x86_64-pc-linux-gnu) libcurl/8.5.0 OpenSSL/3.0.13 zlib/1.3 brotli/1.1.0 zstd/1.5.5 libidn2/2.3.7 libpsl/0.21.2 (+libidn2/2.3.7) libssh/0.10.6/openssl/zlib nghttp2/1.59.0 librtmp/2.3 OpenLDAP/2.6.10
+2026-12-13T20:58:21.7385000Z Node v24.23.0; OpenSSL 3.5.9
+2026-12-13T20:58:21.7862599Z Go: unavailable; binary build-toolchain inspection unavailable
+2026-12-13T20:58:21.7866862Z Python/certifi: not inspected by shell setup; record each client's interpreter, TLS backend and selected CA bundle separately.
+2026-12-13T20:58:21.7868431Z Container, proxy and MCP trust stores require separate image/vendor evidence.
+2026-12-13T20:58:21.7869554Z Browser updates and successful HTTPS connections do not attest CA distrust.
+2026-12-13T20:58:21.7871538Z ##[endgroup]
+2026-12-13T20:58:22.1780535Z Successfully copied 152 mcp-scripts files to /home/runner/work/_temp/gh-aw/mcp-scripts
+2026-12-13T20:58:22.4316114Z Successfully copied 198 safe-outputs files to /home/runner/work/_temp/gh-aw/safeoutputs
+2026-12-13T20:58:22.5781011Z [info] [otlp] INPUT_TRACE_ID=48df2b489e939c95d78f285225804202 (will reuse activation trace)
+2026-12-13T20:58:22.5788567Z [info] [otlp] INPUT_PARENT_SPAN_ID=612e81a616cb9b0d (will parent setup span)
+2026-12-13T20:58:22.5805902Z [info] [otlp] no OTLP endpoints have usable credentials, skipping setup span
+2026-12-13T20:58:22.5847211Z [info] [otlp] resolved trace-id=48df2b489e939c95d78f285225804202
+2026-12-13T20:58:22.5854084Z [info] [otlp] trace-id=48df2b489e939c95d78f285225804202 written to GITHUB_OUTPUT
+2026-12-13T20:58:22.5859637Z [info] [otlp] span-id=6038b198623c93bb written to GITHUB_OUTPUT
+2026-12-13T20:58:22.5864182Z [info] [otlp] parent-span-id=612e81a616cb9b0d written to GITHUB_OUTPUT
+2026-12-13T20:58:22.5868250Z [info] [otlp] GITHUB_AW_OTEL_TRACE_ID written to GITHUB_ENV
+2026-12-13T20:58:22.5871639Z [info] [otlp] GITHUB_AW_OTEL_PARENT_SPAN_ID written to GITHUB_ENV
+2026-12-13T20:58:22.5878355Z [info] [otlp] GITHUB_AW_OTEL_JOB_START_MS written to GITHUB_ENV

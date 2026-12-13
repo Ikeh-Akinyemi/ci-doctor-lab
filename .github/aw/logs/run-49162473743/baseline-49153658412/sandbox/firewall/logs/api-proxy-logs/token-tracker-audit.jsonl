@@ -1,0 +1,10 @@
+{"ts":1797190385010,"event":"TRACK_START","rid":"af3047a0-6df9-464c-b830-671a6f8240e4","provider":"anthropic","path":"/v1/messages?beta=true","streaming":true,"ct":"text/event-stream; charset=utf-8","ce":"gzip","status":200}
+{"ts":1797190385433,"event":"TRACK_END","rid":"af3047a0-6df9-464c-b830-671a6f8240e4","result":"ok","streaming":true,"model":"claude-sonnet-5-5","input":2,"output":107,"cache_read":0}
+{"ts":1797190385926,"event":"TRACK_START","rid":"21a913a8-1945-42fb-87b2-7baa5bedf6e0","provider":"anthropic","path":"/v1/messages?beta=true","streaming":true,"ct":"text/event-stream; charset=utf-8","ce":"gzip","status":200}
+{"ts":1797190388460,"event":"TRACK_END","rid":"21a913a8-1945-42fb-87b2-7baa5bedf6e0","result":"ok","streaming":true,"model":"claude-sonnet-5-5","input":4,"output":516,"cache_read":25951}
+{"ts":1797190389465,"event":"TRACK_START","rid":"89f83571-0166-48d9-92d7-b8f5f03ebf1c","provider":"anthropic","path":"/v1/messages?beta=true","streaming":true,"ct":"text/event-stream; charset=utf-8","ce":"gzip","status":200}
+{"ts":1797190396741,"event":"TRACK_END","rid":"89f83571-0166-48d9-92d7-b8f5f03ebf1c","result":"ok","streaming":true,"model":"claude-sonnet-5-5","input":2,"output":1120,"cache_read":29314}
+{"ts":1797190400372,"event":"TRACK_START","rid":"33c2155a-8aba-4e9a-8f1a-a140c952bed1","provider":"anthropic","path":"/v1/messages?beta=true","streaming":true,"ct":"text/event-stream; charset=utf-8","ce":"gzip","status":200}
+{"ts":1797190400381,"event":"TRACK_END","rid":"33c2155a-8aba-4e9a-8f1a-a140c952bed1","result":"ok","streaming":true,"model":"claude-sonnet-5-5","input":2,"output":368,"cache_read":32963}
+{"ts":1797190402621,"event":"TRACK_START","rid":"aa86cf69-ef7b-4b3f-8d0c-af8eb9f00963","provider":"anthropic","path":"/v1/messages?beta=true","streaming":true,"ct":"text/event-stream; charset=utf-8","ce":"gzip","status":200}
+{"ts":1797190402625,"event":"TRACK_END","rid":"aa86cf69-ef7b-4b3f-8d0c-af8eb9f00963","result":"ok","streaming":true,"model":"claude-sonnet-5-5","input":2,"output":290,"cache_read":34118}

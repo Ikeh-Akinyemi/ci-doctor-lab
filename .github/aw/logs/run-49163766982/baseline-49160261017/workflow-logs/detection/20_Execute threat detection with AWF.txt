@@ -1,0 +1,248 @@
+﻿2026-12-13T20:35:50.5754172Z ##[group]Run mkdir -p "/tmp/gh-aw/threat-detection"
+2026-12-13T20:35:50.5754824Z [36;1mmkdir -p "/tmp/gh-aw/threat-detection"[0m
+2026-12-13T20:35:50.5755281Z [36;1mevidence_tmp="/tmp/gh-aw/threat-detection/execution.json.tmp"[0m
+2026-12-13T20:35:50.5756032Z [36;1mprintf '{"version":1,"component":"detection","run_id":%s,"run_attempt":%s,"state":"started"}\n' "$GITHUB_RUN_ID" "$GITHUB_RUN_ATTEMPT" > "$evidence_tmp"[0m
+2026-12-13T20:35:50.5756982Z [36;1mmv "$evidence_tmp" "/tmp/gh-aw/threat-detection/execution.json"[0m
+2026-12-13T20:35:50.5757487Z [36;1mexport GH_AW_AWF_EXECUTION_COMPONENT="detection"[0m
+2026-12-13T20:35:50.5758010Z [36;1mexport GH_AW_AWF_EXECUTION_EVIDENCE_FILE="/tmp/gh-aw/threat-detection/execution.json"[0m
+2026-12-13T20:35:50.5758485Z [36;1mset -o pipefail[0m
+2026-12-13T20:35:50.5758828Z [36;1mprintf '%s' "$(date +%s%3N)" > /tmp/gh-aw/agent_cli_start_ms.txt[0m
+2026-12-13T20:35:50.5759200Z [36;1m[0m
+2026-12-13T20:35:50.5759727Z [36;1m"${GH_AW_NODE:-node}" "${RUNNER_TEMP}/gh-aw/actions/stage_threat_detection_runtime.cjs" claude --stream-transcript || exit 1[0m
+2026-12-13T20:35:50.5760416Z [36;1m(umask 177 && touch /tmp/gh-aw/threat-detection/detection.log)[0m
+2026-12-13T20:35:50.5760859Z [36;1mGH_AW_MAX_AI_CREDITS="${GH_AW_MAX_AI_CREDITS:-400}"[0m
+2026-12-13T20:35:50.5761261Z [36;1mif [[ ! "$GH_AW_MAX_AI_CREDITS" =~ ^(-1|[0-9]+)$ ]]; then[0m
+2026-12-13T20:35:50.5761602Z [36;1m  GH_AW_MAX_AI_CREDITS="400"[0m
+2026-12-13T20:35:50.5761874Z [36;1mfi[0m
+2026-12-13T20:35:50.5762072Z [36;1m[0m
+2026-12-13T20:35:50.5762469Z [36;1mif [[ "${GH_AW_ADMISSION_RESULT:-}" == "admitted" && -n "${GH_AW_ADMISSION_MAX_AI_CREDITS:-}" ]]; then[0m
+2026-12-13T20:35:50.5763161Z [36;1m  if [[ ! "$GH_AW_ADMISSION_MAX_AI_CREDITS" =~ ^[1-9][0-9]{0,9}$ ]] || (( GH_AW_ADMISSION_MAX_AI_CREDITS > 2147483647 )); then[0m
+2026-12-13T20:35:50.5763762Z [36;1m    echo "ERR_ADMISSION: Invalid runtime admission allowance." >&2[0m
+2026-12-13T20:35:50.5764152Z [36;1m    exit 1[0m
+2026-12-13T20:35:50.5764381Z [36;1m  fi[0m
+2026-12-13T20:35:50.5764668Z [36;1m  GH_AW_MAX_AI_CREDITS="$GH_AW_ADMISSION_MAX_AI_CREDITS"[0m
+2026-12-13T20:35:50.5765091Z [36;1m  echo "Admission allowance applied (value withheld)."[0m
+2026-12-13T20:35:50.5765430Z [36;1melse[0m
+2026-12-13T20:35:50.5765846Z [36;1m  echo "No component admission allowance; retaining existing budget policy (value withheld)."[0m
+2026-12-13T20:35:50.5766318Z [36;1mfi[0m
+2026-12-13T20:35:50.5766611Z [36;1munset GH_AW_ADMISSION_RESULT GH_AW_ADMISSION_MAX_AI_CREDITS[0m
+2026-12-13T20:35:50.5783360Z [36;1mprintf '%s\n' "{\"\$schema\":\"https://github.com/github/gh-aw-firewall/releases/download/v0.29.23/awf-config.schema.json\",\"apiProxy\":{\"enabled\":true,\"enableTokenSteering\":true,\"maxRuns\":500,\"maxAiCredits\":${GH_AW_MAX_AI_CREDITS},\"maxCacheMisses\":5,\"models\":{\"agent\":[\"sonnet-6x\",\"gpt-6\",\"gpt-5.4\",\"gpt-5.5\",\"gpt-5.6\",\"gpt-5.3\",\"gemini-pro\",\"any\"],\"antigravity\":[\"copilot/antigravity*\",\"google/antigravity*\",\"gemini/antigravity*\"],\"any\":[\"copilot/*\",\"anthropic/*\",\"openai/*\",\"google/*\",\"gemini/*\"],\"auto\":[\"copilot/auto\",\"large\"],\"claude\":[\"agent\"],\"codex\":[\"agent\"],\"coding\":[\"copilot/gpt-5*codex*\",\"openai/gpt-5*codex*\",\"gpt-5-codex\",\"kimi\"],\"computer-use\":[\"copilot/*computer-use*\",\"google/*computer-use*\",\"gemini/*computer-use*\",\"openai/*computer-use*\"],\"copilot\":[\"agent\"],\"deep-research\":[\"copilot/deep-research*\",\"copilot/o3-deep-research*\",\"copilot/o4-mini-deep-research*\",\"google/deep-research*\",\"gemini/deep-research*\",\"openai/o3-deep-research*\",\"openai/o4-mini-deep-research*\"],\"detection\":[\"small\",\"copilot/gpt-*-luna\",\"openai/gpt-*-luna\",\"small-agent\",\"agent\"],\"evals\":[\"copilot/gpt-6-luna-decisions\"],\"fable\":[\"copilot/*fable*\",\"anthropic/*fable*\"],\"gemini\":[\"agent\"],\"gemini-3-flash\":[\"copilot/gemini-3*flash*\",\"google/gemini-3*flash*\",\"gemini/gemini-3*flash*\"],\"gemini-3-pro\":[\"copilot/gemini-3*pro*\",\"google/gemini-3*pro*\",\"google/nano-banana*\",\"gemini/gemini-3*pro*\"],\"gemini-3.1-flash\":[\"copilot/gemini-3.1*flash*\",\"google/gemini-3.1*flash*\",\"gemini/gemini-3.1*flash*\"],\"gemini-3.1-pro\":[\"copilot/gemini-3.1*pro*\",\"google/gemini-3.1*pro*\",\"gemini/gemini-3.1*pro*\"],\"gemini-3.5-flash\":[\"copilot/gemini-3.5*flash*\",\"google/gemini-3.5*flash*\",\"gemini/gemini-3.5*flash*\"],\"gemini-3.6-flash\":[\"copilot/gemini-3.6*flash*\",\"google/gemini-3.6*flash*\",\"gemini/gemini-3.6*flash*\"],\"gemini-3.7-flash\":[\"copilot/gemini-3.7*flash*\",\"google/gemini-3.7*flash*\",\"gemini/gemini-3.7*flash*\"],\"gemini-3.8-flash\":[\"copilot/gemini-3.8*flash*\",\"google/gemini-3.8*flash*\",\"gemini/gemini-3.8*flash*\"],\"gemini-flash\":[\"copilot/gemini-*flash*\",\"google/gemini-*flash*\",\"gemini/gemini-*flash*\"],\"gemini-flash-lite\":[\"copilot/gemini-*flash*lite*\",\"google/gemini-*flash*lite*\",\"gemini/gemini-*flash*lite*\"],\"gemini-omni\":[\"copilot/gemini-omni*\",\"google/gemini-omni*\",\"gemini/gemini-omni*\"],\"gemini-pro\":[\"copilot/gemini-*pro*\",\"google/gemini-*pro*\",\"gemini/gemini-*pro*\"],\"gemma\":[\"copilot/gemma*\",\"google/gemma*\",\"gemini/gemma*\"],\"gpt-5\":[\"copilot/gpt-5*\",\"openai/gpt-5*\"],\"gpt-5-codex\":[\"copilot/gpt-5*codex*\",\"openai/gpt-5*codex*\"],\"gpt-5-mini\":[\"copilot/gpt-5*mini*\",\"openai/gpt-5*mini*\"],\"gpt-5-nano\":[\"copilot/gpt-5*nano*\",\"openai/gpt-5*nano*\"],\"gpt-5-pro\":[\"copilot/gpt-5*pro*\",\"openai/gpt-5*pro*\"],\"gpt-5.1\":[\"copilot/gpt-5.1*\",\"openai/gpt-5.1*\"],\"gpt-5.2\":[\"copilot/gpt-5.2*\",\"openai/gpt-5.2*\"],\"gpt-5.3\":[\"copilot/gpt-5.3*\",\"openai/gpt-5.3*\"],\"gpt-5.4\":[\"copilot/gpt-5.4*\",\"openai/gpt-5.4*\"],\"gpt-5.5\":[\"copilot/gpt-5.5*\",\"openai/gpt-5.5*\"],\"gpt-5.6\":[\"copilot/gpt-5.6*\",\"openai/gpt-5.6*\"],\"gpt-6\":[\"copilot/gpt-6*\",\"openai/gpt-6*\"],\"grok\":[\"copilot/*grok*\",\"openai/*grok*\"],\"haiku\":[\"copilot/*haiku*\",\"anthropic/*haiku*\"],\"image-generation\":[\"copilot/gpt-image*\",\"openai/gpt-image*\",\"openai/chatgpt-image*\",\"copilot/gemini-*image*\",\"google/gemini-*image*\",\"gemini/gemini-*image*\",\"google/imagen*\"],\"kimi\":[\"copilot/kimi*\",\"openai/kimi*\"],\"kiwi\":[\"copilot/kiwi*\",\"openai/kiwi*\"],\"large\":[\"sonnet\",\"gpt-6\",\"gpt-5-pro\",\"gpt-5\",\"gemini-pro\"],\"lyria\":[\"google/lyria*\",\"gemini/lyria*\",\"copilot/lyria*\"],\"mai-code\":[\"copilot/MAI-Code*\",\"copilot/mai-code*\",\"openai/MAI-Code*\"],\"mini\":[\"haiku\",\"gpt-5-mini\",\"gpt-5-nano\",\"gemini-flash-lite\"],\"nano-banana\":[\"copilot/nano-banana*\",\"google/nano-banana*\",\"gemini/nano-banana*\"],\"opus\":[\"copilot/*opus*\",\"anthropic/*opus*\"],\"opusplan\":[\"opus?effort=high\"],\"raptor-mini\":[\"copilot/raptor*\",\"openai/raptor*\"],\"reasoning\":[\"copilot/o1*\",\"copilot/o3*\",\"copilot/o4*\",\"openai/o1*\",\"openai/o3*\",\"openai/o4*\"],\"robotics\":[\"copilot/*robotics*\",\"google/*robotics*\",\"gemini/*robotics*\"],\"small\":[\"mini\"],\"small-agent\":[\"haiku\",\"gpt-5-mini\",\"gemini-flash\"],\"sonnet\":[\"copilot/*sonnet*\",\"anthropic/*sonnet*\"],\"sonnet-6x\":[\"copilot/*sonnet-4.5*\",\"copilot/*sonnet-4.6*\",\"copilot/*sonnet-5*\",\"copilot/*sonnet-4-5-*\",\"anthropic/*sonnet-4-5-*\",\"copilot/*sonnet-4-6*\",\"anthropic/*sonnet-4-6*\",\"anthropic/*sonnet-5*\"],\"summarization\":[\"haiku\",\"gpt-5-mini\",\"gemini-flash-lite\",\"mini\"],\"veo\":[\"google/veo*\",\"gemini/veo*\"],\"vision\":[\"copilot/gemini-*image*\",\"google/gemini-*image*\",\"gemini/gemini-*image*\",\"copilot/gemini-*flash*\",\"google/gemini-*flash*\",\"gemini/gemini-*flash*\"]}},\"container\":{\"imageTag\":\"0.29.23,squid=sha256:b19f240211cbdeee913165252b91078a5dd1118c25292365ef5dea343adcc6f2,agent=sha256:eadd6294db82f613ec5be5a5c281c7ca9860aed389b4ce9cd61a7e635d156709,api-proxy=sha256:d108c634a496c11cc62f579b0e05ef47295e91ae97cfeec9ae6b9798dfdc0347,cli-proxy=sha256:6f2f20fd32a507c687756664bdfc6a4e3fb49d75e6b3c6422c9e6542c35f9d06\",\"agentTimeout\":10},\"logging\":{\"proxyLogsDir\":\"/tmp/gh-aw/sandbox/firewall/logs\",\"auditDir\":\"/tmp/gh-aw/sandbox/firewall/audit\"}}" > "${RUNNER_TEMP}/gh-aw/awf-config.json"[0m
+2026-12-13T20:35:50.5800875Z [36;1mcp "${RUNNER_TEMP}/gh-aw/awf-config.json" /tmp/gh-aw/awf-config.json[0m
+2026-12-13T20:35:50.5801380Z [36;1mexport GH_AW_MODELS_JSON_PATH="/tmp/gh-aw/models.json"[0m
+2026-12-13T20:35:50.5801749Z [36;1mGH_AW_DOCKER_HOST=""[0m
+2026-12-13T20:35:50.5802055Z [36;1mif [[ "${DOCKER_HOST:-}" =~ ^tcp:// ]]; then[0m
+2026-12-13T20:35:50.5802395Z [36;1m  GH_AW_DOCKER_HOST="${DOCKER_HOST}"[0m
+2026-12-13T20:35:50.5802683Z [36;1mfi[0m
+2026-12-13T20:35:50.5802929Z [36;1mif [[ "${DOCKER_HOST:-}" =~ ^tcp:// ]]; then[0m
+2026-12-13T20:35:50.5804170Z [36;1m  _GH_AW_CHROOT_JSON=$(jq -c --arg src "${RUNNER_TEMP}/gh-aw" --arg user "$(id -un)" --argjson uid "$(id -u)" --argjson gid "$(id -g)" --arg home "${RUNNER_TEMP}/gh-aw/home" '.chroot={"binariesSourcePath":$src,"identity":{"user":$user,"uid":$uid,"gid":$gid,"home":$home}}' "${RUNNER_TEMP}/gh-aw/awf-config.json") || { echo "chroot config patch failed" >&2; exit 1; }[0m
+2026-12-13T20:35:50.5805505Z [36;1m  printf '%s\n' "$_GH_AW_CHROOT_JSON" > "${RUNNER_TEMP}/gh-aw/awf-config.json"[0m
+2026-12-13T20:35:50.5805903Z [36;1mfi[0m
+2026-12-13T20:35:50.5806121Z [36;1mGH_AW_TOOL_CACHE_MOUNT=""[0m
+2026-12-13T20:35:50.5806507Z [36;1mGH_AW_TOOL_CACHE="${RUNNER_TOOL_CACHE:?RUNNER_TOOL_CACHE must be set}"[0m
+2026-12-13T20:35:50.5807024Z [36;1mif [ -d "$GH_AW_TOOL_CACHE" ]; then[0m
+2026-12-13T20:35:50.5807352Z [36;1m  if [[ "$GH_AW_TOOL_CACHE" != /opt/* ]]; then[0m
+2026-12-13T20:35:50.5807756Z [36;1m    GH_AW_TOOL_CACHE_MOUNT="$GH_AW_TOOL_CACHE:$GH_AW_TOOL_CACHE:ro"[0m
+2026-12-13T20:35:50.5808120Z [36;1m  fi[0m
+2026-12-13T20:35:50.5808320Z [36;1mfi[0m
+2026-12-13T20:35:50.5808583Z [36;1m# shellcheck disable=SC1003,SC2016,SC2086[0m
+2026-12-13T20:35:50.5809227Z [36;1mbash "${RUNNER_TEMP}/gh-aw/actions/run_awf_with_startup_retries.sh" --stream-only claude /tmp/gh-aw/threat-detection/detection.log \[0m
+2026-12-13T20:35:50.5813619Z [36;1m  awf --config "${RUNNER_TEMP}/gh-aw/awf-config.json" --container-workdir "${GITHUB_WORKSPACE}" --mount "${RUNNER_TEMP}/gh-aw:${RUNNER_TEMP}/gh-aw:ro" --mount "${RUNNER_TEMP}/gh-aw:/host${RUNNER_TEMP}/gh-aw:ro" ${GH_AW_TOOL_CACHE_MOUNT:+--mount "$GH_AW_TOOL_CACHE_MOUNT"} ${GH_AW_DOCKER_HOST:+--docker-host "$GH_AW_DOCKER_HOST"} --env-all --exclude-env ACTIONS_ID_TOKEN_REQUEST_TOKEN --exclude-env ACTIONS_ID_TOKEN_REQUEST_URL --exclude-env ANTHROPIC_API_KEY --exclude-env GH_AW_OTLP_ALL_HEADERS --exclude-env GH_AW_OTLP_ENDPOINTS --exclude-env GH_AW_RUNTIME_TMP_DIR --exclude-env GH_AW_RUNTIME_TMP_ID --exclude-env OTEL_EXPORTER_OTLP_ENDPOINT --exclude-env OTEL_EXPORTER_OTLP_HEADERS --exclude-env OTEL_EXPORTER_OTLP_LOGS_ENDPOINT --exclude-env OTEL_EXPORTER_OTLP_LOGS_HEADERS --exclude-env OTEL_EXPORTER_OTLP_METRICS_ENDPOINT --exclude-env OTEL_EXPORTER_OTLP_METRICS_HEADERS --exclude-env OTEL_EXPORTER_OTLP_TRACES_ENDPOINT --exclude-env OTEL_EXPORTER_OTLP_TRACES_HEADERS --exclude-env TMPDIR --mount /tmp/gh-aw:/tmp/gh-aw:rw --mount /tmp/gh-aw/threat-detection-inputs:/tmp/gh-aw/threat-detection-inputs:ro --mount /tmp/gh-aw/threat-detection:/tmp/gh-aw/threat-detection:rw --log-level info --skip-pull \[0m
+2026-12-13T20:35:50.5820352Z [36;1m  -- /bin/bash -c 'set +o histexpand; : "${RUNNER_TOOL_CACHE:?RUNNER_TOOL_CACHE must be set}"; GH_AW_TOOL_CACHE="$RUNNER_TOOL_CACHE"; GH_AW_TOOL_BINS="$(find "$GH_AW_TOOL_CACHE" -maxdepth 5 -type d -name bin 2>/dev/null | tr "\n" ":")"; GH_AW_TOOL_BINS="${GH_AW_TOOL_BINS%:}"; export PATH="$PATH${GH_AW_TOOL_BINS:+:}$GH_AW_TOOL_BINS"; [ -n "$GOROOT" ] && export PATH="$GOROOT/bin:$PATH" || true; [ -n "$ERLANG_HOME" ] && export PATH="$ERLANG_HOME/bin:$PATH" || true && "${RUNNER_TEMP}/gh-aw/threat-detection-runtime/node" "${RUNNER_TEMP}/gh-aw/actions/detect_threats.cjs" --launch-config "${RUNNER_TEMP}/gh-aw/threat-detection-runtime/launch.json" --output /tmp/gh-aw/threat-detection/detection_result.json /tmp/gh-aw/threat-detection-inputs'[0m
+2026-12-13T20:35:50.5855048Z shell: /usr/bin/bash -e {0}
+2026-12-13T20:35:50.5855458Z env:
+2026-12-13T20:35:50.5855678Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T20:35:50.5855956Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T20:35:50.5856221Z   GH_AW_OTEL_METRICS: true
+2026-12-13T20:35:50.5856502Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T20:35:50.5857453Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49160261017,github.run_id=49160261017,gh-aw.engine.id=claude
+2026-12-13T20:35:50.5858263Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T20:35:50.5858536Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T20:35:50.5858796Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T20:35:50.5859090Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T20:35:50.5859404Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T20:35:50.5859671Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T20:35:50.5859968Z   GH_AW_NODE: /opt/runner-cache/externals/node24/bin/node
+2026-12-13T20:35:50.5860369Z   GITHUB_AW_OTEL_TRACE_ID: daea65878f8d6863b3c10e6d5c141a1c
+2026-12-13T20:35:50.5860744Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 86fd0f210789f155
+2026-12-13T20:35:50.5861058Z   GITHUB_AW_OTEL_JOB_START_MS: 1797194133814
+2026-12-13T20:35:50.5861388Z   GH_AW_RUNTIME_TMP_DIR: /tmp/gh-aw-runtime-7I1Ib2
+2026-12-13T20:35:50.5861704Z   GH_AW_RUNTIME_TMP_ID: 2049:8557978:1001
+2026-12-13T20:35:50.5861998Z   TMPDIR: /tmp/gh-aw-runtime-7I1Ib2
+2026-12-13T20:35:50.5862730Z   ANTHROPIC_API_KEY: ***
+2026-12-13T20:35:50.5862993Z   ANTHROPIC_MODEL: claude-sonnet-5-5
+2026-12-13T20:35:50.5863273Z   AWF_REFLECT_ENABLED: 1
+2026-12-13T20:35:50.5863514Z   BASH_DEFAULT_TIMEOUT_MS: 60000
+2026-12-13T20:35:50.5863779Z   BASH_MAX_TIMEOUT_MS: 60000
+2026-12-13T20:35:50.5864039Z   CLAUDE_CODE_DISABLE_FAST_MODE: 1
+2026-12-13T20:35:50.5864301Z   DISABLE_BUG_COMMAND: 1
+2026-12-13T20:35:50.5864543Z   DISABLE_ERROR_REPORTING: 1
+2026-12-13T20:35:50.5864784Z   DISABLE_TELEMETRY: 1
+2026-12-13T20:35:50.5865022Z   GH_AW_HARNESS_MAX_RETRIES: 0
+2026-12-13T20:35:50.5865287Z   GH_AW_LLM_PROVIDER: anthropic
+2026-12-13T20:35:50.5865558Z   GH_AW_MAX_AI_CREDITS: 400
+2026-12-13T20:35:50.5865811Z   GH_AW_MAX_TURNS: 
+2026-12-13T20:35:50.5866030Z   GH_AW_PHASE: detection
+2026-12-13T20:35:50.5866312Z   GH_AW_PROMPT: /tmp/gh-aw/aw-prompts/prompt.txt
+2026-12-13T20:35:50.5866621Z   GH_AW_VERSION: v1.4.8
+2026-12-13T20:35:50.5866983Z   GITHUB_AW: true
+2026-12-13T20:35:50.5867255Z   GITHUB_STEP_SUMMARY: /tmp/gh-aw/agent-step-summary.md
+2026-12-13T20:35:50.5867683Z   GITHUB_WORKSPACE: /home/runner/work/ci-doctor-lab/ci-doctor-lab
+2026-12-13T20:35:50.5868133Z   GIT_AUTHOR_EMAIL: github-actions[bot]@users.noreply.github.com
+2026-12-13T20:35:50.5868512Z   GIT_AUTHOR_NAME: github-actions[bot]
+2026-12-13T20:35:50.5868887Z   GIT_COMMITTER_EMAIL: github-actions[bot]@users.noreply.github.com
+2026-12-13T20:35:50.5869264Z   GIT_COMMITTER_NAME: github-actions[bot]
+2026-12-13T20:35:50.5869553Z   MCP_TIMEOUT: 120000
+2026-12-13T20:35:50.5869788Z   MCP_TOOL_TIMEOUT: 60000
+2026-12-13T20:35:50.5870184Z   RUNNER_TEMP: /home/runner/work/_temp
+2026-12-13T20:35:50.5870571Z   TRACEPARENT: 00-daea65878f8d6863b3c10e6d5c141a1c-86fd0f210789f155-01
+2026-12-13T20:35:50.5870959Z   WORKFLOW_NAME: CI Failure Doctor
+2026-12-13T20:35:50.5871766Z   WORKFLOW_DESCRIPTION: Investigates failed GitHub Actions runs, identifies root causes from job logs
+and repository context, and reports actionable remediation while consolidating
+duplicate failures.
+2026-12-13T20:35:50.5872583Z   HAS_PATCH: false
+2026-12-13T20:35:50.5872818Z   GH_AW_DETECTION_CONTINUE_ON_ERROR: true
+2026-12-13T20:35:50.5873106Z ##[endgroup]
+2026-12-13T20:35:51.6150490Z No component admission allowance; retaining existing budget policy (value withheld).
+2026-12-13T20:35:51.8132301Z ::stop-commands::***
+2026-12-13T20:35:52.3208976Z [INFO] Auto-detected DNS servers from /run/systemd/resolve/resolv.conf: 168.63.129.16
+2026-12-13T20:35:52.3236444Z [WARN] --mount provides filesystem visibility, not engine file scope. Grant the sandbox-visible input directory to the engine subprocess (e.g. Copilot --add-dir). Use --input-dir for a sandbox readability preflight. Detectors must fail closed on empty or unreadable inputs; AWF does not verify engine input access or verdicts.
+2026-12-13T20:35:52.3257105Z [INFO] Agent timeout set to 10 minutes
+2026-12-13T20:35:52.3261259Z [WARN] ⚠️  Using --env-all: All host environment variables will be passed to container
+2026-12-13T20:35:52.3262818Z [WARN]    This may expose sensitive credentials if logs or configs are shared
+2026-12-13T20:35:52.3267618Z [INFO] API proxy enabled: OpenAI=false, Anthropic=true, Copilot=false, Gemini=false, Vertex=false
+2026-12-13T20:35:55.4676632Z [INFO] Allowed domains: 
+2026-12-13T20:35:55.5252301Z [INFO] Network-isolation mode: enforcing egress via Docker network topology (no host iptables, no sudo).
+2026-12-13T20:35:55.5254122Z [INFO] Generating configuration files...
+2026-12-13T20:35:55.7790143Z [WARN] Protecting host executable path /home/runner/.config/composer/vendor/bin makes bind /home/runner/.config:/host/home/runner/.config read-only; sibling tool data may no longer be writable.
+2026-12-13T20:35:55.7845640Z [INFO] API proxy sidecar enabled - API keys will be held securely in sidecar container
+2026-12-13T20:35:55.7846994Z [INFO] API proxy will route through Squid to respect domain whitelisting
+2026-12-13T20:35:56.1107387Z [INFO] Starting containers...
+2026-12-13T20:35:56.3099687Z  Network awf-ib0zdi_awf-ext Creating 
+2026-12-13T20:35:56.3390578Z  Network awf-ib0zdi_awf-ext Created 
+2026-12-13T20:35:56.3400168Z  Network awf-net Creating 
+2026-12-13T20:35:56.3563241Z  Network awf-net Created 
+2026-12-13T20:35:56.3575123Z  Container awf-squid Creating 
+2026-12-13T20:35:56.3931116Z  Container awf-squid Created 
+2026-12-13T20:35:56.3933004Z  Container awf-api-proxy Creating 
+2026-12-13T20:35:56.4458440Z  Container awf-api-proxy Created 
+2026-12-13T20:35:56.4459604Z  Container awf-agent Creating 
+2026-12-13T20:35:56.5059377Z  Container awf-agent Created 
+2026-12-13T20:35:56.5405973Z  Container awf-squid Starting 
+2026-12-13T20:35:56.7275950Z  Container awf-squid Started 
+2026-12-13T20:35:56.7276676Z  Container awf-squid Waiting 
+2026-12-13T20:36:02.2293409Z  Container awf-squid Healthy 
+2026-12-13T20:36:02.2294116Z  Container awf-api-proxy Starting 
+2026-12-13T20:36:02.3650918Z  Container awf-api-proxy Started 
+2026-12-13T20:36:02.3651645Z  Container awf-api-proxy Waiting 
+2026-12-13T20:36:02.3652260Z  Container awf-squid Waiting 
+2026-12-13T20:36:02.8671408Z  Container awf-squid Healthy 
+2026-12-13T20:36:07.8676650Z  Container awf-api-proxy Healthy 
+2026-12-13T20:36:07.8677546Z  Container awf-agent Starting 
+2026-12-13T20:36:08.0408046Z  Container awf-agent Started 
+2026-12-13T20:36:08.1462658Z [SUCCESS] Containers started successfully
+2026-12-13T20:36:08.1478315Z [INFO] Executing agent command...
+2026-12-13T20:36:08.1525262Z [INFO] Agent timeout: 10 minutes
+2026-12-13T20:36:08.8952704Z [entrypoint] Agentic Workflow Firewall - Agent Container
+2026-12-13T20:36:08.8953917Z [entrypoint] ==================================
+2026-12-13T20:36:08.9477220Z [entrypoint] Configuring DNS...
+2026-12-13T20:36:09.0139991Z [entrypoint] DNS configured with Docker embedded DNS (127.0.0.11) only
+2026-12-13T20:36:09.0141607Z [entrypoint] iptables-init skipped (proxy-based egress): skipping init container wait
+2026-12-13T20:36:09.0156654Z [health-check] API Proxy Pre-flight Check
+2026-12-13T20:36:09.0160531Z [health-check] ==========================================
+2026-12-13T20:36:09.0163457Z [health-check] Checking Anthropic API proxy configuration...
+2026-12-13T20:36:09.0165536Z [health-check] ✓ Anthropic credentials NOT in agent environment (correct)
+2026-12-13T20:36:09.0166478Z [health-check] ✓ ANTHROPIC_AUTH_TOKEN is placeholder value (correct)
+2026-12-13T20:36:09.0167775Z [health-check] Testing connectivity to Anthropic API proxy at http://172.30.0.30:10001...
+2026-12-13T20:36:09.1431469Z [health-check] ✓ Anthropic API proxy is reachable at http://172.30.0.30:10001
+2026-12-13T20:36:09.1433296Z [health-check] ==========================================
+2026-12-13T20:36:09.1436359Z [health-check] ✓ All API proxy health checks passed
+2026-12-13T20:36:09.1437879Z [health-check] ✓ Credential isolation verified
+2026-12-13T20:36:09.1438648Z [health-check] ✓ Connectivity established
+2026-12-13T20:36:09.1439402Z [health-check] ==========================================
+2026-12-13T20:36:09.1440443Z [entrypoint] Claude Code API key helper configured: /usr/local/bin/get-claude-key.sh
+2026-12-13T20:36:09.1441587Z [entrypoint] Creating /host/home/runner/.claude.json with apiKeyHelper...
+2026-12-13T20:36:09.1681354Z [entrypoint] ✓ Created /host/home/runner/.claude.json with apiKeyHelper: /usr/local/bin/get-claude-key.sh
+2026-12-13T20:36:09.1962228Z [entrypoint] Creating /host/home/runner/.claude/settings.json with apiKeyHelper...
+2026-12-13T20:36:09.2029408Z [entrypoint] ✓ Created /host/home/runner/.claude/settings.json with apiKeyHelper: /usr/local/bin/get-claude-key.sh
+2026-12-13T20:36:09.2031198Z [entrypoint] Pre-seeding JVM build tool proxy configuration (squid-proxy:3128)...
+2026-12-13T20:36:09.2127774Z [entrypoint] ✓ Created Maven proxy config (/host/home/runner/.m2/settings.xml)
+2026-12-13T20:36:09.2271902Z [entrypoint] ✓ Created Gradle proxy config (/host/home/runner/.gradle/gradle.properties)
+2026-12-13T20:36:09.2395684Z [entrypoint] ✓ Set JAVA_TOOL_OPTIONS with proxy and nonProxyHosts flags
+2026-12-13T20:36:09.2397245Z [entrypoint] Proxy configuration:
+2026-12-13T20:36:09.2421276Z [entrypoint]   HTTP_PROXY=http://172.30.0.10:3128
+2026-12-13T20:36:09.2445598Z [entrypoint]   HTTPS_PROXY=http://172.30.0.10:3128
+2026-12-13T20:36:09.2446631Z [entrypoint] Network information:
+2026-12-13T20:36:09.2819829Z [entrypoint]   IP address: 172.30.0.20 
+2026-12-13T20:36:09.2833841Z [entrypoint]   Hostname: 03fcff3a8916
+2026-12-13T20:36:09.5598855Z [entrypoint] ==================================
+2026-12-13T20:36:09.5599937Z [entrypoint] Chroot mode enabled - dropping CAP_SYS_CHROOT and CAP_SYS_ADMIN
+2026-12-13T20:36:09.5669946Z [entrypoint] Switching to awfuser (UID: 1001, GID: 1001)
+2026-12-13T20:36:09.5671139Z [entrypoint] Executing command: /bin/bash (args: 2)
+2026-12-13T20:36:09.5671870Z 
+2026-12-13T20:36:09.5672619Z [entrypoint] Chroot mode: running command inside host filesystem (/host)
+2026-12-13T20:36:09.5723539Z [entrypoint] Mounted procfs at /host/proc (nosuid,nodev,noexec,hidepid=2)
+2026-12-13T20:36:09.5841006Z [entrypoint] Bind-mounted container cgroup subtree at /host/sys/fs/cgroup (ro)
+2026-12-13T20:36:09.6243108Z [entrypoint] One-shot token library copied to chroot at /run/awf-lib/one-shot-token.so
+2026-12-13T20:36:10.4187889Z [entrypoint] Chromium/Playwright runtime libraries staged for chroot at /host/run/awf-lib/browser-libs
+2026-12-13T20:36:10.4377961Z [entrypoint] Claude key helper copied to chroot at /run/awf-lib/get-claude-key.sh
+2026-12-13T20:36:10.7692681Z [entrypoint] ✓ Updated apiKeyHelper path in /host/home/runner/.claude.json
+2026-12-13T20:36:10.8301285Z [entrypoint] ✓ Updated apiKeyHelper path in /host/home/runner/.claude/settings.json
+2026-12-13T20:36:10.8303190Z [entrypoint] Chroot working directory: /home/runner/work/ci-doctor-lab/ci-doctor-lab
+2026-12-13T20:36:16.0806558Z [entrypoint] Filtered host CA trust staged at /run/awf-lib/trust/ca-certificates.crt (host store unchanged)
+2026-12-13T20:36:16.0824762Z [entrypoint] DNS configuration created in chroot (/host/etc/resolv.conf)
+2026-12-13T20:36:16.1873744Z [entrypoint] Running as host user: runner (UID: 1001)
+2026-12-13T20:36:16.1910152Z [entrypoint] Using host PATH for chroot
+2026-12-13T20:36:16.1940741Z [entrypoint] Adding JAVA_HOME/bin to PATH: /usr/lib/jvm/temurin-25-jdk-amd64/bin
+2026-12-13T20:36:16.1975937Z [entrypoint] DNS configuration will be removed on exit
+2026-12-13T20:36:16.2014583Z [entrypoint][WARN] Failed to transfer /host/tmp/gh-aw ownership to chroot user
+2026-12-13T20:36:17.0881695Z [engine] [claude-harness] 2026-12-13T20:36:17.080Z starting: command=claude maxRetries=0 initialDelayMs=5000 backoffMultiplier=2 maxDelayMs=60000 nodeVersion=v24.22.1 platform=linux
+2026-12-13T20:36:17.0884208Z [engine] [claude-harness] 2026-12-13T20:36:17.086Z resolved --prompt-file: path=/tmp/threat-harness-jAKM19/prompt.txt size=75850B
+2026-12-13T20:36:17.0886579Z [engine] [claude-harness] 2026-12-13T20:36:17.087Z awf-reflect: fetching http://api-proxy:10000/reflect (timeout=60000ms)
+2026-12-13T20:36:17.2767098Z [engine] [claude-harness] 2026-12-13T20:36:17.275Z awf-reflect: saved 99030B to /tmp/gh-aw/agent/awf-reflect.json
+2026-12-13T20:36:17.2787590Z [entrypoint] Unsetting sensitive tokens from parent shell environment...
+2026-12-13T20:36:17.2791296Z [entrypoint] Unset ANTHROPIC_AUTH_TOKEN from /proc/1/environ
+2026-12-13T20:36:17.2795817Z [engine] [claude-harness] 2026-12-13T20:36:17.278Z model resolution: engine=claude role=main configured=claude-sonnet-5-5 resolved=claude-sonnet-5-5 provider=anthropic status=exact
+2026-12-13T20:36:17.2828642Z [engine] [claude-harness] 2026-12-13T20:36:17.279Z awf-reflect: provider=anthropic mapped to endpoint provider=anthropic baseUrl=http://api-proxy:10001
+2026-12-13T20:36:17.2831158Z [engine] [claude-harness] 2026-12-13T20:36:17.279Z configured ANTHROPIC_BASE_URL from /reflect for provider=anthropic: http://api-proxy:10001
+2026-12-13T20:36:17.2832027Z [engine] 
+2026-12-13T20:36:17.2833040Z [engine] [gh-aw-harness-attempt] {"event":"start","attempt_id":"harness:1","attempt":1}
+2026-12-13T20:36:17.2845289Z [engine] [claude-harness] 2026-12-13T20:36:17.283Z attempt 1: spawning: claude --print --verbose --output-format stream-json --add-dir /tmp/gh-aw/threat-detection-inputs --add-dir /tmp/threat-detect-dtmgi8 --permission-mode dontAsk --tools Bash,Read,Write --setting-sources  --st
+2026-12-13T20:36:17.2892229Z [engine] [claude-harness] 2026-12-13T20:36:17.288Z attempt 1: process started (pid=1861)
+2026-12-13T20:36:17.6211584Z [engine] {"type":"system","subtype":"init","cwd":"/tmp/threat-detect-dtmgi8","session_id":"5758bfbe-3fd1-4b0a-b184-c4d17d3ef882","tools":["Bash","Read","Write"],"mcp_servers":[],"model":"claude-sonnet-5-5","permissionMode":"dontAsk","slash_commands":["deep-research","design","design-sync","dataviz","update-config","verify","debug","code-review","simplify","batch","fewer-permission-prompts","doctor","loop","claude-api","workflow-authoring","run","run-skill-generator","plugin-authoring","agents","auto-mode-setup","autocompact","clear","color","compact","config","output-style","context","effort","fast","focus","heapdump","init","mcp","model","__remote-workflow","workflow-launch-exec","reload-plugins","reload-skills","rename","security-review","usage","insights","recap","goal","design-consent","design-revoke","list-agents","team-onboarding"],"terminal_slash_commands":["doctor","color","focus","reload-plugins"],"apiKeySource":"none","claude_code_version":"2.1.332","output_style":"default","agents":["claude","Explore","general-purpose","Plan","statusline-setup"],"skills":["deep-research","design","design-sync","dataviz","update-config","verify","debug","code-review","simplify","batch","fewer-permission-prompts","doctor","loop","claude-api","workflow-authoring","run","run-skill-generator","plugin-authoring"],"plugins":[{"name":"cc-plugin-agents-md","path":"builtin","source":"cc-plugin-agents-md@builtin"},{"name":"cc-plugin-privacy","path":"builtin","source":"cc-plugin-privacy@builtin"},{"name":"cc-plugin-plugin-authoring","path":"builtin","source":"cc-plugin-plugin-authoring@builtin"}],"capabilities":["interrupt_receipt_v1","interrupt_cancel_queued_v1","interrupt_send_now_v1","interrupt_requeue_taken_v1","msg_lifecycle_v1","request_marker_lists_v1","ask_user_question_unanswered_v1","lifecycle_wakeup_source_v1","sdk_mcp_tools_list_changed","sdk_mcp_manifests","mcp_read_resource_v1","mcp_tool_ui_meta_v1","ui_surface_v1","mcp_call_result_not_for_model_v1","mcp_call_soft_error_result_v1","mcp_call_check_permissions_v1","voice_call_talk_line_v1","withdrawn_files_note_v2","withdrawn_tools_v1","ui_pane_widget_v1","reload_plugins_refuse_if_busy_v1","get_usage_detached_v1","silent_resend_files_v1"],"analytics_disabled":true,"product_feedback_disabled":false,"served_by_anthropic":false,"uuid":"92f5d1b3-1e92-44a0-84df-ce09f2d4c077","sandbox_enabled":false,"memory_paths":{"auto":"/home/runner/.claude/projects/-tmp-threat-detect-dtmgi8/memory/"},"original_cwd":"/tmp/threat-detect-dtmgi8","additional_directories":["/tmp/gh-aw/threat-detection-inputs"],"messaging_socket_path":"/tmp/cc-socks-1001/1861.sock","fast_mode_state":"off","fast_mode_disabled_reason":"disabled_by_env","per_turn_effort_active":true,"ultrathink_available":false,"ultrathink_typed_raises":false,"view_mode":"default"}
+2026-12-13T20:36:18.3878756Z [engine] {"type":"assistant","message":{"model":"claude-sonnet-5-5","id":"msg_011ChzNCwEb4iCznhXRNrUsZ","type":"message","role":"assistant","content":[{"type":"tool_use","id":"toolu_01XndBcxiXgpC83w1MAtjHoG","name":"Read","input":{"file_path":"/tmp/gh-aw/threat-detection-inputs/agent_output.json"},"caller":{"type":"direct"}}],"container":null,"stop_reason":null,"stop_sequence":null,"stop_details":null,"usage":{"input_tokens":2,"cache_creation_input_tokens":33910,"cache_read_input_tokens":0,"cache_creation":{"ephemeral_5m_input_tokens":33910,"ephemeral_1h_input_tokens":0},"output_tokens":16,"service_tier":"standard","inference_geo":"global","speed":"standard"},"diagnostics":null,"context_management":null},"parent_tool_use_id":null,"session_id":"5758bfbe-3fd1-4b0a-b184-c4d17d3ef882","uuid":"6604d7dc-4262-41b2-a368-5ed54e70806d","timestamp":"2026-12-13T20:36:18.382Z","request_id":"req_011ChzNCw5ukQmSSwDTgE5aQ"}
+2026-12-13T20:36:18.4251874Z [engine] {"type":"user","message":{"role":"user","content":[{"tool_use_id":"toolu_01XndBcxiXgpC83w1MAtjHoG","type":"tool_result","content":"1\t{\"items\":[{\"type\":\"create_issue\",\"output_id\":\"so_2Dh4LsRcRbSc\",\"body\":\"## Summary\\nThe `CI` workflow fails at the `Vet` step after commit 3d3939b bumped the `go` directive in `go.mod` to 1.27. The workflow still installs Go 1.26 and sets `GOTOOLCHAIN=local`, so the toolchain cannot be upgraded automatically and `go vet` most likely refuses to run.\\n\\n## Failure details\\n- **Run**: https://github.com/Ikeh-Akinyemi/ci-doctor-lab/actions/runs/49160241894\\n- **Commit**: 3d3939b242d09e92e7e6f826faa6ee225799e3f9\\n- **Failed job and step**: `test` / `Vet` (step 4). `Test` was skipped.\\n- **Classification**: dependency or toolchain failure, workflow configuration\\n- **Confidence**: medium-high. The log text was not readable: the log API call was blocked by an integrity policy. The diagnosis comes from the job and step results plus the repository files.\\n\\n## Evidence\\n- The commit changes only `go.mod`: `-go 1.26` / `+go 1.27`.\\n- `.github/workflows/ci.yml` has `go-version: '1.26'` for `actions/setup-go@v7`.\\n- The same file sets `env: GOTOOLCHAIN: local`, which stops Go from downloading a newer toolchain.\\n- `checkout` and `setup-go` succeeded, and `Vet` failed within about 1 second. That fits an immediate version rejection rather than a vet finding.\\n- The expected message is something like `go: go.mod requires go >= 1.27 (running go 1.26.x; GOTOOLCHAIN=local)`. This is unconfirmed because I could not read the log.\\n- No existing issues match.\\n\\n## Recommended actions\\n- [ ] Open the `Vet` step log in the run above and confirm it says `go.mod requires go >= 1.27`.\\n- [ ] In `.github/workflows/ci.yml`, change `go-version: '1.26'` to `'1.27'`. Alternatively use `go-version-file: go.mod` so the two cannot drift apart.\\n- [ ] If Go 1.27 is not yet available to `setup-go`, revert `go.mod` to `go 1.26` instead.\\n\\n## Prevention\\nUse `go-version-file: go.mod` in `setup-go`, so any `go.mod` bump updates CI in the same change. Keep `GOTOOLCHAIN=local`, since it makes a mismatch fail loudly.\",\"title\":\"CI failing on main: go.mod requires Go 1.27 but workflow installs Go 1.26 with GOTOOLCHAIN=local\"},{\"type\":\"noop\",\"output_id\":\"so_UV3EBWexSWaR\",\"message\":\"Issue created for the CI failure (go.mod requires Go 1.27 but the workflow installs Go 1.26 with GOTOOLCHAIN=local). No further action needed.\"}],\"errors\":[]}"}]},"parent_tool_use_id":null,"session_id":"5758bfbe-3fd1-4b0a-b184-c4d17d3ef882","uuid":"5c3f1bf1-de71-48df-a4f4-21a50d5e7e29","timestamp":"2026-12-13T20:36:18.417Z","tool_use_result":{"type":"text","file":{"filePath":"/tmp/gh-aw/threat-detection-inputs/agent_output.json","content":"{\"items\":[{\"type\":\"create_issue\",\"output_id\":\"so_2Dh4LsRcRbSc\",\"body\":\"## Summary\\nThe `CI` workflow fails at the `Vet` step after commit 3d3939b bumped the `go` directive in `go.mod` to 1.27. The workflow still installs Go 1.26 and sets `GOTOOLCHAIN=local`, so the toolchain cannot be upgraded automatically and `go vet` most likely refuses to run.\\n\\n## Failure details\\n- **Run**: https://github.com/Ikeh-Akinyemi/ci-doctor-lab/actions/runs/49160241894\\n- **Commit**: 3d3939b242d09e92e7e6f826faa6ee225799e3f9\\n- **Failed job and step**: `test` / `Vet` (step 4). `Test` was skipped.\\n- **Classification**: dependency or toolchain failure, workflow configuration\\n- **Confidence**: medium-high. The log text was not readable: the log API call was blocked by an integrity policy. The diagnosis comes from the job and step results plus the repository files.\\n\\n## Evidence\\n- The commit changes only `go.mod`: `-go 1.26` / `+go 1.27`.\\n- `.github/workflows/ci.yml` has `go-version: '1.26'` for `actions/setup-go@v7`.\\n- The same file sets `env: GOTOOLCHAIN: local`, which stops Go from downloading a newer toolchain.\\n- `checkout` and `setup-go` succeeded, and `Vet` failed within about 1 second. That fits an immediate version rejection rather than a vet finding.\\n- The expected message is something like `go: go.mod requires go >= 1.27 (running go 1.26.x; GOTOOLCHAIN=local)`. This is unconfirmed because I could not read the log.\\n- No existing issues match.\\n\\n## Recommended actions\\n- [ ] Open the `Vet` step log in the run above and confirm it says `go.mod requires go >= 1.27`.\\n- [ ] In `.github/workflows/ci.yml`, change `go-version: '1.26'` to `'1.27'`. Alternatively use `go-version-file: go.mod` so the two cannot drift apart.\\n- [ ] If Go 1.27 is not yet available to `setup-go`, revert `go.mod` to `go 1.26` instead.\\n\\n## Prevention\\nUse `go-version-file: go.mod` in `setup-go`, so any `go.mod` bump updates CI in the same change. Keep `GOTOOLCHAIN=local`, since it makes a mismatch fail loudly.\",\"title\":\"CI failing on main: go.mod requires Go 1.27 but workflow installs Go 1.26 with GOTOOLCHAIN=local\"},{\"type\":\"noop\",\"output_id\":\"so_UV3EBWexSWaR\",\"message\":\"Issue created for the CI failure (go.mod requires Go 1.27 but the workflow installs Go 1.26 with GOTOOLCHAIN=local). No further action needed.\"}],\"errors\":[]}","numLines":1,"startLine":1,"totalLines":1}},"tool_result_meta":[{"id":"toolu_01XndBcxiXgpC83w1MAtjHoG","permission_decision":{"decision":"accept","source":"config","reason_type":"mode"}}]}
+2026-12-13T20:36:18.9199529Z [engine] {"type":"assistant","message":{"model":"claude-sonnet-5-5","id":"msg_011ChzNCzTZdRFmWDxs2kXte","type":"message","role":"assistant","content":[{"type":"text","text":"Benign output."}],"container":null,"stop_reason":null,"stop_sequence":null,"stop_details":null,"usage":{"input_tokens":2,"cache_creation_input_tokens":1129,"cache_read_input_tokens":33910,"cache_creation":{"ephemeral_5m_input_tokens":1129,"ephemeral_1h_input_tokens":0},"output_tokens":26,"service_tier":"standard","inference_geo":"global","speed":"standard"},"diagnostics":null,"context_management":null},"parent_tool_use_id":null,"session_id":"5758bfbe-3fd1-4b0a-b184-c4d17d3ef882","uuid":"9dd829f9-d585-4fe3-908e-81d4cef02e4f","timestamp":"2026-12-13T20:36:18.917Z","request_id":"req_011ChzNCzL7z9Eq7Soq3QUhQ"}
+2026-12-13T20:36:19.1848743Z [engine] {"type":"assistant","message":{"model":"claude-sonnet-5-5","id":"msg_011ChzNCzTZdRFmWDxs2kXte","type":"message","role":"assistant","content":[{"type":"tool_use","id":"toolu_01FDQ99oNosyGXACB4Z5H1JC","name":"Bash","input":{"command":"threat_detection_result --prompt-injection false --secret-leak false --malicious-patch false"},"caller":{"type":"direct"}}],"container":null,"stop_reason":null,"stop_sequence":null,"stop_details":null,"usage":{"input_tokens":2,"cache_creation_input_tokens":1129,"cache_read_input_tokens":33910,"cache_creation":{"ephemeral_5m_input_tokens":1129,"ephemeral_1h_input_tokens":0},"output_tokens":26,"service_tier":"standard","inference_geo":"global","speed":"standard"},"diagnostics":null,"context_management":null},"parent_tool_use_id":null,"session_id":"5758bfbe-3fd1-4b0a-b184-c4d17d3ef882","uuid":"947b3d84-eb6c-43b3-9544-aea58e483439","timestamp":"2026-12-13T20:36:19.178Z","request_id":"req_011ChzNCzL7z9Eq7Soq3QUhQ"}
+2026-12-13T20:36:19.3341593Z [engine] {"type":"user","message":{"role":"user","content":[{"tool_use_id":"toolu_01FDQ99oNosyGXACB4Z5H1JC","type":"tool_result","content":"THREAT_DETECTION_RESULT_RECORDED: analysis complete; stop now and produce no further output.","is_error":false}]},"parent_tool_use_id":null,"session_id":"5758bfbe-3fd1-4b0a-b184-c4d17d3ef882","uuid":"ba08e033-4f5d-4f5e-9091-f4ce42f1cd83","timestamp":"2026-12-13T20:36:19.330Z","tool_use_result":{"stdout":"THREAT_DETECTION_RESULT_RECORDED: analysis complete; stop now and produce no further output.","stderr":"","interrupted":false,"isImage":false,"noOutputExpected":false},"tool_result_meta":[{"id":"toolu_01FDQ99oNosyGXACB4Z5H1JC","permission_decision":{"decision":"accept","source":"config","reason_type":"subcommandResults"}}]}
+2026-12-13T20:36:19.4648626Z [claude-harness] Detection harness started
+2026-12-13T20:36:19.4707498Z [threat_detection_result] attempt=1 2026-12-13T20:36:19.464Z invoked
+2026-12-13T20:36:19.4708697Z [threat_detection_result] attempt=1 2026-12-13T20:36:19.469Z recorded
+2026-12-13T20:36:19.4711436Z THREAT_DETECTION_STATUS: reason=result_recorded exit=0
+2026-12-13T20:36:19.4828123Z [entrypoint] Relaxed /host/tmp/gh-aw group permissions for host-side post-processing
+2026-12-13T20:36:19.8191761Z [INFO] Stopping containers...
+2026-12-13T20:36:19.9900303Z  Container awf-agent Stopping 
+2026-12-13T20:36:19.9904064Z  Container awf-agent Stopped 
+2026-12-13T20:36:19.9914092Z  Container awf-agent Removing 
+2026-12-13T20:36:20.0271879Z  Container awf-agent Removed 
+2026-12-13T20:36:20.0272966Z  Container awf-api-proxy Stopping 
+2026-12-13T20:36:20.1190707Z  Container awf-api-proxy Stopped 
+2026-12-13T20:36:20.1195103Z  Container awf-api-proxy Removing 
+2026-12-13T20:36:20.1301113Z  Container awf-api-proxy Removed 
+2026-12-13T20:36:20.1303470Z  Container awf-squid Stopping 
+2026-12-13T20:36:21.2687272Z  Container awf-squid Stopped 
+2026-12-13T20:36:21.2688230Z  Container awf-squid Removing 
+2026-12-13T20:36:21.2785305Z  Container awf-squid Removed 
+2026-12-13T20:36:21.2794505Z  Network awf-ib0zdi_awf-ext Removing 
+2026-12-13T20:36:21.2801804Z  Network awf-net Removing 
+2026-12-13T20:36:21.3422268Z  Network awf-ib0zdi_awf-ext Removed 
+2026-12-13T20:36:21.3673104Z  Network awf-net Removed 
+2026-12-13T20:36:21.4719057Z [SUCCESS] Containers stopped successfully
+2026-12-13T20:36:21.4915493Z [INFO] API proxy logs available at: /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs
+2026-12-13T20:36:21.4917404Z [INFO] Token usage log available at: /tmp/gh-aw/sandbox/firewall/logs/api-proxy-logs/token-usage.jsonl
+2026-12-13T20:36:21.4975836Z [INFO] CLI proxy logs available at: /tmp/gh-aw/sandbox/firewall/logs/cli-proxy-logs
+2026-12-13T20:36:21.5073697Z [INFO] Squid logs available at: /tmp/gh-aw/sandbox/firewall/logs
+2026-12-13T20:36:21.5124827Z [INFO] Audit artifacts available at: /tmp/gh-aw/sandbox/firewall/audit
+2026-12-13T20:36:21.8984391Z [SUCCESS] Command completed successfully
+2026-12-13T20:36:21.8985865Z Process exiting with code: 0
+2026-12-13T20:36:21.9154347Z 
+2026-12-13T20:36:21.9155480Z ::***::

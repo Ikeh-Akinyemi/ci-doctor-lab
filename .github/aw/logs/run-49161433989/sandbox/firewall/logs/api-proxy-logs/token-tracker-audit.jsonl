@@ -1,0 +1,12 @@
+{"ts":1797194740655,"event":"TRACK_START","rid":"05de0c2a-4116-4527-bbc5-a18dcb15abbf","provider":"anthropic","path":"/v1/messages?beta=true","streaming":true,"ct":"text/event-stream; charset=utf-8","ce":"gzip","status":200}
+{"ts":1797194741074,"event":"TRACK_END","rid":"05de0c2a-4116-4527-bbc5-a18dcb15abbf","result":"ok","streaming":true,"model":"claude-sonnet-5-5","input":2,"output":107,"cache_read":0}
+{"ts":1797194741518,"event":"TRACK_START","rid":"6471f486-d96d-4256-ac08-f3e3229c5dc9","provider":"anthropic","path":"/v1/messages?beta=true","streaming":true,"ct":"text/event-stream; charset=utf-8","ce":"gzip","status":200}
+{"ts":1797194744174,"event":"TRACK_END","rid":"6471f486-d96d-4256-ac08-f3e3229c5dc9","result":"ok","streaming":true,"model":"claude-sonnet-5-5","input":4,"output":515,"cache_read":25963}
+{"ts":1797194745285,"event":"TRACK_START","rid":"32b1aba6-ac40-4f40-b9aa-da67df5fe246","provider":"anthropic","path":"/v1/messages?beta=true","streaming":true,"ct":"text/event-stream; charset=utf-8","ce":"gzip","status":200}
+{"ts":1797194746336,"event":"TRACK_END","rid":"32b1aba6-ac40-4f40-b9aa-da67df5fe246","result":"ok","streaming":true,"model":"claude-sonnet-5-5","input":2,"output":185,"cache_read":29326}
+{"ts":1797194746942,"event":"TRACK_START","rid":"e46d8f37-4919-4ba1-bbc0-c5d555b7a31e","provider":"anthropic","path":"/v1/messages?beta=true","streaming":true,"ct":"text/event-stream; charset=utf-8","ce":"gzip","status":200}
+{"ts":1797194753684,"event":"TRACK_END","rid":"e46d8f37-4919-4ba1-bbc0-c5d555b7a31e","result":"ok","streaming":true,"model":"claude-sonnet-5-5","input":2,"output":940,"cache_read":33445}
+{"ts":1797194757297,"event":"TRACK_START","rid":"0823509d-5dfc-488f-b0ad-e571f5796b41","provider":"anthropic","path":"/v1/messages?beta=true","streaming":true,"ct":"text/event-stream; charset=utf-8","ce":"gzip","status":200}
+{"ts":1797194757302,"event":"TRACK_END","rid":"0823509d-5dfc-488f-b0ad-e571f5796b41","result":"ok","streaming":true,"model":"claude-sonnet-5-5","input":2,"output":427,"cache_read":33881}
+{"ts":1797194760210,"event":"TRACK_START","rid":"216b223b-9fb0-4bc1-8f12-ef73ab753bb7","provider":"anthropic","path":"/v1/messages?beta=true","streaming":true,"ct":"text/event-stream; charset=utf-8","ce":"gzip","status":200}
+{"ts":1797194760216,"event":"TRACK_END","rid":"216b223b-9fb0-4bc1-8f12-ef73ab753bb7","result":"ok","streaming":true,"model":"claude-sonnet-5-5","input":2,"output":335,"cache_read":34854}

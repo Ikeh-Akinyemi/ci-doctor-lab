@@ -1,0 +1,8 @@
+﻿2026-12-13T21:08:57.9796971Z Evaluate and set job outputs
+2026-12-13T21:08:57.9801334Z Set output 'aic'
+2026-12-13T21:08:57.9802368Z Set output 'detection_conclusion'
+2026-12-13T21:08:57.9802957Z Set output 'detection_model_names_unavailable'
+2026-12-13T21:08:57.9803213Z Set output 'detection_models'
+2026-12-13T21:08:57.9803443Z Set output 'detection_success'
+2026-12-13T21:08:57.9803666Z Set output 'run_detection'
+2026-12-13T21:08:57.9804229Z Cleaning up orphan processes

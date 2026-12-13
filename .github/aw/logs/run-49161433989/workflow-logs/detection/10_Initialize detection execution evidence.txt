@@ -1,0 +1,23 @@
+﻿2026-12-13T20:46:24.6002664Z ##[group]Run mkdir -p "/tmp/gh-aw/threat-detection"
+2026-12-13T20:46:24.6003109Z [36;1mmkdir -p "/tmp/gh-aw/threat-detection"[0m
+2026-12-13T20:46:24.6003549Z [36;1mevidence_tmp="/tmp/gh-aw/threat-detection/execution.json.tmp"[0m
+2026-12-13T20:46:24.6004311Z [36;1mprintf '{"version":1,"component":"detection","run_id":%s,"run_attempt":%s,"state":"not_started"}\n' "$GITHUB_RUN_ID" "$GITHUB_RUN_ATTEMPT" > "$evidence_tmp"[0m
+2026-12-13T20:46:24.6005061Z [36;1mmv "$evidence_tmp" "/tmp/gh-aw/threat-detection/execution.json"[0m
+2026-12-13T20:46:24.6036551Z shell: /usr/bin/bash -e {0}
+2026-12-13T20:46:24.6036822Z env:
+2026-12-13T20:46:24.6037038Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T20:46:24.6037322Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T20:46:24.6037577Z   GH_AW_OTEL_METRICS: true
+2026-12-13T20:46:24.6037837Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T20:46:24.6038632Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49161433989,github.run_id=49161433989,gh-aw.engine.id=claude
+2026-12-13T20:46:24.6039621Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T20:46:24.6039896Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T20:46:24.6040149Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T20:46:24.6040440Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T20:46:24.6040744Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T20:46:24.6041010Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T20:46:24.6041306Z   GH_AW_NODE: /opt/runner-cache/externals/node24/bin/node
+2026-12-13T20:46:24.6041682Z   GITHUB_AW_OTEL_TRACE_ID: 2870f149c5350c2e17db32c555b2a58c
+2026-12-13T20:46:24.6042238Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: d785e25b89aa08d8
+2026-12-13T20:46:24.6042559Z   GITHUB_AW_OTEL_JOB_START_MS: 1797194782785
+2026-12-13T20:46:24.6042838Z ##[endgroup]

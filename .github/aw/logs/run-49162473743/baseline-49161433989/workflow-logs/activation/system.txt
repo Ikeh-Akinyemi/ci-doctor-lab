@@ -1,0 +1,9 @@
+2026-12-13T20:43:55.4740000Z Evaluating activation.if
+2026-12-13T20:43:55.4740000Z Evaluating: (success() && (((((needs.pre_activation.outputs.activated == 'true') && ((github.event.workflow_run.conclusion == 'failure')))) && (((github.event_name != 'workflow_run') || ((github.event.workflow_run != null) && (github.event.workflow_run.repository != null) && (github.event.workflow_run.repository.id == github.repository_id) && (!(github.event.workflow_run.repository.fork))))))))
+2026-12-13T20:43:55.4740000Z Expanded: (true && ((('true' == 'true') && ('failure' == 'failure')) && (('workflow_run' != 'workflow_run') || ((Object != null) && (Object != null) && (1495287833 == '1495287833') && !false))))
+2026-12-13T20:43:55.4740000Z Result: true
+2026-12-13T20:43:55.4800000Z Job is waiting for a hosted runner to come online.
+2026-12-13T20:43:55.4750000Z Requested labels: ubuntu-slim
+2026-12-13T20:43:55.4750000Z Job defined at: Ikeh-Akinyemi/ci-doctor-lab/.github/workflows/ci-doctor.lock.yml@refs/heads/main
+2026-12-13T20:43:55.4750000Z Waiting for a runner to pick up this job...
+2026-12-13T20:43:55.4800000Z Job is about to start running on the hosted runner: GitHub Actions 1000000071

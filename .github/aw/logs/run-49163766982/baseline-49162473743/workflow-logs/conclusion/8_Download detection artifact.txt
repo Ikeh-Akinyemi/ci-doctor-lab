@@ -1,0 +1,40 @@
+﻿2026-12-13T20:58:25.6398462Z ##[group]Run actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+2026-12-13T20:58:25.6399327Z with:
+2026-12-13T20:58:25.6399763Z   name: detection
+2026-12-13T20:58:25.6400255Z   path: /tmp/gh-aw/threat-detection/
+2026-12-13T20:58:25.6401686Z   merge-multiple: false
+2026-12-13T20:58:25.6402237Z   repository: Ikeh-Akinyemi/ci-doctor-lab
+2026-12-13T20:58:25.6402823Z   run-id: 49162473743
+2026-12-13T20:58:25.6403308Z   skip-decompress: false
+2026-12-13T20:58:25.6403817Z   digest-mismatch: error
+2026-12-13T20:58:25.6404536Z env:
+2026-12-13T20:58:25.6405003Z   OTEL_EXPORTER_OTLP_ENDPOINT: 
+2026-12-13T20:58:25.6408153Z   OTEL_EXPORTER_OTLP_PROTOCOL: 
+2026-12-13T20:58:25.6408804Z   GH_AW_OTEL_METRICS: true
+2026-12-13T20:58:25.6409337Z   OTEL_SERVICE_NAME: gh-aw.ci-doctor
+2026-12-13T20:58:25.6413032Z   OTEL_RESOURCE_ATTRIBUTES: gh-aw.workflow.name=CI%20Failure%20Doctor,gh-aw.repository=Ikeh-Akinyemi/ci-doctor-lab,gh-aw.run.id=49162473743,github.run_id=49162473743,gh-aw.engine.id=claude
+2026-12-13T20:58:25.6414861Z   OTEL_EXPORTER_OTLP_HEADERS: 
+2026-12-13T20:58:25.6415422Z   GH_AW_OTLP_LOGS_ENABLED: 
+2026-12-13T20:58:25.6415951Z   GH_AW_OTLP_LOGS_MAX_BYTES: 
+2026-12-13T20:58:25.6416538Z   GH_AW_OTLP_ENDPOINTS: [{"url":"","headers":""}]
+2026-12-13T20:58:25.6417168Z   GH_AW_OTLP_IF_MISSING: ignore
+2026-12-13T20:58:25.6419223Z   GH_AW_JOB_DISPLAY_NAMES: {"activation":"activation","agent":"agent","conclusion":"conclusion","detection":"detection","pre_activation":"pre_activation","safe_outputs":"safe_outputs"}
+2026-12-13T20:58:25.6421107Z   GH_AW_JOB_RESULTS: {"activation":{"result":"success"},"agent":{"result":"success"},"detection":{"result":"success"},"safe_outputs":{"result":"success"}}
+2026-12-13T20:58:25.6422733Z   GH_AW_JOB_TIMING_ELIGIBLE: {"activation":true,"agent":true,"conclusion":true,"detection":true,"pre_activation":true,"safe_outputs":true}
+2026-12-13T20:58:25.6424725Z   GH_AW_RUNTIME_FEATURES: 
+2026-12-13T20:58:25.6425490Z   GH_AW_NODE: /home/runner/actions-runner/cached/2.338.2/externals/node24/bin/node
+2026-12-13T20:58:25.6426386Z   GITHUB_AW_OTEL_TRACE_ID: 48df2b489e939c95d78f285225804202
+2026-12-13T20:58:25.6427102Z   GITHUB_AW_OTEL_PARENT_SPAN_ID: 6038b198623c93bb
+2026-12-13T20:58:25.6427778Z   GITHUB_AW_OTEL_JOB_START_MS: 1797195502588
+2026-12-13T20:58:25.6428376Z ##[endgroup]
+2026-12-13T20:58:25.8462478Z Downloading single artifact
+2026-12-13T20:58:26.1090153Z Preparing to download the following artifacts:
+2026-12-13T20:58:26.1095008Z - detection (ID: 16696651310, Size: 19677, Expected Digest: sha256:c29ee36937d2dde4582596fe60ea1c4d385878a8c343c098db3dff054968355e)
+2026-12-13T20:58:26.6079619Z Redirecting to blob download url: https://productionresultssa4.blob.core.windows.net/actions-results/ff52b262-f1cc-8fbc-886d-07d8ddc2f9ee/workflow-job-run-54219a23-e29f-510d-8be8-ac91f2572c7f/artifacts/dad9a79bf7094d4e4604288b20606bf0c332ad493b99c12f1d458912c5ab4bdc.zip
+2026-12-13T20:58:26.6092535Z Starting download of artifact to: /tmp/gh-aw/threat-detection
+2026-12-13T20:58:26.8609063Z (node:2627) [DEP0005] DeprecationWarning: Buffer() is deprecated due to security and usability issues. Please use the Buffer.alloc(), Buffer.allocUnsafe(), or Buffer.from() methods instead.
+2026-12-13T20:58:26.8611559Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-13T20:58:26.9082593Z SHA256 digest of downloaded artifact is c29ee36937d2dde4582596fe60ea1c4d385878a8c343c098db3dff054968355e
+2026-12-13T20:58:26.9088229Z Artifact download completed successfully.
+2026-12-13T20:58:26.9091833Z Total of 1 artifact(s) downloaded
+2026-12-13T20:58:26.9104183Z Download artifact has finished successfully
