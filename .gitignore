@@ -5,4 +5,4 @@
 coverage.*
 
 # Local exports from the admin tool
-*.json
+/exports/*.json
