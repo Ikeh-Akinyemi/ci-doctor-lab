@@ -27,6 +27,9 @@ timeout-minutes: 10
 
 source: githubnext/agentics/workflows/ci-doctor.md@139fa09ef17cde4135e696ff8e7af09bc5ddfa6e
 source-sha: "139fa09ef17cde4135e696ff8e7af09bc5ddfa6e"
+tools:
+  github:
+    toolsets: [default, actions]
 engine:
   id: claude
   model: claude-sonnet-5-5
