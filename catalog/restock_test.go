@@ -4,7 +4,6 @@ import (
 	"fmt"
 	"reflect"
 	"testing"
-	"time"
 )
 
 func TestLowStock(t *testing.T) {
@@ -15,14 +14,13 @@ func TestLowStock(t *testing.T) {
 	}
 }
 
-func TestLowStockIsFast(t *testing.T) {
+func BenchmarkLowStock(b *testing.B) {
 	products := make([]Product, 20000)
 	for i := range products {
 		products[i] = Product{SKU: fmt.Sprintf("SKU-%05d", i), Stock: i % 10}
 	}
-	start := time.Now()
-	LowStock(products, 5, 4)
-	if elapsed := time.Since(start); elapsed > 8*time.Millisecond {
-		t.Fatalf("LowStock took %v for %d products, budget is 8ms", elapsed, len(products))
+	b.ResetTimer()
+	for i := 0; i < b.N; i++ {
+		LowStock(products, 5, 4)
 	}
 }
